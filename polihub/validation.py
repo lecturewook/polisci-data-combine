@@ -105,14 +105,18 @@ def sample_mask(frame, item, r):
         elif len(coverage) != 1:
             raise ValueError("국가별 행을 식별할 키가 없습니다.")
     if period:
+        compact_date = r.get("year_format") == "YYYYMMDD"
         year_key = r.get("year_key") or (
-            "year" if r.get("time_key") == "year" else None
+            r.get("time_key") if compact_date or r.get("time_key") == "year" else None
         )
         if not year_key:
             raise ValueError("달력연도 키를 확인해야 기간을 선택할 수 있습니다.")
         if year_key not in frame:
             raise ValueError("연도 변수가 없습니다.")
-        years = pd.to_numeric(frame[year_key], errors="coerce")
+        years = (
+            pd.to_datetime(frame[year_key].astype(str), format="%Y%m%d", errors="coerce").dt.year
+            if compact_date else pd.to_numeric(frame[year_key], errors="coerce")
+        )
         mask &= years.between(*period)
         for c in countries:
             lo, hi = coverage[c]

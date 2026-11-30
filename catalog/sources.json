@@ -677,5 +677,40 @@
     "status": "unavailable",
     "http": 404,
     "detail": "PDF 경로 미발견 · 해당 버전의 QMD 지침으로 대조"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/577ca04282d14688cb14f6559eb27b52bdc50dfc/legislators-current.csv",
+    "checked": "2026-11-30",
+    "title": "미국 연방의회 의원 명부 · 2026년 9월 24일판",
+    "status": "data_read",
+    "detail": "CSV 전체 수신 및 파싱 · 539행 · 36열 · 식별키 유일성 및 SHA-256 확인"
+  },
+  {
+    "url": "https://github.com/unitedstates/congress-legislators/blob/2b1fe728159fe5f5e145277794106e800719eb50/README.md",
+    "checked": "2026-11-30",
+    "title": "README · 의원 식별자와 임기 필드",
+    "status": "document_read",
+    "detail": "고정 버전의 변수 정의와 자료 범위 대조"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/OxCGRT/covid-policy-dataset/e7f66ee39654293b5c068efd2f195bd591dc27f6/data/OxCGRT_compact_national_v1.csv",
+    "checked": "2026-11-30",
+    "title": "옥스퍼드 코로나19 정부 대응 · 국가별 일별 정책",
+    "status": "data_read",
+    "detail": "CSV 전체 수신 및 파싱 · 202,760행 · 56열 · 식별키 유일성 및 SHA-256 확인"
+  },
+  {
+    "url": "https://github.com/OxCGRT/covid-policy-dataset/blob/e7f66ee39654293b5c068efd2f195bd591dc27f6/documentation_and_codebook.md",
+    "checked": "2026-11-30",
+    "title": "OxCGRT 기술 문서·정책 지표 코드북",
+    "status": "document_read",
+    "detail": "고정 버전의 변수 정의와 자료 범위 대조"
+  },
+  {
+    "url": "https://www.poliscidata.com/pages/statisticalDataCollections.php",
+    "checked": "2026-11-30",
+    "title": "PoliSciData · Statistical Data Collections",
+    "status": "page_read",
+    "detail": "원문 313개 표제·대표 URL·보조 링크를 대조했다. 항목별 기록은 catalog/collections.json에 있다."
   }
 ]

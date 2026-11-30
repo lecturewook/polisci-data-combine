@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-18",
+  "as_of": "2026-11-30",
   "categories": {
     "election": "선거·정당·투표",
     "attitudes": "정치태도·참여·신뢰",
@@ -241,6 +241,18 @@
       "name": "Pew Research Center",
       "source_urls": [
         "https://github.com/pewresearch/pewmethods"
+      ]
+    },
+    "The @unitedstates Project": {
+      "name": "The @unitedstates Project",
+      "source_urls": [
+        "https://github.com/unitedstates/congress-legislators"
+      ]
+    },
+    "Oxford COVID-19 Government Response Tracker": {
+      "name": "Oxford COVID-19 Government Response Tracker",
+      "source_urls": [
+        "https://github.com/OxCGRT/covid-policy-dataset"
       ]
     }
   },
@@ -1460,6 +1472,75 @@
       "scope": "national",
       "caution": "발췌본에는 조사 변수 14개가 있다. 전화 표집틀별 가중치와 전체 가중치의 적용대상을 구분한다.",
       "default_release": "pew-dec13-release"
+    },
+    "us-roster": {
+      "id": "us-roster",
+      "name": "미국 연방의회 의원 명부 · 2026년 9월 24일판",
+      "aliases": [
+        "@unitedstates Project, The",
+        "Congress Legislators",
+        "legislators-current"
+      ],
+      "category": "legislature",
+      "topics": [
+        "정치 대표성",
+        "정당",
+        "미국 의회",
+        "의원 명부"
+      ],
+      "design": "single_cross",
+      "unit": "의원",
+      "individual_panel": false,
+      "population": "2026년 9월 24일 배포 파일에 수록된 미국 연방의원과 하원 대표",
+      "summary": "539명의 의원 식별자와 소속 정당·주·의회 구분을 담은 단면 자료다. 의원 표결이나 선거 결과와 연결할 때 Bioguide ID를 사용할 수 있다.",
+      "political_use": "의원 단위 대표성 비교와 공개 식별자 연결",
+      "producer": "The @unitedstates Project",
+      "distributor": "The @unitedstates Project",
+      "source_url": "https://github.com/unitedstates/congress-legislators",
+      "project_regions": [
+        "US"
+      ],
+      "scope": "national",
+      "caution": "하원 대표를 포함한다. 명부의 기준일 이후 변동은 다음 판본에서 확인한다.",
+      "default_release": "us-roster-release"
+    },
+    "oxcgrt-national": {
+      "id": "oxcgrt-national",
+      "name": "옥스퍼드 코로나19 정부 대응 · 국가별 일별 정책",
+      "aliases": [
+        "Oxford COVID-19 Gov't Response Tracker",
+        "OxCGRT",
+        "Oxford COVID-19 Government Response Tracker"
+      ],
+      "category": "policy",
+      "topics": [
+        "인구 보건",
+        "정책 효과평가",
+        "국가별 정책 도입",
+        "한국·미국 비교"
+      ],
+      "design": "admin",
+      "unit": "국가·지역–일",
+      "individual_panel": false,
+      "population": "OxCGRT 국가별 compact 파일이 다루는 185개 국가·지역과 2020~2022년의 날짜",
+      "summary": "2020년 1월 1일~2022년 12월 31일의 보건·이동·경제지원 정책을 기록했다. 한국(KOR)과 미국(USA)의 정책 시행 시점과 강도를 일 단위로 비교할 수 있다.",
+      "political_use": "정책 도입 시점 비교와 효과평가 설계",
+      "producer": "Oxford COVID-19 Government Response Tracker",
+      "distributor": "Oxford COVID-19 Government Response Tracker",
+      "source_url": "https://github.com/OxCGRT/covid-policy-dataset",
+      "project_regions": [
+        "KR",
+        "JP",
+        "CN",
+        "TW",
+        "US",
+        "GB",
+        "WE",
+        "INT"
+      ],
+      "scope": "international",
+      "caution": "정책 강도는 정부 조치의 지표다. 정책 효과를 추정하려면 별도의 비교 설계와 결과변수가 필요하다. 개별 지표의 결측은 코드북을 확인한다.",
+      "default_release": "oxcgrt-national-release"
     }
   },
   "releases": {
@@ -3989,6 +4070,876 @@
       "checked": "2026-11-18",
       "download_stage": 5,
       "analysis_status": "not_run"
+    },
+    "us-roster-release": {
+      "id": "us-roster-release",
+      "dataset": "us-roster",
+      "version": "577ca04282d14688cb14f6559eb27b52bdc50dfc",
+      "release_date": "2026-09-24",
+      "waves": null,
+      "years": [
+        2026,
+        2026
+      ],
+      "countries": {
+        "US": [
+          2026,
+          2026
+        ]
+      },
+      "regions": [
+        "US"
+      ],
+      "geography_basis": "고정판에 수록된 미국 연방의회 의원",
+      "files": [
+        "us-roster-csv"
+      ],
+      "formats": [
+        "csv"
+      ],
+      "languages": [
+        "en"
+      ],
+      "encoding": "UTF-8",
+      "keys": [
+        "bioguide_id"
+      ],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "direct",
+      "authentication": null,
+      "access_note": "제작자의 고정 배포판 CSV를 내려받으면 크기와 SHA-256을 대조한다.",
+      "terms": "CC0 1.0",
+      "citation": "The @unitedstates Project, congress-legislators, 2026-09-24 CSV.",
+      "documentation": [
+        {
+          "title": "README · 의원 식별자와 임기 필드",
+          "url": "https://github.com/unitedstates/congress-legislators/blob/2b1fe728159fe5f5e145277794106e800719eb50/README.md",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://raw.githubusercontent.com/unitedstates/congress-legislators/577ca04282d14688cb14f6559eb27b52bdc50dfc/legislators-current.csv",
+        "https://github.com/unitedstates/congress-legislators/blob/2b1fe728159fe5f5e145277794106e800719eb50/README.md"
+      ],
+      "verification": "file_and_dictionary",
+      "checked": "2026-11-30",
+      "download_stage": 5,
+      "analysis_status": "not_run"
+    },
+    "oxcgrt-national-release": {
+      "id": "oxcgrt-national-release",
+      "dataset": "oxcgrt-national",
+      "version": "e7f66ee39654293b5c068efd2f195bd591dc27f6",
+      "release_date": "2023-06-26",
+      "waves": null,
+      "years": [
+        2020,
+        2022
+      ],
+      "countries": {
+        "ABW": [
+          2020,
+          2022
+        ],
+        "AFG": [
+          2020,
+          2022
+        ],
+        "AGO": [
+          2020,
+          2022
+        ],
+        "ALB": [
+          2020,
+          2022
+        ],
+        "AND": [
+          2020,
+          2022
+        ],
+        "ARE": [
+          2020,
+          2022
+        ],
+        "ARG": [
+          2020,
+          2022
+        ],
+        "AUS": [
+          2020,
+          2022
+        ],
+        "AUT": [
+          2020,
+          2022
+        ],
+        "AZE": [
+          2020,
+          2022
+        ],
+        "BDI": [
+          2020,
+          2022
+        ],
+        "BEL": [
+          2020,
+          2022
+        ],
+        "BEN": [
+          2020,
+          2022
+        ],
+        "BFA": [
+          2020,
+          2022
+        ],
+        "BGD": [
+          2020,
+          2022
+        ],
+        "BGR": [
+          2020,
+          2022
+        ],
+        "BHR": [
+          2020,
+          2022
+        ],
+        "BHS": [
+          2020,
+          2022
+        ],
+        "BIH": [
+          2020,
+          2022
+        ],
+        "BLR": [
+          2020,
+          2022
+        ],
+        "BLZ": [
+          2020,
+          2022
+        ],
+        "BMU": [
+          2020,
+          2022
+        ],
+        "BOL": [
+          2020,
+          2022
+        ],
+        "BRA": [
+          2020,
+          2022
+        ],
+        "BRB": [
+          2020,
+          2022
+        ],
+        "BRN": [
+          2020,
+          2022
+        ],
+        "BTN": [
+          2020,
+          2022
+        ],
+        "BWA": [
+          2020,
+          2022
+        ],
+        "CAF": [
+          2020,
+          2022
+        ],
+        "CAN": [
+          2020,
+          2022
+        ],
+        "CHE": [
+          2020,
+          2022
+        ],
+        "CHL": [
+          2020,
+          2022
+        ],
+        "CHN": [
+          2020,
+          2022
+        ],
+        "CIV": [
+          2020,
+          2022
+        ],
+        "CMR": [
+          2020,
+          2022
+        ],
+        "COD": [
+          2020,
+          2022
+        ],
+        "COG": [
+          2020,
+          2022
+        ],
+        "COL": [
+          2020,
+          2022
+        ],
+        "CPV": [
+          2020,
+          2022
+        ],
+        "CRI": [
+          2020,
+          2022
+        ],
+        "CUB": [
+          2020,
+          2022
+        ],
+        "CYP": [
+          2020,
+          2022
+        ],
+        "CZE": [
+          2020,
+          2022
+        ],
+        "DEU": [
+          2020,
+          2022
+        ],
+        "DJI": [
+          2020,
+          2022
+        ],
+        "DMA": [
+          2020,
+          2022
+        ],
+        "DNK": [
+          2020,
+          2022
+        ],
+        "DOM": [
+          2020,
+          2022
+        ],
+        "DZA": [
+          2020,
+          2022
+        ],
+        "ECU": [
+          2020,
+          2022
+        ],
+        "EGY": [
+          2020,
+          2022
+        ],
+        "ERI": [
+          2020,
+          2022
+        ],
+        "ESP": [
+          2020,
+          2022
+        ],
+        "EST": [
+          2020,
+          2022
+        ],
+        "ETH": [
+          2020,
+          2022
+        ],
+        "FIN": [
+          2020,
+          2022
+        ],
+        "FJI": [
+          2020,
+          2022
+        ],
+        "FRA": [
+          2020,
+          2022
+        ],
+        "FRO": [
+          2020,
+          2022
+        ],
+        "GAB": [
+          2020,
+          2022
+        ],
+        "GBR": [
+          2020,
+          2022
+        ],
+        "GEO": [
+          2020,
+          2022
+        ],
+        "GHA": [
+          2020,
+          2022
+        ],
+        "GIN": [
+          2020,
+          2022
+        ],
+        "GMB": [
+          2020,
+          2022
+        ],
+        "GRC": [
+          2020,
+          2022
+        ],
+        "GRL": [
+          2020,
+          2022
+        ],
+        "GTM": [
+          2020,
+          2022
+        ],
+        "GUM": [
+          2020,
+          2022
+        ],
+        "GUY": [
+          2020,
+          2022
+        ],
+        "HKG": [
+          2020,
+          2022
+        ],
+        "HND": [
+          2020,
+          2022
+        ],
+        "HRV": [
+          2020,
+          2022
+        ],
+        "HTI": [
+          2020,
+          2022
+        ],
+        "HUN": [
+          2020,
+          2022
+        ],
+        "IDN": [
+          2020,
+          2022
+        ],
+        "IND": [
+          2020,
+          2022
+        ],
+        "IRL": [
+          2020,
+          2022
+        ],
+        "IRN": [
+          2020,
+          2022
+        ],
+        "IRQ": [
+          2020,
+          2022
+        ],
+        "ISL": [
+          2020,
+          2022
+        ],
+        "ISR": [
+          2020,
+          2022
+        ],
+        "ITA": [
+          2020,
+          2022
+        ],
+        "JAM": [
+          2020,
+          2022
+        ],
+        "JOR": [
+          2020,
+          2022
+        ],
+        "JPN": [
+          2020,
+          2022
+        ],
+        "KAZ": [
+          2020,
+          2022
+        ],
+        "KEN": [
+          2020,
+          2022
+        ],
+        "KGZ": [
+          2020,
+          2022
+        ],
+        "KHM": [
+          2020,
+          2022
+        ],
+        "KIR": [
+          2020,
+          2022
+        ],
+        "KOR": [
+          2020,
+          2022
+        ],
+        "KWT": [
+          2020,
+          2022
+        ],
+        "LAO": [
+          2020,
+          2022
+        ],
+        "LBN": [
+          2020,
+          2022
+        ],
+        "LBR": [
+          2020,
+          2022
+        ],
+        "LBY": [
+          2020,
+          2022
+        ],
+        "LIE": [
+          2020,
+          2022
+        ],
+        "LKA": [
+          2020,
+          2022
+        ],
+        "LSO": [
+          2020,
+          2022
+        ],
+        "LTU": [
+          2020,
+          2022
+        ],
+        "LUX": [
+          2020,
+          2022
+        ],
+        "LVA": [
+          2020,
+          2022
+        ],
+        "MAC": [
+          2020,
+          2022
+        ],
+        "MAR": [
+          2020,
+          2022
+        ],
+        "MCO": [
+          2020,
+          2022
+        ],
+        "MDA": [
+          2020,
+          2022
+        ],
+        "MDG": [
+          2020,
+          2022
+        ],
+        "MEX": [
+          2020,
+          2022
+        ],
+        "MLI": [
+          2020,
+          2022
+        ],
+        "MLT": [
+          2020,
+          2022
+        ],
+        "MMR": [
+          2020,
+          2022
+        ],
+        "MNG": [
+          2020,
+          2022
+        ],
+        "MOZ": [
+          2020,
+          2022
+        ],
+        "MRT": [
+          2020,
+          2022
+        ],
+        "MUS": [
+          2020,
+          2022
+        ],
+        "MWI": [
+          2020,
+          2022
+        ],
+        "MYS": [
+          2020,
+          2022
+        ],
+        "NAM": [
+          2020,
+          2022
+        ],
+        "NER": [
+          2020,
+          2022
+        ],
+        "NGA": [
+          2020,
+          2022
+        ],
+        "NIC": [
+          2020,
+          2022
+        ],
+        "NLD": [
+          2020,
+          2022
+        ],
+        "NOR": [
+          2020,
+          2022
+        ],
+        "NPL": [
+          2020,
+          2022
+        ],
+        "NZL": [
+          2020,
+          2022
+        ],
+        "OMN": [
+          2020,
+          2022
+        ],
+        "PAK": [
+          2020,
+          2022
+        ],
+        "PAN": [
+          2020,
+          2022
+        ],
+        "PER": [
+          2020,
+          2022
+        ],
+        "PHL": [
+          2020,
+          2022
+        ],
+        "PNG": [
+          2020,
+          2022
+        ],
+        "POL": [
+          2020,
+          2022
+        ],
+        "PRI": [
+          2020,
+          2022
+        ],
+        "PRT": [
+          2020,
+          2022
+        ],
+        "PRY": [
+          2020,
+          2022
+        ],
+        "PSE": [
+          2020,
+          2022
+        ],
+        "QAT": [
+          2020,
+          2022
+        ],
+        "RKS": [
+          2020,
+          2022
+        ],
+        "ROU": [
+          2020,
+          2022
+        ],
+        "RUS": [
+          2020,
+          2022
+        ],
+        "RWA": [
+          2020,
+          2022
+        ],
+        "SAU": [
+          2020,
+          2022
+        ],
+        "SDN": [
+          2020,
+          2022
+        ],
+        "SEN": [
+          2020,
+          2022
+        ],
+        "SGP": [
+          2020,
+          2022
+        ],
+        "SLB": [
+          2020,
+          2022
+        ],
+        "SLE": [
+          2020,
+          2022
+        ],
+        "SLV": [
+          2020,
+          2022
+        ],
+        "SMR": [
+          2020,
+          2022
+        ],
+        "SOM": [
+          2020,
+          2022
+        ],
+        "SRB": [
+          2020,
+          2022
+        ],
+        "SSD": [
+          2020,
+          2022
+        ],
+        "SUR": [
+          2020,
+          2022
+        ],
+        "SVK": [
+          2020,
+          2022
+        ],
+        "SVN": [
+          2020,
+          2022
+        ],
+        "SWE": [
+          2020,
+          2022
+        ],
+        "SWZ": [
+          2020,
+          2022
+        ],
+        "SYC": [
+          2020,
+          2022
+        ],
+        "SYR": [
+          2020,
+          2022
+        ],
+        "TCD": [
+          2020,
+          2022
+        ],
+        "TGO": [
+          2020,
+          2022
+        ],
+        "THA": [
+          2020,
+          2022
+        ],
+        "TJK": [
+          2020,
+          2022
+        ],
+        "TKM": [
+          2020,
+          2022
+        ],
+        "TLS": [
+          2020,
+          2022
+        ],
+        "TON": [
+          2020,
+          2022
+        ],
+        "TTO": [
+          2020,
+          2022
+        ],
+        "TUN": [
+          2020,
+          2022
+        ],
+        "TUR": [
+          2020,
+          2022
+        ],
+        "TWN": [
+          2020,
+          2022
+        ],
+        "TZA": [
+          2020,
+          2022
+        ],
+        "UGA": [
+          2020,
+          2022
+        ],
+        "UKR": [
+          2020,
+          2022
+        ],
+        "URY": [
+          2020,
+          2022
+        ],
+        "USA": [
+          2020,
+          2022
+        ],
+        "UZB": [
+          2020,
+          2022
+        ],
+        "VEN": [
+          2020,
+          2022
+        ],
+        "VIR": [
+          2020,
+          2022
+        ],
+        "VNM": [
+          2020,
+          2022
+        ],
+        "VUT": [
+          2020,
+          2022
+        ],
+        "YEM": [
+          2020,
+          2022
+        ],
+        "ZAF": [
+          2020,
+          2022
+        ],
+        "ZMB": [
+          2020,
+          2022
+        ],
+        "ZWE": [
+          2020,
+          2022
+        ]
+      },
+      "regions": [
+        "KR",
+        "JP",
+        "CN",
+        "TW",
+        "US",
+        "GB",
+        "WE",
+        "INT"
+      ],
+      "geography_basis": "원자료의 CountryCode·Date 기준",
+      "files": [
+        "oxcgrt-national-csv"
+      ],
+      "formats": [
+        "csv"
+      ],
+      "languages": [
+        "en"
+      ],
+      "encoding": "UTF-8",
+      "keys": [
+        "CountryCode",
+        "Date"
+      ],
+      "time_key": "Date",
+      "country_key": "CountryCode",
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "direct",
+      "authentication": null,
+      "access_note": "제작자의 고정 배포판 CSV를 내려받으면 크기와 SHA-256을 대조한다.",
+      "terms": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+      "citation": "Oxford COVID-19 Government Response Tracker, Blavatnik School of Government, University of Oxford.",
+      "documentation": [
+        {
+          "title": "OxCGRT 기술 문서·정책 지표 코드북",
+          "url": "https://github.com/OxCGRT/covid-policy-dataset/blob/e7f66ee39654293b5c068efd2f195bd591dc27f6/documentation_and_codebook.md",
+          "kind": "guide"
+        },
+        {
+          "title": "CC BY 4.0 이용조건",
+          "url": "https://github.com/OxCGRT/covid-policy-dataset/blob/e7f66ee39654293b5c068efd2f195bd591dc27f6/LICENSE.txt",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://raw.githubusercontent.com/OxCGRT/covid-policy-dataset/e7f66ee39654293b5c068efd2f195bd591dc27f6/data/OxCGRT_compact_national_v1.csv",
+        "https://github.com/OxCGRT/covid-policy-dataset/blob/e7f66ee39654293b5c068efd2f195bd591dc27f6/documentation_and_codebook.md"
+      ],
+      "verification": "file_and_dictionary",
+      "checked": "2026-11-30",
+      "download_stage": 5,
+      "analysis_status": "not_run",
+      "year_format": "YYYYMMDD"
     }
   },
   "files": {
@@ -4283,6 +5234,138 @@
       ],
       "download_stage": 5,
       "mime": "application/octet-stream"
+    },
+    "us-roster-csv": {
+      "name": "legislators-current.csv",
+      "url": "https://raw.githubusercontent.com/unitedstates/congress-legislators/577ca04282d14688cb14f6559eb27b52bdc50dfc/legislators-current.csv",
+      "sha256": "428f54db6f95ec9cea75942ab37815412df4baa60afa1f614f40f7cd57017bf6",
+      "bytes": 181149,
+      "rows": 539,
+      "mime": "text/plain",
+      "id": "us-roster-csv",
+      "release": "us-roster-release",
+      "format": "csv",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "header": [
+        "last_name",
+        "first_name",
+        "middle_name",
+        "suffix",
+        "nickname",
+        "full_name",
+        "birthday",
+        "gender",
+        "type",
+        "state",
+        "district",
+        "senate_class",
+        "party",
+        "url",
+        "address",
+        "phone",
+        "contact_form",
+        "rss_url",
+        "twitter",
+        "twitter_id",
+        "facebook",
+        "youtube",
+        "youtube_id",
+        "mastodon",
+        "bioguide_id",
+        "thomas_id",
+        "opensecrets_id",
+        "lis_id",
+        "fec_ids",
+        "cspan_id",
+        "govtrack_id",
+        "votesmart_id",
+        "ballotpedia_id",
+        "washington_post_id",
+        "icpsr_id",
+        "wikipedia_id"
+      ],
+      "download_stage": 5,
+      "checked": "2026-11-30",
+      "missing_tokens": [
+        ""
+      ]
+    },
+    "oxcgrt-national-csv": {
+      "name": "OxCGRT_compact_national_v1.csv",
+      "url": "https://raw.githubusercontent.com/OxCGRT/covid-policy-dataset/e7f66ee39654293b5c068efd2f195bd591dc27f6/data/OxCGRT_compact_national_v1.csv",
+      "sha256": "fa5c95fa8f5e386517698cdc17581f7e3333348907c57ad8459c877580d0fe79",
+      "bytes": 43837034,
+      "rows": 202760,
+      "mime": "text/plain",
+      "id": "oxcgrt-national-csv",
+      "release": "oxcgrt-national-release",
+      "format": "csv",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "header": [
+        "CountryName",
+        "CountryCode",
+        "RegionName",
+        "RegionCode",
+        "Jurisdiction",
+        "Date",
+        "C1M_School closing",
+        "C1M_Flag",
+        "C2M_Workplace closing",
+        "C2M_Flag",
+        "C3M_Cancel public events",
+        "C3M_Flag",
+        "C4M_Restrictions on gatherings",
+        "C4M_Flag",
+        "C5M_Close public transport",
+        "C5M_Flag",
+        "C6M_Stay at home requirements",
+        "C6M_Flag",
+        "C7M_Restrictions on internal movement",
+        "C7M_Flag",
+        "C8EV_International travel controls",
+        "E1_Income support",
+        "E1_Flag",
+        "E2_Debt/contract relief",
+        "E3_Fiscal measures",
+        "E4_International support",
+        "H1_Public information campaigns",
+        "H1_Flag",
+        "H2_Testing policy",
+        "H3_Contact tracing",
+        "H4_Emergency investment in healthcare",
+        "H5_Investment in vaccines",
+        "H6M_Facial Coverings",
+        "H6M_Flag",
+        "H7_Vaccination policy",
+        "H7_Flag",
+        "H8M_Protection of elderly people",
+        "H8M_Flag",
+        "V1_Vaccine Prioritisation (summary)",
+        "V2A_Vaccine Availability (summary)",
+        "V2B_Vaccine age eligibility/availability age floor (general population summary)",
+        "V2C_Vaccine age eligibility/availability age floor (at risk summary)",
+        "V2D_Medically/ clinically vulnerable (Non-elderly)",
+        "V2E_Education",
+        "V2F_Frontline workers  (non healthcare)",
+        "V2G_Frontline workers  (healthcare)",
+        "V3_Vaccine Financial Support (summary)",
+        "V4_Mandatory Vaccination (summary)",
+        "ConfirmedCases",
+        "ConfirmedDeaths",
+        "MajorityVaccinated",
+        "PopulationVaccinated",
+        "StringencyIndex_Average",
+        "GovernmentResponseIndex_Average",
+        "ContainmentHealthIndex_Average",
+        "EconomicSupportIndex"
+      ],
+      "download_stage": 5,
+      "checked": "2026-11-30",
+      "missing_tokens": [
+        ""
+      ]
     }
   },
   "variables": [
@@ -4892,6 +5975,105 @@
       "derivation": null,
       "evidence": "https://github.com/pewresearch/pewmethods/blob/d7c0481736d1b8453b0f186f2ebdfd6b01c172f4/man/dec13_excerpt.Rd",
       "location": "dec13_excerpt.Rd 및 RData 객체의 weight 변수 label·levels"
+    },
+    {
+      "dataset": "us-roster",
+      "release": "us-roster-release",
+      "name": "bioguide_id",
+      "concept": "미국 의회 인명록 식별자",
+      "type": "string",
+      "original_question": null,
+      "categories": null,
+      "population": "2026년 9월 24일 배포 파일에 수록된 미국 연방의원과 하원 대표",
+      "wave": "577ca04282d14688cb14f6559eb27b52bdc50dfc",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/unitedstates/congress-legislators/blob/2b1fe728159fe5f5e145277794106e800719eb50/README.md",
+      "location": "README · 의원 식별자와 임기 필드"
+    },
+    {
+      "dataset": "us-roster",
+      "release": "us-roster-release",
+      "name": "type",
+      "concept": "의회 구분",
+      "type": "categorical",
+      "original_question": null,
+      "categories": {
+        "sen": "상원",
+        "rep": "하원 의원·대표"
+      },
+      "population": "2026년 9월 24일 배포 파일에 수록된 미국 연방의원과 하원 대표",
+      "wave": "577ca04282d14688cb14f6559eb27b52bdc50dfc",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/unitedstates/congress-legislators/blob/2b1fe728159fe5f5e145277794106e800719eb50/README.md",
+      "location": "README · 의원 식별자와 임기 필드"
+    },
+    {
+      "dataset": "us-roster",
+      "release": "us-roster-release",
+      "name": "party",
+      "concept": "수록된 최근 임기의 정당",
+      "type": "categorical",
+      "original_question": null,
+      "categories": null,
+      "population": "2026년 9월 24일 배포 파일에 수록된 미국 연방의원과 하원 대표",
+      "wave": "577ca04282d14688cb14f6559eb27b52bdc50dfc",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/unitedstates/congress-legislators/blob/2b1fe728159fe5f5e145277794106e800719eb50/README.md",
+      "location": "README · 의원 식별자와 임기 필드"
+    },
+    {
+      "dataset": "oxcgrt-national",
+      "release": "oxcgrt-national-release",
+      "name": "CountryCode",
+      "concept": "배포판의 국가·지역 코드",
+      "type": "string",
+      "original_question": null,
+      "categories": null,
+      "population": "OxCGRT 국가별 compact 파일이 다루는 185개 국가·지역과 2020~2022년의 날짜",
+      "wave": "e7f66ee39654293b5c068efd2f195bd591dc27f6",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/OxCGRT/covid-policy-dataset/blob/e7f66ee39654293b5c068efd2f195bd591dc27f6/documentation_and_codebook.md",
+      "location": "OxCGRT 기술 문서·정책 지표 코드북"
+    },
+    {
+      "dataset": "oxcgrt-national",
+      "release": "oxcgrt-national-release",
+      "name": "Date",
+      "concept": "관측일(YYYYMMDD)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "OxCGRT 국가별 compact 파일이 다루는 185개 국가·지역과 2020~2022년의 날짜",
+      "wave": "e7f66ee39654293b5c068efd2f195bd591dc27f6",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/OxCGRT/covid-policy-dataset/blob/e7f66ee39654293b5c068efd2f195bd591dc27f6/documentation_and_codebook.md",
+      "location": "OxCGRT 기술 문서·정책 지표 코드북"
+    },
+    {
+      "dataset": "oxcgrt-national",
+      "release": "oxcgrt-national-release",
+      "name": "StringencyIndex_Average",
+      "concept": "정책 엄격성 지수(평균판, 0~100)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "OxCGRT 국가별 compact 파일이 다루는 185개 국가·지역과 2020~2022년의 날짜",
+      "wave": "e7f66ee39654293b5c068efd2f195bd591dc27f6",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/OxCGRT/covid-policy-dataset/blob/e7f66ee39654293b5c068efd2f195bd591dc27f6/documentation_and_codebook.md",
+      "location": "OxCGRT 기술 문서·정책 지표 코드북"
     }
   ],
   "portals": [

@@ -23,12 +23,13 @@ STATIC = {
     "/index.html": ROOT / "index.html",
     **{
         "/web/" + f: ROOT / "web" / f
-        for f in ("app.js", "journals.js", "style.css", "east-asia.png")
+        for f in ("app.js", "journals.js", "collections.js", "style.css", "east-asia.png")
     },
     **{
         "/catalog/" + f: ROOT / "catalog" / f
         for f in (
             "journals.json",
+            "collections.json",
             "methods.json",
             "journal-sources.json",
             "journal-index.json.gz",

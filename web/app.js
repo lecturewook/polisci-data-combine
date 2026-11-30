@@ -52,6 +52,7 @@ function save(k, v) {
   }
 }
 let C,
+  directory,
   S = [],
   live = false,
   active = saved("project", null),
@@ -221,7 +222,7 @@ function resultList() {
       (!f.to || (r.years && r.years[0] <= Number(f.to))) &&
       (!f.comparison ||
         (f.comparison === "confirmed"
-          ? d.id === "ert"
+          ? ["ert", "oxcgrt-national"].includes(d.id)
           : f.comparison === "common"
             ? ["wvs", "cses", "issp", "ert"].includes(d.id)
             : d.comparison_priority === 2)) &&
@@ -276,7 +277,7 @@ function explore() {
    .join("")}</div></section>
  <section class="filters" aria-label="검색 필터"><div class="filterline"><strong>대상 지역</strong>${regionButtons}${btn("filter", icon("filter") + "상세 필터", "morefilter", 'aria-expanded="' + filterOpen + '"')}</div>
  ${filterOpen ? `<div class="filtergrid">${field("panel", "개인 추적 패널", { yes: "포함", no: "그 외" })}${field("design", "자료설계", C.designs)}${field("unit", "분석단위", Object.fromEntries([...new Set(Object.values(C.datasets).map((d) => d.unit))].map((x) => [x, x])))}${field("access", "접근 방식", accessText)}${field("format", "배포 형식", { native: "R·Stata 등 통계 파일", dta: "Stata DTA", rds: "RDS", rdata: "RData", csv: "CSV" })}<label>시작 연도<input class="form-input" type="number" min="1700" max="2200" data-filter="from" value="${esc(filters.from)}"></label><label>종료 연도<input class="form-input" type="number" min="1700" max="2200" data-filter="to" value="${esc(filters.to)}"></label>${field("comparison", "동아시아–서양 비교", { confirmed: "양쪽 국가·지표 확인", common: "동일 프로젝트 우선", module: "공통 모듈 검토" })}</div><p class="muted">지역은 조사 대상 기준입니다. 국제자료의 개별 국가는 배포판에서 확인한 경우에 표시합니다.</p>` : ""}</section>
- <section id="results" aria-label="자료 목록">${resultList()}</section>`;
+ <section id="results" aria-label="자료 목록">${directoryTeaser(query)}${resultList()}</section>`;
 }
 function details(i) {
   const d = ds(i),
@@ -360,10 +361,12 @@ function makeSpec() {
   };
 }
 function downloadJSON(name, v) {
-  const b = new Blob([JSON.stringify(v, null, 2) + "\n"], {
+  downloadBlob(name, new Blob([JSON.stringify(v, null, 2) + "\n"], {
     type: "application/json;charset=utf-8",
-  });
-  const u = URL.createObjectURL(b),
+  }));
+}
+function downloadBlob(name, blob) {
+  const u = URL.createObjectURL(blob),
     a = document.createElement("a");
   a.href = u;
   a.download = name;
@@ -467,12 +470,16 @@ function repaint() {
     journalPage();
     return;
   }
+  if (view === "collections") {
+    collectionPage();
+    return;
+  }
   $("#main").innerHTML =
     view === "explore" ? explore() : view === "work" ? work() : guide();
 }
 function navigate() {
-  const route = location.hash.slice(1) || document.body.dataset.start;
-  view = ["work", "guide", "journals"].includes(route)
+  const route = location.hash.slice(1).split("?")[0] || document.body.dataset.start;
+  view = ["work", "guide", "journals", "collections"].includes(route)
     ? route
     : "explore";
   repaint();
@@ -782,14 +789,15 @@ window.addEventListener("hashchange", () => {
   try {
     if (window.POLIHUB_OFFLINE) {
       C = window.POLIHUB_OFFLINE.catalog;
+      directory = window.POLIHUB_OFFLINE.collections;
       S = window.POLIHUB_OFFLINE.sources;
       $("#catalog-download").onclick = (e) => {
         e.preventDefault();
         downloadJSON("catalog.json", C);
       };
     } else {
-      [C, S] = await Promise.all(
-        ["catalog/catalog.json", "catalog/sources.json"].map((u) =>
+      [C, S, directory] = await Promise.all(
+        ["catalog/catalog.json", "catalog/sources.json", "catalog/collections.json"].map((u) =>
           fetch(u).then((r) => {
             if (!r.ok) throw Error("카탈로그 읽기 실패");
             return r.json();

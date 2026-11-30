@@ -2,7 +2,7 @@
 
 **[PoliHub-v7.html 다운로드](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v7-44642268512-1/PoliHub-v7.html)** · [v7 Release](https://github.com/lecturewook/polisci-data-combine/releases/tag/polihub-v7-44642268512-1) · [이전 v6](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v6-44513527044-1/PoliHub-v6.html) · [이전 v5](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v5-44434383132-1/PoliHub-v5.html) · [배포 기록](https://github.com/lecturewook/polisci-data-combine/releases)
 
-한국과 동아시아를 중심으로 선거, 정치태도, 의회, 행정, 정책, 민주주의 자료를 찾고 연구별로 수집하는 도구다. 화면과 Python CLI가 같은 카탈로그를 읽는다. 원자료 카탈로그 기준일은 2026년 11월 18일이다. 69개 저널의 논문·방법론 색인에는 별도로 수집 기간과 갱신일을 표시한다.
+한국과 동아시아를 중심으로 선거, 정치태도, 의회, 행정, 정책, 민주주의 자료를 찾고 연구별로 수집하는 도구다. 화면과 Python CLI가 같은 카탈로그를 읽는다. 원자료 카탈로그와 PoliSciData 자료원 색인의 기준일은 2026년 11월 30일이다. 69개 저널의 논문·방법론 색인에는 별도로 수집 기간과 갱신일을 표시한다.
 
 ## 시작하기
 
@@ -66,13 +66,32 @@ python -m polihub status --spec studies/my/study.json
 - [실제 시험 결과 및 확인이 필요한 항목](docs/VALIDATION.md)
 - [검증 결과 JSON](docs/readiness.json)
 
-기본 화면에는 대표자료 7개가 나온다. 국가 필터는 자료 대상 지역을 사용한다. 국제조사의 프로젝트 범위와 개별 배포판 국가표는 따로 보관한다. 접근하지 못한 배포판의 기간·수록국·변수·표본 수는 미확인 상태다. 포털·조건부 패널 후보·선별 보류 자료는 이용 안내에서 확인한다.
+자료 탐색의 첫 화면에는 대표자료 7개가 나온다. 국가 필터는 자료 대상 지역을 사용한다. 국제조사의 프로젝트 범위와 개별 배포판 국가표는 따로 보관한다. 접근하지 못한 배포판의 기간·수록국·변수·표본 수는 미확인 상태다. 포털·조건부 패널 후보·선별 보류 자료는 이용 안내에서 확인한다.
 
 기능 시험은 `python -m unittest discover -s tests -v`로 실행한다. 단독 HTML과 원자료 없는 소스 묶음은 `python scripts/package.py --out /원하는/폴더`로 만든다. 지도는 Natural Earth의 공용 도메인 1:110m 국가 경계로 그렸다. [Natural Earth 원본](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson)
 
+## PoliSciData 자료원 색인
+
+v8의 첫 화면에서 PoliSciData의 313개 항목을 원문 제목과 한국어 설명으로 찾을 수 있다. 원문에 실린 대표 주소는 309개이고 보조 링크는 31개다. 원문 ID가 다르면 같은 제목이나 같은 주소여도 각각 보존했다. 예를 들어 `Zenodo`로 검색하면 원문에 적힌 **Zenobo - Open Access Data Repository**가 열린다. [원문 목록](https://www.poliscidata.com/pages/statisticalDataCollections.php) · [제목·한국어 설명·주소 확인 기록](catalog/collections.json)
+
+연구 주제와 관심 지역을 함께 고를 수 있다. **인구·가구·보건**, **이주·난민·시민권**, **선거·투표 행동**, **인종·민족·정치 대표성** 등의 필터가 있다. 검색 결과 전체를 CSV(Excel용 UTF-8)나 JSON으로 내보낼 수 있다. 제목은 원문에 실린 배포처를 열고, 자료가 연결된 항목에서는 코드북이나 연구 작업공간의 배포판으로 바로 이동한다.
+
+원문에 실린 서로 다른 340개 주소에서 최초 HTTP 응답 또는 조회를 중단한 이유를 기록했다. 대표 주소 309개 중 정상 응답 224개, 이동 응답 17개, 접근 제한 29개, 자동 조회 제한 7개, 정책 미확인 27개, 대기시간으로 미조회 3개, 응답 오류 2개였다. 주소가 열려도 개별 마이크로데이터에 기관 등록이나 신청이 필요할 수 있다. 예테보리대의 두 원주소에는 별도로 확인한 QoG와 스웨덴 선거조사 배포 경로도 표시했다.
+
+연구 작업공간 카탈로그는 44개 자료로 구성되며 고정 파일 10개에 크기와 SHA-256을 기록했다. 이번에 검증한 미국 연방의원 명부(539명)와 OxCGRT 국가별 정책 파일(185개 국가·지역, 2020~2022년 202,760행)은 **자료 연결 → 검증한 직접 다운로드**로 찾을 수 있다. 한국(KOR)과 미국(USA)은 각각 1,096일이다. [미국 의원 명부와 변수 설명](https://github.com/unitedstates/congress-legislators) · [옥스퍼드대 배포판과 코드북](https://github.com/OxCGRT/covid-policy-dataset)
+
+```bash
+python -m scripts.check_collections --compare catalog/collections.json --out /tmp/poliscidata.json
+python -m scripts.check_collection_links /tmp/poliscidata.json --out /tmp/poliscidata-access.json
+python -m polihub plan --ids us-roster oxcgrt-national --spec studies/policy/study.json
+python -m polihub acquire --spec studies/policy/study.json
+```
+
+자료원 점검 명령에는 `requirements-journals.txt`의 패키지가 필요하다. GitHub Actions의 **PoliSciData 원문 자료 목록 대조**에서도 수동으로 대조할 수 있다. 원문에 추가되거나 수정된 항목은 ID를 확인해 한국어 설명과 함께 반영한다. 단독 HTML의 검색과 결과 내보내기는 오프라인에서 동작하며, 제공처·코드북 열람과 원자료 다운로드에는 인터넷 연결이 필요하다.
+
 ## 저널·방법론 색인
 
-독립 HTML을 브라우저에서 열면 저널 색인이 먼저 표시된다. 상단 메뉴에서 원자료 탐색과 연구 작업공간으로 이동할 수 있다. 저널 화면에서 출처별 응답, 분야별 저널 목록, 연도별 근거 확보율을 확인할 수 있다. 관심사별 저널에서 인구학·인구정책, 국제이주·난민, 인종·민족과 대표성, 선거·정당일체감, 인과추론·정책평가, 한국 전문 저널, 동아시아 지역연구, 미국, 정치학 종합 중 하나를 고르면 해당 저널의 발행 목록과 방법 그래프가 함께 바뀐다. v7에서 추가한 18종은 각 저널의 선정 이유와 근거 출처를 열 수 있다.
+상단 **저널·방법론**에서 누적 저널 색인을 연다. 상단 메뉴에서 원자료 탐색과 연구 작업공간으로 이동할 수 있다. 저널 화면에서 출처별 응답, 분야별 저널 목록, 연도별 근거 확보율을 확인할 수 있다. 관심사별 저널에서 인구학·인구정책, 국제이주·난민, 인종·민족과 대표성, 선거·정당일체감, 인과추론·정책평가, 한국 전문 저널, 동아시아 지역연구, 미국, 정치학 종합 중 하나를 고르면 해당 저널의 발행 목록과 방법 그래프가 함께 바뀐다. v7에서 추가한 18종은 각 저널의 선정 이유와 근거 출처를 열 수 있다.
 
 방법 그래프의 초록색 위 막대는 해당 방법의 적용을 확인한 논문을, 황토색 아래 막대는 방법명 단서만 찾은 논문을 센다. 논문을 선택하면 방법을 확인한 위치, 초록의 출처, Google Scholar에서 원제목을 검색하는 링크가 나온다. 저널별 확보 현황에서 연도별 초록 확인 편수와 분모를 볼 수 있다.
 

@@ -10,7 +10,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ['catalog/site-version', 'catalog/journals.json', 'catalog/reviewed-papers.json', 'catalog/journal-identities.json', '.github/workflows/journals.yml']
+    paths: ['catalog/site-version', 'catalog/collections.json', 'catalog/catalog.json', 'catalog/sources.json', 'catalog/journals.json', 'catalog/methods.json', 'catalog/journal-sources.json', 'catalog/reviewed-papers.json', 'catalog/journal-identities.json', 'polihub/journal*.py', 'web/**', 'index.html', 'scripts/package.py', '.github/workflows/journals.yml']
 permissions: {}
 concurrency:
   group: polihub-journal-publication
@@ -29,19 +29,35 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
           persist-credentials: false
       - id: base
         run: |
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo "asset=PoliHub-v$(cat catalog/site-version).html" >> "$GITHUB_OUTPUT"
+      - id: scope
+        name: 저널 재수집 범위 확인
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          refresh=true
+          if [[ "$GITHUB_EVENT_NAME" == push ]] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            if git diff --quiet "$BEFORE" HEAD -- catalog/journals.json catalog/methods.json catalog/journal-sources.json catalog/reviewed-papers.json catalog/journal-identities.json 'polihub/journal*.py'; then
+              refresh=false
+            fi
+          fi
+          echo "refresh=$refresh" >> "$GITHUB_OUTPUT"
       - name: 초록 확인 도구 설치
         run: |
           python -m venv "$RUNNER_TEMP/journal-tools"
           "$RUNNER_TEMP/journal-tools/bin/pip" install --disable-pip-version-check -r requirements-journals.txt
           echo "$RUNNER_TEMP/journal-tools/bin" >> "$GITHUB_PATH"
-      - name: 누적 수집·초록 확인 회귀 시험
-        run: python -m unittest discover -s tests -p 'test_journal*.py'
+      - name: 저널 누적 수집과 자료원 색인 회귀 시험
+        run: |
+          python -m unittest discover -s tests -p 'test_journal*.py'
+          python -m unittest discover -s tests -p 'test_collections.py'
       - name: 고정 시작일부터 수집
+        if: steps.scope.outputs.refresh == 'true'
         env:
           CROSSREF_MAILTO: ${{ vars.CROSSREF_MAILTO }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
@@ -52,7 +68,8 @@ jobs:
           if [[ "$RECHECK_ABSTRACTS" == "true" ]]; then args+=(--recheck-abstracts); fi
           python -m polihub.journals "${args[@]}" || rc=$?
           if [[ "$rc" != 0 && "$rc" != 2 ]]; then exit "$rc"; fi
-          python scripts/journal_summary.py >> "$GITHUB_STEP_SUMMARY"
+      - name: 배포본의 자료원과 저널 수집일 기록
+        run: python scripts/journal_summary.py >> "$GITHUB_STEP_SUMMARY"
       - name: 단일 파일 빌드
         run: python scripts/package.py --out . --versioned-only
       - uses: actions/upload-artifact@v4

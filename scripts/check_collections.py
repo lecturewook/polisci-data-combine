@@ -29,7 +29,7 @@ def extract(html):
         if not key.isdecimal():
             continue
         info = marker.find_previous(string=lambda value: value and value.strip().casefold() == "info")
-        if info is None:
+        if info is None or info.find_next("a", href=re.compile(r"linkChangeForm\.php")) is not marker:
             raise ValueError(f"{key} 항목의 안내 표지 누락")
 
         def resource_link(tag):

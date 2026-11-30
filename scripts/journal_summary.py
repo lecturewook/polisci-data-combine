@@ -12,8 +12,14 @@ from polihub.journal_records import counted
 state = read_index(INDEX)
 run = state["runs"][-1]
 counts = Counter(j["status"] for j in state["coverage"].values())
+directory = json.loads((CATALOG / "collections.json").read_text())
+records = directory["records"]
 print(
-    f"최초 수집 {state['start']} ~ {state['initial_end']} · 이번 수집 {run['date']} (한국 시간)\n"
+    f"PoliSciData 자료원 {len(records):,}개 · 대표 주소 {len({r['url'] for r in records}):,}개 · "
+    f"원문 대조 {directory['checked']}. 원문 제목과 한국어 설명을 검색하고 CSV·JSON으로 내보낼 수 있습니다.\n"
+)
+print(
+    f"저널 최초 수집 {state['start']} ~ {state['initial_end']} · 저널 최종 수집 {run['date']} (한국 시간)\n"
 )
 print(
     f"누적 발행 기록 {run['total']:,}건 · 신규 {run['added']:,} · 기존 보완 {run['updated']:,} · 중복 수신 {run['duplicates']:,}\n"

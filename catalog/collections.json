@@ -1,0 +1,5321 @@
+{
+  "source": "https://www.poliscidata.com/pages/statisticalDataCollections.php",
+  "source_title": "Statistical Data Collections",
+  "source_credit": "PoliSciData · Barry Edwards",
+  "checked": "2026-11-30",
+  "source_sha256": "a48e380e46c773515ddead2a1727301c714fb792306c9828d17198f09d465a1c",
+  "topics": {
+    "elections": {
+      "label": "선거·투표 행동",
+      "kind": "topic",
+      "aliases": [
+        "election",
+        "elections",
+        "voting behavior",
+        "voter turnout",
+        "투표율",
+        "선거행태"
+      ]
+    },
+    "opinion": {
+      "label": "여론·정당일체감",
+      "kind": "topic",
+      "aliases": [
+        "public opinion",
+        "party identity",
+        "party identification",
+        "당파성",
+        "유권자 태도"
+      ]
+    },
+    "representation": {
+      "label": "인종·민족·정치 대표성",
+      "kind": "topic",
+      "aliases": [
+        "race and ethnicity",
+        "race and ethnic",
+        "minority politics",
+        "representative politics",
+        "representation",
+        "소수집단",
+        "소수자",
+        "소수민족"
+      ]
+    },
+    "population": {
+      "label": "인구·가구·보건",
+      "kind": "topic",
+      "aliases": [
+        "demography",
+        "population",
+        "demographic policy",
+        "인구학",
+        "인구정책",
+        "고령화"
+      ]
+    },
+    "migration": {
+      "label": "이주·난민·시민권",
+      "kind": "topic",
+      "aliases": [
+        "migration",
+        "refugee",
+        "refugees",
+        "immigration",
+        "이민",
+        "강제이주"
+      ]
+    },
+    "policy": {
+      "label": "공공정책·행정",
+      "kind": "topic",
+      "aliases": [
+        "public policy",
+        "public administration",
+        "정부 정책"
+      ]
+    },
+    "economy": {
+      "label": "정치경제·불평등",
+      "kind": "topic",
+      "aliases": [
+        "political economy",
+        "inequality",
+        "사회경제"
+      ]
+    },
+    "law": {
+      "label": "사법·인권",
+      "kind": "topic",
+      "aliases": [
+        "justice",
+        "human rights",
+        "법원"
+      ]
+    },
+    "institutions": {
+      "label": "의회·정치제도",
+      "kind": "topic",
+      "aliases": [
+        "legislature",
+        "parliament",
+        "institutions",
+        "국회",
+        "입법"
+      ]
+    },
+    "democracy": {
+      "label": "민주주의·정치체제",
+      "kind": "topic",
+      "aliases": [
+        "democracy",
+        "regimes",
+        "민주화"
+      ]
+    },
+    "international": {
+      "label": "국제관계·분쟁",
+      "kind": "topic",
+      "aliases": [
+        "international relations",
+        "conflict",
+        "안보"
+      ]
+    },
+    "archives": {
+      "label": "자료 아카이브·분석 도구",
+      "kind": "topic",
+      "aliases": [
+        "archive",
+        "repository",
+        "methods",
+        "저장소",
+        "데이터 아카이브"
+      ]
+    },
+    "evaluation": {
+      "label": "정책 효과평가·실험",
+      "kind": "topic",
+      "aliases": [
+        "impact evaluation",
+        "policy evaluation",
+        "causal inference",
+        "인과추론",
+        "무작위 실험"
+      ]
+    },
+    "us": {
+      "label": "미국",
+      "kind": "region",
+      "aliases": [
+        "United States",
+        "USA",
+        "American"
+      ]
+    },
+    "eastasia": {
+      "label": "동아시아",
+      "kind": "region",
+      "aliases": [
+        "East Asia",
+        "East Asian"
+      ]
+    },
+    "korea": {
+      "label": "한국",
+      "kind": "region",
+      "aliases": [
+        "South Korea",
+        "Republic of Korea",
+        "Korean",
+        "대한민국"
+      ]
+    }
+  },
+  "access": {
+    "checked": "2026-11-30",
+    "urls": {
+      "http://archive.ipu.org/dem-e/gpr.htm": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://artsandsciences.sc.edu/poli/juri/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://artsandsciences.sc.edu/poli/juri/highcts.htm": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://barrolee.com/": {
+        "status": "policy_unknown"
+      },
+      "http://caucasusbarometer.org/en/datasets/": {
+        "status": "policy_unknown"
+      },
+      "http://comparativeconstitutionsproject.org/download-data/": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://comparativeconstitutionsproject.org/download-data/"
+      },
+      "http://cross-sub.org/": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://cross-sub.org/"
+      },
+      "http://cwed2.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://devecondata.blogspot.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://en.www.inegi.org.mx/default.html": {
+        "status": "policy_unknown"
+      },
+      "http://mediaproject.wesleyan.edu/dataaccess/": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://mediaproject.wesleyan.edu/dataaccess/"
+      },
+      "http://mqscores.wustl.edu/": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://mqscores.wustl.edu/"
+      },
+      "http://nber.org/ens/feldstein/ENSA_Dataset_BlueTOC.pdf": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://www.nber.org/ens/feldstein/ENSA_Dataset_BlueTOC.pdf"
+      },
+      "http://openeventdata.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://scdb.wustl.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://scdb.wustl.edu/data.php": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.equality-of-opportunity.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.equality-of-opportunity.org/data/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.girds.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.globalelectionsdatabase.com/index.php/index": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.humanrightsdata.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.impic-project.eu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.ines.tau.ac.il/": {
+        "status": "policy_unknown"
+      },
+      "http://www.jdsurvey.net/jds/jdsurveyAnalisis.jsp?ES_COL=101&Idioma=I&SeccionCol=01": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.latinobarometro.org/latOnline.jsp": {
+        "status": "policy_unknown"
+      },
+      "http://www.macrohistory.net/data/": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://www.macrohistory.net/data/"
+      },
+      "http://www.mar.umd.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.natcen.ac.uk/our-research/research/british-social-attitudes/": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://www.natcen.ac.uk/our-research/research/british-social-attitudes/"
+      },
+      "http://www.orspub.com/": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://ptn.infobase.com"
+      },
+      "http://www.paulhensel.org/icow.html": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.rochester.edu/college/faculty/hgoemans/data.htm": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.sexualviolencedata.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "http://www.systemicpeace.org": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://www.systemicpeace.org/"
+      },
+      "https://acleddata.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://adstransparency.google.com/political?political=": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://agencydata.wordpress.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://aiddata.org/datasets": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://www.aiddata.org/datasets"
+      },
+      "https://americanideologyproject.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://americanlegislatures.wordpress.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://asianbarometer.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://australianelectionstudy.org/": {
+        "status": "policy_unknown"
+      },
+      "https://bioguide.congress.gov/": {
+        "status": "robots"
+      },
+      "https://books.google.com/ngrams/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://cadmus.eui.eu/communities/5ebb5084-bbdf-571e-a3a0-ad97123374e8": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://caucasusbarometer.org/en/": {
+        "status": "policy_unknown"
+      },
+      "https://cawp.rutgers.edu/": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://ces-eec.arts.ubc.ca/english-section/home/": {
+        "status": "policy_unknown"
+      },
+      "https://cise.luiss.it/dataset/dataset-of-electoral-volatility-in-the-european-parliament-elections-since-1979/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://clinecenter.illinois.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://clinecenter.illinois.edu/research-themes": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://cms.uni-konstanz.de/fileadmin/archive/kosved/polver/gschneider/forschung/kosved.html": {
+        "status": "robots"
+      },
+      "https://comparativeconstitutionsproject.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://comtrade.un.org/": {
+        "status": "redirect",
+        "code": 302,
+        "to": "https://comtrade.un.org/en/"
+      },
+      "https://correlatesofwar.org/data-sets/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://cpds-data.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://cpost.uchicago.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://cps.isr.umich.edu/continent-of-international-law/": {
+        "status": "restricted"
+      },
+      "https://cps.isr.umich.edu/index.html": {
+        "status": "restricted"
+      },
+      "https://cses.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://data.aussda.at/dataverse/autnes": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://data.ecb.europa.eu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://data.europa.eu/euodp/en/home": {
+        "status": "redirect",
+        "code": 307,
+        "to": "https://data.europa.eu/"
+      },
+      "https://data.gesis.org/sharing/#!Home": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://data.gov.in/": {
+        "status": "policy_unknown"
+      },
+      "https://data.gov/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://data.mendeley.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://data.nasdaq.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://data.nber.org/data/": {
+        "status": "robots"
+      },
+      "https://data.sagepub.com/": {
+        "status": "redirect",
+        "code": 302,
+        "to": "https://sso.sagepub.com/connect/authorize?client_id=Sage.Data.Web&redirect_uri=https%3A%2F%2Fdata.sagepub.com%2Fsignin-oidc%2Fautologin&response_type=code&scope=openid%20profile%20institution%20sage-data-api%20sage-data-securecenter-api%20sage-data&code_challenge=DAZmruFq8LdPGlHG6Gwqn2Q60laZaVcbRROGUzy41rQ&code_challenge_method=S256&nonce=639316230204635106.NDRjN2VhNzMtNWI5NS00YjE2LWEyN2YtMTk2MzNlNTg1MzlhNjU3YWQ2NWUtMTg1MS00NmRmLTgyZWItMjg4MDQ0YWRkNjNi&acr_values=%20actualRedirect%3A%2F&state=CfDJ8F3LvuaH-MVIlisDtHSs7amdISR0wCztZbFau19tqpFZrsqgZ-YNB_bNR7G6mZWZtFxKbDtvIvSIjcXQIkLufpyvkOZH9YULc1V6qUZGOrWiZRCK0jnaLo0tK1qCjohnqnFzERm9dbCmg2flaE7GeQsNUBDu9Jpe9Neors8MsBUfkvD4ftADH3w6Ymkpm4HGBTA42rbJmgiFkRKg3mZVUQCec1JmPIOz3HQwPT0vDTTyn4NP1_2uQJqb1dJbDC8aXNSDy81hv1qdOgBiyP5XTLAKCFRQH-R8J0Ooh6EDznRwcygkFaOiDhQIcJ4r-n0WVwDbrzJawK6do-AXuw1j-ManQcn2qe9okr8KefoqkDHAHQbWcE7A2Pa4WgeQGGQ8KQ&x-client-SKU=ID_NET10_0&x-client-ver=8.19.1.0"
+      },
+      "https://data.stanford.edu/dime": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://data.worldbank.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://databank.illinois.edu/": {
+        "status": "restricted"
+      },
+      "https://datacatalog.worldbank.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://datafinder.qog.gu.se/dataset/bci": {
+        "status": "policy_unknown"
+      },
+      "https://datafoundation.org/": {
+        "status": "policy_wait"
+      },
+      "https://dataportal.opendataforafrica.org/": {
+        "status": "restricted"
+      },
+      "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/5FISNQ": {
+        "status": "ok",
+        "code": 202
+      },
+      "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2F4JQRCL&fbclid=IwAR2dJnzSwhplFCKM0-9og3oThIThDUKOKkgUVhxHRLWSDUXn0g3KuK6z1Gg": {
+        "status": "ok",
+        "code": 202
+      },
+      "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ME2W6U": {
+        "status": "ok",
+        "code": 202
+      },
+      "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/O22JMY": {
+        "status": "ok",
+        "code": 202
+      },
+      "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/X093TV": {
+        "status": "ok",
+        "code": 202
+      },
+      "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/XMBQL6": {
+        "status": "ok",
+        "code": 202
+      },
+      "https://dataverse.harvard.edu/dataset.xhtml?persistentId=hdl:1902.1/10533": {
+        "status": "ok",
+        "code": 202
+      },
+      "https://dataverse.harvard.edu/dataset.xhtml?persistentId=hdl:1902.1/17901": {
+        "status": "ok",
+        "code": 202
+      },
+      "https://dataverse.harvard.edu/dataverse/DFEEP": {
+        "status": "ok",
+        "code": 202
+      },
+      "https://dataverse.harvard.edu/dataverse/dutchparl": {
+        "status": "ok",
+        "code": 202
+      },
+      "https://dataverse.harvard.edu/dataverse/mccubbins": {
+        "status": "ok",
+        "code": 202
+      },
+      "https://democracybarometer.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://digitalsocietyproject.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://dlab.berkeley.edu/uc-data": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://ec.europa.eu/eurostat/web/main/home": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://eeoclitigation.wustl.edu/": {
+        "status": "restricted"
+      },
+      "https://electiondataarchive.org/": {
+        "status": "restricted"
+      },
+      "https://electionlab.mit.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://elections.lib.tufts.edu/": {
+        "status": "policy_wait"
+      },
+      "https://electionstudies.org/": {
+        "status": "restricted"
+      },
+      "https://epi.envirocenter.yale.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://europa.eu/eurobarometer/screen/home": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://europeanvaluesstudy.eu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://eventdata.utdallas.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://faculty.ucmerced.edu/cconrad2/Academic/ITT_Data_Collection.html": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://fragilestatesindex.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://fragilestatesindex.org/analytics/": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://fragilestatesindex.org/"
+      },
+      "https://fred.stlouisfed.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://freedomhouse.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://fsolt.org/swiid/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://gistorageaccount.blob.core.windows.net/$web/index.html": {
+        "status": "policy_unknown"
+      },
+      "https://github.com/Straubinger/folketingsvalg": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://github.com/unitedstates": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://github.com/zonination/election-history": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://globalcit.eu/electoral-law-indicators/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://growup.ethz.ch/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://gss.norc.org/": {
+        "status": "policy_unknown"
+      },
+      "https://gwu-libraries.github.io/sfm-ui/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://havardhegre.net/iaep/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://history.house.gov/Institution/Election-Statistics/Election-Statistics/": {
+        "status": "robots"
+      },
+      "https://hrdag.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://humanrightsmeasurement.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://icr.ethz.ch/data/epr/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://idhe.tufts.edu/nslve": {
+        "status": "policy_unknown"
+      },
+      "https://ijlinz.es/investigacion/proyectos/explaining-terrorist-and-insurgent-behavior/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://ilostat.ilo.org": {
+        "status": "restricted"
+      },
+      "https://internationalbudget.org/open-budget-survey/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://ippsr.msu.edu/public-policy/correlates-state-policy": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://ippsr.msu.edu/public-policy/state-networks": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://issp.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://jgss.daishodai.ac.jp/english/index.html": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://kof.ethz.ch/en/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://kof.ethz.ch/en/forecasts-and-indicators/indicators/kof-globalisation-index.html": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://korbel.du.edu/sie/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://korbel.du.edu/sie/research/data-downloads/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://legacy.voteview.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://libguides.princeton.edu/politics/data": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://manifesto-project.wzb.eu/": {
+        "status": "policy_unknown"
+      },
+      "https://massmobilization.github.io/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://mcdc.missouri.edu/": {
+        "status": "policy_unknown"
+      },
+      "https://mediaproject.wesleyan.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://mepsurvey.eu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://mgmt.wharton.upenn.edu/faculty/heniszpolcon/polcondataset/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://mmadatabase.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://mo.ibrahim.foundation/our-research/iiag": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://natcen.ac.uk/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://ncb13.shinyapps.io/ParlElections/": {
+        "status": "robots"
+      },
+      "https://nces.ed.gov/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://ncgg.princeton.edu/wep/dataverse.html": {
+        "status": "policy_unknown"
+      },
+      "https://nelda.co/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://nigeria.opendataforafrica.org/": {
+        "status": "restricted"
+      },
+      "https://odum.unc.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://odum.unc.edu/archive/": {
+        "status": "robots"
+      },
+      "https://onesearch.library.utoronto.ca/content/mexican-political-pamphlets-1808-1832": {
+        "status": "policy_unknown"
+      },
+      "https://open.pluralpolicy.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://openresearch.amsterdam/en/page/53324/the-amsterdam-institute-for-advanced-labour-studies-uva": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://ourworldindata.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://partyfacts.herokuapp.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://parusanalytics.com/eventdata/index.html": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://peaceaccords.nd.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://politicaldatayearbook.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://princetongerrymander.netlify.app/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://prri.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://qdr.syr.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://qog.pol.gu.se/data": {
+        "status": "policy_unknown"
+      },
+      "https://ras.thearda.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://repdem.org/": {
+        "status": "policy_unknown"
+      },
+      "https://ropercenter.cornell.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://rsf.org/en": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://sda.berkeley.edu/index.html": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://share-eric.eu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://sites.duke.edu/democracylinkage/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://sites.google.com/a/colorado.edu/adler-scott/dataverse/congressional-district-data": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://sites.google.com/brown.edu/louis-putterman": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://sites.google.com/site/authoritarianregimedataset/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://sites.google.com/ucsd.edu/president-in-congress/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://sites.psu.edu/dictators/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://snd.se/en": {
+        "status": "policy_unknown"
+      },
+      "https://statewidedatabase.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://sticerd.lse.ac.uk/_new/Data/indian-states-data/": {
+        "status": "policy_unknown"
+      },
+      "https://tcpd.ashoka.edu.in/": {
+        "status": "policy_unknown"
+      },
+      "https://teds.nccu.edu.tw/main.php": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://tessexperiments.org": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://texaspolitics.utexas.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://thelawmakers.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://tischcollege.tufts.edu/research-faculty/research-centers/cooperative-election-study": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://tracreports.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://transitionaljusticedata.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://ucdp.uu.se/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://ukdataservice.ac.uk/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://uncaccoalition.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://unstats.un.org/home/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://voteview.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://wageindicator.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://web.mit.edu/17.251/www/data_page.html": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://whogoverns.eu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://wid.world/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://williamslaro.github.io/talks/dataset2": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://wits.worldbank.org/Default.aspx?lang=en": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://worlddatabaseofhappiness.eur.nl/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://worldjusticeproject.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.acleddata.com/data/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.afrobarometer.org/data/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.aiddata.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.aidflows.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.arabbarometer.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.archives.gov/federal-register/executive-orders": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.ark.ac.uk/nilt/": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://www.ark.ac.uk/ARK/nilt/"
+      },
+      "https://www.britishelectionstudy.com/": {
+        "status": "restricted"
+      },
+      "https://www.brookings.edu/articles/vital-statistics-on-congress/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.brookings.edu/multi-chapter-report/vital-statistics-on-congress/": {
+        "status": "redirect",
+        "code": 302,
+        "to": "https://www.brookings.edu/articles/vital-statistics-on-congress"
+      },
+      "https://www.bsg.ox.ac.uk/research/covid-19-government-response-tracker": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.census.gov/library/visualizations/time-series/demo/voting-historical-time-series.html": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.chapman.edu/wilkinson/research-centers/babbie-center/index.aspx": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.chesdata.eu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.chisols.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.cntsdata.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.comparativeagendas.net/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.comparativeagendas.net/datasets_codebooks": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.comparativeagendas.net/project/us": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.congress.gov/roll-call-votes": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://www.constituteproject.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.csae.ox.ac.uk/home": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://www.csae.ox.ac.uk/"
+      },
+      "https://www.ctdatacollaborative.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.dailykos.com/stories/2018/2/21/1742660/-The-ultimate-Daily-Kos-Elections-guide-to-all-of-our-data-sets": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://www.dailykos.com/stories/2022/9/21/1742660/elections/The-Daily-Kos-Elections-Ultimate-Data-Guide-has-moved-to-The-Downballot/"
+      },
+      "https://www.designoftradeagreements.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.docnow.io/": {
+        "status": "policy_wait"
+      },
+      "https://www.du.edu/korbel/sie/research/data_downloads.html": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://korbel.du.edu/sie/research/data-downloads"
+      },
+      "https://www.ebrd.com/home/what-we-do/office-of-the-chief-economist/lits/life-in-transition-survey.html": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.ednc.org/nccppr/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.electionpassport.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.electoralintegrityproject.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.electproject.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.electproject.org/home": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.enterprisesurveys.org/en/enterprisesurveys": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.eurofound.europa.eu/surveys/european-quality-of-life-surveys": {
+        "status": "restricted"
+      },
+      "https://www.europeansocialsurvey.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.everypolitician.org/": {
+        "status": "redirect",
+        "code": 307,
+        "to": "https://everypolitician.org:443/"
+      },
+      "https://www.fec.gov/data/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.fjc.gov/history/judges": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.foreignassistance.gov/": {
+        "status": "restricted"
+      },
+      "https://www.fraserinstitute.org/": {
+        "status": "restricted"
+      },
+      "https://www.fraserinstitute.org/economic-freedom/dataset": {
+        "status": "restricted"
+      },
+      "https://www.frdb.org/en/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.freedomforum.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.gdeltproject.org/": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://gdeltproject.org:443/"
+      },
+      "https://www.gesis.org/en/issp/home": {
+        "status": "restricted"
+      },
+      "https://www.gesis.org/en/landingpage/data-gesis": {
+        "status": "restricted"
+      },
+      "https://www.gesis.org/en/services/finding-and-accessing-data/international-survey-programs/european-election-studies": {
+        "status": "restricted"
+      },
+      "https://www.gigeconomydata.org/": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://gigeconomydata.org"
+      },
+      "https://www.globalpartysurvey.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.govtrack.us/": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://www.gu.se/en/quality-government": {
+        "status": "error"
+      },
+      "https://www.gu.se/en/swedish-national-election-studies": {
+        "status": "error"
+      },
+      "https://www.gunviolencearchive.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.guttmacher.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.guttmacher.org/geography/united-states": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://www.guttmacher.org/regions/northern-america/united-states"
+      },
+      "https://www.healthdata.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.hertie-school.org/en/governancereport/govreport-indicators/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.iadb.org/en/knowledge-resources/research-idb/research-datasets/database-political-institutions": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.icpsr.umich.edu/icpsrweb/content/NACJD/index.html": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://www.icpsr.umich.edu/sites/icpsr/home"
+      },
+      "https://www.icpsr.umich.edu/sites/icpsr/find-data": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.icpsr.umich.edu/web/ICPSR/studies/43/versions/V1": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://www.idea.int/data-tools": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.idea.int/data-tools/data/voter-turnout-database": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.idea.int/gsod-indices/#/indices/world-map": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.imf.org/en/data": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.ipu.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.ipums.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.iser.essex.ac.uk/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.iser.essex.ac.uk/bhps/documentation": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.kaggle.com/datasets": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.kff.org/health-costs/issue-brief/state-data-and-policy-actions-to-address-coronavirus": {
+        "status": "redirect",
+        "code": 302,
+        "to": "https://www.kff.org/coronavirus-covid-19/issue-brief/state-covid-19-data-and-policy-actions/"
+      },
+      "https://www.kof.ethz.ch/en/forecasts-and-indicators/indicators/kof-globalisation-index.html": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://kof.ethz.ch/en/forecasts-and-indicators/indicators/kof-globalisation-index.html"
+      },
+      "https://www.latinobarometro.org/lat.jsp": {
+        "status": "policy_unknown"
+      },
+      "https://www.lisdatacenter.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.lisdatacenter.org/our-data/lis-database/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.lisdatacenter.org/our-data/lws-database/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.lissdata.nl/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.lobbyview.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.lsay.org/index.html": {
+        "status": "restricted"
+      },
+      "https://www.macrohistory.net/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.markpack.org.uk/opinion-polls/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.migrationdataportal.org:443/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.nationalarchives.gov.za/": {
+        "status": "policy_unknown"
+      },
+      "https://www.nber.org/research/data/portal-public-use-datasets-sub-saharan-africa": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.ncsl.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.openicpsr.org/openicpsr/": {
+        "status": "redirect",
+        "code": 302,
+        "to": "https://www.icpsr.umich.edu/sites/icpsr/openicpsr-has-moved"
+      },
+      "https://www.openroboethics.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.openroboethics.org/category/survey/poll/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.ou.edu/carlalbertcenter/research/pipc-votes": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.parlgov.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.pewresearch.org/datasets/": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://www.pewresearch.org/global/database/": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://www.pewresearch.org/global/datasets/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.poliscidata.com/pages/circuitCourtsCrossTabs.php": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.politicalterrorscale.org/": {
+        "status": "policy_unknown"
+      },
+      "https://www.polver.uni-konstanz.de/cdm/research/data/legislator/": {
+        "status": "robots"
+      },
+      "https://www.presidency.ucsb.edu/index.php": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.prio.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.prio.org/data": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.queensu.ca/mcp/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.reddit.com/r/datasets/": {
+        "status": "robots"
+      },
+      "https://www.refugeeresettlementdata.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.rpvnearme.org/": {
+        "status": "policy_unknown"
+      },
+      "https://www.rug.nl/ggdc/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.rug.nl/ggdc/historicaldevelopment/maddison/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.rug.nl/ggdc/productivity/pwt/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.schoolfinancedata.org/": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://www.senate.gov/reference/Legislation/Vetoes/vetoCounts.htm": {
+        "status": "policy_unknown"
+      },
+      "https://www.sipri.org/databases": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.sipri.org/databases/milex": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.sofi.su.se/spin/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.start.umd.edu/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.start.umd.edu/data-tools/GTD": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.statepolicyindex.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.statistics.gov.rw/": {
+        "status": "policy_unknown"
+      },
+      "https://www.statssa.gov.za/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.strausscenter.org/ccaps/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.strausscenter.org/ccaps/data": {
+        "status": "redirect",
+        "code": 301,
+        "to": "https://www.strausscenter.org/ccaps-research-areas/climate-vulnerability/data/"
+      },
+      "https://www.systemicpeace.org/inscrdata.html": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.systemicpeace.org/polity/polity4.htm": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.thearda.com/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.thearda.com/menu-selection-landing-page?topmenu=Data%20Archive": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.thecongressproject.com/": {
+        "status": "policy_unknown"
+      },
+      "https://www.transparency.org/": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://www.transparency.org/en/research": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://www.transparency.org/research/cpi": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://www.understandingsociety.ac.uk/": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://www.understandingsociety.ac.uk/documentation": {
+        "status": "restricted",
+        "code": 403
+      },
+      "https://www.unige.ch/sciences-societe/incite/en": {
+        "status": "restricted"
+      },
+      "https://www.v-dem.net/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.valgprojektet.dk/default.asp?l=eng": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.vanderbilt.edu/cgd/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.votewatch.eu/": {
+        "status": "policy_unknown"
+      },
+      "https://www.votingtechnologyproject.org/data": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.wider.unu.edu/": {
+        "status": "restricted"
+      },
+      "https://www.wider.unu.edu/data": {
+        "status": "restricted"
+      },
+      "https://www.worldbank.org/en/data/interactive/2021/03/02/temporary-trade-barriers-database": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.worldbank.org/en/publication/worldwide-governance-indicators": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.worldvaluessurvey.org/wvs.jsp": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://www.wzb.eu/en": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://zenodo.org/": {
+        "status": "ok",
+        "code": 200
+      },
+      "https://zenodo.org/communities/": {
+        "status": "ok",
+        "code": 200
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "1779",
+      "title": "@unitedstates Project, The",
+      "url": "https://github.com/unitedstates",
+      "links": [],
+      "description_ko": "미국 연방의원의 이름과 식별자를 공개하는 GitHub 조직이다. 의원 명부를 선거 결과나 의회 표결 자료에 연결할 때 쓸 수 있다.",
+      "topics": [
+        "institutions",
+        "us"
+      ],
+      "dataset_ids": [
+        "us-roster"
+      ]
+    },
+    {
+      "id": "1606",
+      "title": "Africa Information Highway",
+      "url": "https://dataportal.opendataforafrica.org/",
+      "links": [],
+      "description_ko": "아프리카 각국의 경제·사회 지표를 지도와 표로 볼 수 있다. 국가별 통계를 비교할 때 지표의 단위와 수록 연도를 확인할 수 있다.",
+      "topics": [
+        "economy",
+        "archives"
+      ]
+    },
+    {
+      "id": "1891",
+      "title": "African Dev. Bank Group Data Portal",
+      "url": "https://dataportal.opendataforafrica.org/",
+      "links": [],
+      "description_ko": "아프리카개발은행 자료 포털이다. 국가와 사업 부문을 기준으로 개발금융 사업과 관련 통계를 찾을 수 있다.",
+      "topics": [
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1333",
+      "title": "Afrobarometer Data Collection",
+      "url": "https://www.afrobarometer.org/data/",
+      "links": [],
+      "description_ko": "아프리카 각국에서 시민에게 민주주의, 정부 신뢰, 공공서비스 등을 물은 조사다. 국가와 조사 차수를 골라 응답을 비교할 수 있다.",
+      "topics": [
+        "opinion",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1283",
+      "title": "Agency Data",
+      "url": "https://agencydata.wordpress.com/",
+      "links": [],
+      "description_ko": "미국 행정기관을 연구하는 데 필요한 조직 자료를 모아 놓았다. 기관을 분석 단위로 삼을 때 자료별 설명을 살펴볼 수 있다.",
+      "topics": [
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1497",
+      "title": "AidData",
+      "url": "https://www.aiddata.org/",
+      "links": [
+        {
+          "title": "See datasets",
+          "url": "https://aiddata.org/datasets"
+        }
+      ],
+      "description_ko": "개발원조 사업의 위치와 재원을 추적하는 AidData 자료다. 원조를 받은 지역과 비교지역을 정의하는 데 활용할 수 있다.",
+      "topics": [
+        "international",
+        "evaluation",
+        "economy"
+      ]
+    },
+    {
+      "id": "1328",
+      "title": "Aids Flows",
+      "url": "https://www.aidflows.org/",
+      "links": [],
+      "description_ko": "AidFlows에서 어느 나라가 개발재원을 제공하고 어느 나라가 받았는지 비교할 수 있다. 원조 제공국과 수원국의 관점을 바꿔 보는 자료다.",
+      "topics": [
+        "international",
+        "economy"
+      ]
+    },
+    {
+      "id": "1155",
+      "title": "American Ideology Project",
+      "url": "https://americanideologyproject.com/",
+      "links": [],
+      "description_ko": "미국의 주·선거구·도시별 이념 추정치를 제공한다. 유권자 집단의 이념과 지역 대표자의 입장을 비교할 때 유용하다.",
+      "topics": [
+        "opinion",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1136",
+      "title": "American Legislatures Project",
+      "url": "https://americanlegislatures.wordpress.com/",
+      "links": [],
+      "description_ko": "미국 주의원과 주의회의 이념을 측정한 자료다. 주별 의회 구성과 이념의 변화를 의원 수준에서 비교할 수 있다.",
+      "topics": [
+        "institutions",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1001",
+      "title": "American National Election Studies",
+      "url": "https://electionstudies.org/",
+      "links": [],
+      "description_ko": "ANES의 미국 선거 설문이다. 정당일체감, 후보 평가, 투표 여부를 함께 분석할 때 조사 연도와 문항을 선택할 수 있다.",
+      "topics": [
+        "elections",
+        "opinion",
+        "us"
+      ],
+      "dataset_ids": [
+        "anes"
+      ],
+      "resources": [
+        {
+          "title": "ANES 조사별 데이터·설문지",
+          "url": "https://electionstudies.org/data-center/"
+        }
+      ]
+    },
+    {
+      "id": "1122",
+      "title": "American Presidency Project",
+      "url": "https://www.presidency.ucsb.edu/index.php",
+      "links": [],
+      "description_ko": "미국 대통령의 연설·성명·행정문서를 찾는 기록 보관소다. 대통령별로 정책 의제가 어떻게 달라졌는지 텍스트를 비교할 수 있다.",
+      "topics": [
+        "institutions",
+        "us"
+      ]
+    },
+    {
+      "id": "1581",
+      "title": "Amsterdam Institute for Advanced Labour Studies",
+      "url": "https://openresearch.amsterdam/en/page/53324/the-amsterdam-institute-for-advanced-labour-studies-uva",
+      "links": [],
+      "description_ko": "노동시장과 사회보장을 연구하는 암스테르담 연구소다. 임금·노동제도·거버넌스에 관한 연구와 자료의 출처를 찾을 수 있다.",
+      "topics": [
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1406",
+      "title": "Arab Barometer",
+      "url": "https://www.arabbarometer.org/",
+      "links": [],
+      "description_ko": "아랍 지역 시민을 대상으로 한 비교 여론조사다. 정부에 대한 신뢰와 정치적 가치가 국가·조사 차수에 따라 어떻게 다른지 살펴볼 수 있다.",
+      "topics": [
+        "opinion",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1607",
+      "title": "Archigos",
+      "url": "http://www.rochester.edu/college/faculty/hgoemans/data.htm",
+      "links": [],
+      "description_ko": "국가 지도자의 집권과 퇴임을 기록한 자료다. 지도자의 재임기간을 분석하거나 국가별 사건에 당시 지도자를 연결할 수 있다.",
+      "topics": [
+        "institutions",
+        "democracy",
+        "international"
+      ]
+    },
+    {
+      "id": "1600",
+      "title": "Armed Conflict Location & Event Data Project (ACLED)",
+      "url": "https://acleddata.com/",
+      "links": [
+        {
+          "title": "data page",
+          "url": "https://www.acleddata.com/data/"
+        }
+      ],
+      "description_ko": "ACLED는 정치폭력과 시위 사건을 장소와 날짜에 따라 기록한다. 지역별 발생 추이를 비교할 때 사건 정의와 수록 범위를 함께 확인할 수 있다.",
+      "topics": [
+        "international",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1407",
+      "title": "Asian Barometer",
+      "url": "https://asianbarometer.org/",
+      "links": [
+        {
+          "title": "online analysis tool",
+          "url": "http://www.jdsurvey.net/jds/jdsurveyAnalisis.jsp?ES_COL=101&Idioma=I&SeccionCol=01"
+        }
+      ],
+      "description_ko": "아시안 바로미터는 한국을 포함한 아시아의 정치태도 조사다. 민주주의 평가와 정치 신뢰를 비교할 때 각 차수의 참여국과 문항을 볼 수 있다.",
+      "topics": [
+        "opinion",
+        "democracy",
+        "eastasia",
+        "korea"
+      ],
+      "dataset_ids": [
+        "asianbarometer"
+      ]
+    },
+    {
+      "id": "1910",
+      "title": "Association of Religion Data Archives",
+      "url": "https://www.thearda.com/",
+      "links": [],
+      "description_ko": "ARDA에서 종교 소속, 종교 활동과 사회적 태도에 관한 자료를 찾을 수 있다. 미국 조사와 국제 비교자료가 함께 있다.",
+      "topics": [
+        "opinion",
+        "population",
+        "archives"
+      ]
+    },
+    {
+      "id": "1408",
+      "title": "Australian Election Study",
+      "url": "https://australianelectionstudy.org/",
+      "links": [],
+      "description_ko": "호주 유권자에게 선거 때마다 정당 지지와 정치태도를 묻는 조사다. 선거 간 문항을 비교해 투표 선택의 변화를 연구할 수 있다.",
+      "topics": [
+        "elections",
+        "opinion"
+      ]
+    },
+    {
+      "id": "1411",
+      "title": "Austrian National Election Study",
+      "url": "https://data.aussda.at/dataverse/autnes",
+      "links": [],
+      "description_ko": "오스트리아 총선에 관한 AUTNES 연구 자료다. 유권자 조사 등 선거연구 자료를 배포판별로 찾아볼 수 있다.",
+      "topics": [
+        "elections",
+        "opinion"
+      ]
+    },
+    {
+      "id": "1451",
+      "title": "Authoritarian Regimes Dataset",
+      "url": "https://sites.google.com/site/authoritarianregimedataset/",
+      "links": [],
+      "description_ko": "세계 권위주의 체제를 유형별로 정리한 자료다. 특정 시기의 체제 유형을 확인해 국가별 정치 변화와 연결할 수 있다.",
+      "topics": [
+        "democracy",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1608",
+      "title": "Autocratic Regime Data",
+      "url": "https://sites.psu.edu/dictators/",
+      "links": [],
+      "description_ko": "독재 정권의 성립과 종료를 기록한다. 지도자 교체와 정권 자체의 교체를 구별해 체제 생존기간을 연구할 때 쓰인다.",
+      "topics": [
+        "democracy",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1775",
+      "title": "Bayesian Corruption Index, The",
+      "url": "https://datafinder.qog.gu.se/dataset/bci",
+      "links": [],
+      "description_ko": "베이지안 모형으로 여러 자료를 종합한 국가별 부패 인식 지수다. 추정치와 원자료의 측정 대상을 함께 살펴볼 수 있다.",
+      "topics": [
+        "democracy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1549",
+      "title": "Berlin Social Center",
+      "url": "https://www.wzb.eu/en",
+      "links": [],
+      "description_ko": "베를린 WZB 연구소의 자료와 프로젝트를 찾는 출발점이다. 이주, 노동, 교육, 민주주의 등 연구 주제를 따라가면 된다.",
+      "topics": [
+        "economy",
+        "migration",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1088",
+      "title": "Biographical Directory of Members of Congress",
+      "url": "https://bioguide.congress.gov/",
+      "links": [],
+      "description_ko": "미국 의회 의원의 인물사전이다. 같은 이름의 의원을 구별하고 재임 시기와 소속을 확인할 때 쓸 수 있다.",
+      "topics": [
+        "institutions",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1285",
+      "title": "British Election Study",
+      "url": "https://www.britishelectionstudy.com/",
+      "links": [],
+      "description_ko": "영국 선거연구 BES의 조사 자료다. 동일 응답자를 추적하는 인터넷 패널과 선거별 대면조사를 구분해 사용할 수 있다.",
+      "topics": [
+        "elections",
+        "opinion"
+      ],
+      "dataset_ids": [
+        "bes-panel",
+        "bes-face"
+      ]
+    },
+    {
+      "id": "1318",
+      "title": "Brookings Inst. Vital Stats on Congress",
+      "url": "https://www.brookings.edu/articles/vital-statistics-on-congress/",
+      "links": [],
+      "description_ko": "브루킹스의 미국 의회 통계다. 정당별 의석, 의원 구성, 의회 운영과 직원에 관한 시계열 표를 찾아볼 수 있다.",
+      "topics": [
+        "institutions",
+        "us"
+      ]
+    },
+    {
+      "id": "1815",
+      "title": "California Redistricting Database",
+      "url": "https://statewidedatabase.org/",
+      "links": [],
+      "description_ko": "캘리포니아 선거구 재획정을 위한 자료다. 인구통계와 선거 결과를 같은 지역 경계에서 비교할 때 활용할 수 있다.",
+      "topics": [
+        "elections",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1415",
+      "title": "Canadian Election Study",
+      "url": "https://ces-eec.arts.ubc.ca/english-section/home/",
+      "links": [],
+      "description_ko": "캐나다 선거 때 수집한 유권자 조사다. 정당 지지와 주요 쟁점에 대한 태도를 선거별로 비교할 수 있다.",
+      "topics": [
+        "elections",
+        "opinion"
+      ]
+    },
+    {
+      "id": "1416",
+      "title": "Caucasus Research Resource Centers",
+      "url": "https://caucasusbarometer.org/en/",
+      "links": [
+        {
+          "title": "see datasets",
+          "url": "http://caucasusbarometer.org/en/datasets/"
+        }
+      ],
+      "description_ko": "코카서스 바로미터 등 남캅카스 조사 자료를 제공한다. 조사 국가와 차수를 선택해 생활 여건이나 정치 신뢰를 비교할 수 있다.",
+      "topics": [
+        "opinion",
+        "population"
+      ]
+    },
+    {
+      "id": "1969",
+      "title": "Center for American Women & Politics",
+      "url": "https://cawp.rutgers.edu/",
+      "links": [],
+      "description_ko": "미국 여성의 선출직 진출과 후보 출마에 관한 CAWP 자료다. 선거 단계와 공직 수준별 여성 대표성을 연구할 수 있다.",
+      "topics": [
+        "representation",
+        "elections",
+        "us"
+      ]
+    },
+    {
+      "id": "1405",
+      "title": "Center for Global Democracy",
+      "url": "https://www.vanderbilt.edu/cgd/",
+      "links": [],
+      "description_ko": "밴더빌트대학교의 여론조사 연구센터다. AmericasBarometer에서 미주 각국 시민의 민주주의 평가와 제도 신뢰를 비교할 수 있다.",
+      "topics": [
+        "opinion",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1825",
+      "title": "Center for Political Studies",
+      "url": "https://cps.isr.umich.edu/index.html",
+      "links": [],
+      "description_ko": "미시간대학교 정치연구센터의 연구 프로젝트를 찾는 곳이다. 미국 선거와 정치행태에 관한 조사와 연구진별 자료로 이어진다.",
+      "topics": [
+        "opinion",
+        "elections",
+        "us"
+      ]
+    },
+    {
+      "id": "1329",
+      "title": "Center for Systematic Peace Datasets",
+      "url": "https://www.systemicpeace.org/inscrdata.html",
+      "links": [],
+      "description_ko": "정치 체제, 국가 취약성, 무력분쟁을 다루는 Center for Systemic Peace의 자료 목록이다. 연구질문에 맞는 지표와 분석 단위를 고를 수 있다.",
+      "topics": [
+        "international",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1478",
+      "title": "Center for the Study of African Economies",
+      "url": "https://www.csae.ox.ac.uk/home",
+      "links": [],
+      "description_ko": "옥스퍼드대학교의 아프리카 경제 연구센터다. 아프리카 경제·사회·선거 관련 연구 자료를 프로젝트별로 살펴볼 수 있다.",
+      "topics": [
+        "economy",
+        "elections"
+      ]
+    },
+    {
+      "id": "1499",
+      "title": "Change in Source of Leader Support",
+      "url": "https://www.chisols.org/",
+      "links": [],
+      "description_ko": "지도자가 바뀌었을 때 집권을 지탱하는 사회집단까지 바뀌었는지 구분한 CHISOLS 자료다. 엘리트 교체와 지지연합 변동을 비교할 수 있다.",
+      "topics": [
+        "democracy",
+        "representation"
+      ]
+    },
+    {
+      "id": "1554",
+      "title": "Chapel Hill Expert Survey",
+      "url": "https://www.chesdata.eu/",
+      "links": [],
+      "description_ko": "CHES는 전문가가 유럽 정당의 이념과 쟁점 입장을 평가한 조사다. 정당 간 정책 거리와 유권자의 위치를 비교할 때 활용할 수 있다.",
+      "topics": [
+        "elections",
+        "opinion"
+      ]
+    },
+    {
+      "id": "1091",
+      "title": "Charles Stewart's Congress Data Page",
+      "url": "https://web.mit.edu/17.251/www/data_page.html",
+      "links": [],
+      "description_ko": "찰스 스튜어트가 정리한 미국 의회 자료다. 특히 위원회 구성과 의원의 위원회 배정을 추적하는 데 유용하다.",
+      "topics": [
+        "institutions",
+        "us"
+      ]
+    },
+    {
+      "id": "1524",
+      "title": "Chicago Project on Security and Threats",
+      "url": "https://cpost.uchicago.edu/",
+      "links": [],
+      "description_ko": "시카고대학교 CPOST의 국제안보 연구 자료를 안내한다. 정치폭력에 관한 역사적 사건 통계의 정의와 수록 시기를 확인할 수 있다.",
+      "topics": [
+        "international"
+      ]
+    },
+    {
+      "id": "1351",
+      "title": "CIRI Human Rights Dataset",
+      "url": "http://www.humanrightsdata.com/",
+      "links": [],
+      "description_ko": "CIRI는 각 정부가 시민의 권리를 얼마나 존중했는지 권리별로 부호화한 자료다. 국가·연도 단위의 인권 지표 비교에 쓸 수 있다.",
+      "topics": [
+        "democracy",
+        "law"
+      ]
+    },
+    {
+      "id": "1521",
+      "title": "Climate Change & African Pol. Stability",
+      "url": "https://www.strausscenter.org/ccaps/",
+      "links": [
+        {
+          "title": "data page",
+          "url": "https://www.strausscenter.org/ccaps/data"
+        }
+      ],
+      "description_ko": "기후변화와 아프리카 정치안정성 연구의 자료 모음이다. 기후 취약성과 지역 분쟁의 분포를 비교할 때 자료별 공간 단위를 확인할 수 있다.",
+      "topics": [
+        "international"
+      ]
+    },
+    {
+      "id": "1850",
+      "title": "Cline Center for Advanced Social Research",
+      "url": "https://clinecenter.illinois.edu/",
+      "links": [
+        {
+          "title": "projects page",
+          "url": "https://clinecenter.illinois.edu/research-themes"
+        }
+      ],
+      "description_ko": "일리노이대학교 클라인센터의 사회·정치 사건 자료를 찾을 수 있다. 프로젝트별 코딩 기준과 문서 출처를 확인하는 데 적합하다.",
+      "topics": [
+        "archives",
+        "international"
+      ]
+    },
+    {
+      "id": "1417",
+      "title": "Comparative Agendas Project",
+      "url": "https://www.comparativeagendas.net/",
+      "links": [
+        {
+          "title": "dataset codebooks",
+          "url": "https://www.comparativeagendas.net/datasets_codebooks"
+        }
+      ],
+      "description_ko": "여러 나라의 정책 의제를 공통 주제 코드로 분류한다. 법안·의회 활동·정책 관심이 시간에 따라 변한 양상을 비교할 수 있다.",
+      "topics": [
+        "policy",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1448",
+      "title": "Comparative Constitutions Project",
+      "url": "https://comparativeconstitutionsproject.org/",
+      "links": [
+        {
+          "title": "download data page",
+          "url": "http://comparativeconstitutionsproject.org/download-data/"
+        }
+      ],
+      "description_ko": "헌법 조항과 제도 설계를 국가별로 비교하는 프로젝트다. 특정 권리나 권력구조를 명문화한 시점을 연구할 수 있다.",
+      "topics": [
+        "law",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1609",
+      "title": "Comparative Political Data Set",
+      "url": "https://cpds-data.org/",
+      "links": [],
+      "description_ko": "민주주의 국가의 정치제도와 사회경제 지표를 연도별로 결합한 자료다. 국가 패널 분석의 기본 변수와 출처를 확인할 수 있다.",
+      "topics": [
+        "democracy",
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1418",
+      "title": "Comparative Study of Electoral Systems",
+      "url": "https://cses.org/",
+      "links": [],
+      "description_ko": "CSES는 여러 나라 선거조사에 공통 설문을 넣는다. 정당 선택과 대표성에 대한 유권자의 평가를 선거제도와 연결해 비교할 수 있다.",
+      "topics": [
+        "elections",
+        "opinion",
+        "representation"
+      ],
+      "dataset_ids": [
+        "cses"
+      ],
+      "resources": [
+        {
+          "title": "CSES 조사 모듈·코드북",
+          "url": "https://cses.org/data-download/"
+        }
+      ]
+    },
+    {
+      "id": "1567",
+      "title": "Comparative Welfare Entitlements Dataset",
+      "url": "http://cwed2.org/",
+      "links": [],
+      "description_ko": "사회보험의 급여 수준과 수급 조건을 국가별로 비교한 자료다. 복지정책의 관대함을 지출액과 다른 방식으로 측정할 수 있다.",
+      "topics": [
+        "policy",
+        "population"
+      ]
+    },
+    {
+      "id": "1855",
+      "title": "Computational Event Data System",
+      "url": "https://parusanalytics.com/eventdata/index.html",
+      "links": [],
+      "description_ko": "뉴스 보도를 자동 부호화한 정치 사건 자료다. 보도에서 포착된 국가·집단 간 상호작용을 지역과 시기에 따라 비교할 수 있다.",
+      "topics": [
+        "international",
+        "archives"
+      ]
+    },
+    {
+      "id": "1947",
+      "title": "Congress Project, The",
+      "url": "https://www.thecongressproject.com/",
+      "links": [],
+      "description_ko": "미국 의회를 연구하는 데 쓰이는 자료와 외부 출처를 모아 놓았다. 의원·위원회·의회 활동 가운데 필요한 분석 단위에 맞춰 찾을 수 있다.",
+      "topics": [
+        "institutions",
+        "us"
+      ]
+    },
+    {
+      "id": "1119",
+      "title": "Congress Roll Call Vote Indexes",
+      "url": "https://www.congress.gov/roll-call-votes",
+      "links": [],
+      "description_ko": "미국 상원과 하원의 기명표결 통계를 의회 회기별로 정리했다. 특정 회기의 표결 활동을 빠르게 파악할 수 있다.",
+      "topics": [
+        "institutions",
+        "us"
+      ]
+    },
+    {
+      "id": "1086",
+      "title": "Congressional District Data",
+      "url": "https://sites.google.com/a/colorado.edu/adler-scott/dataverse/congressional-district-data",
+      "links": [],
+      "description_ko": "미국 연방 하원 선거구의 경제·사회·지리적 특성을 담은 자료다. 선거구 경계와 해당 연도를 맞춰 선거 결과에 연결할 수 있다.",
+      "topics": [
+        "population",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1092",
+      "title": "Congressional Voting Data",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=hdl:1902.1/10533",
+      "links": [],
+      "description_ko": "미국 연방의원의 의회 표결을 점수로 요약한 자료다. 회기별 점수의 구성 방식을 확인하고 정당 간 표결 차이를 비교할 수 있다.",
+      "topics": [
+        "institutions",
+        "us"
+      ]
+    },
+    {
+      "id": "1473",
+      "title": "Constituency-Level Elections Archive",
+      "url": "https://electiondataarchive.org/",
+      "links": [],
+      "description_ko": "CLEA에서 여러 나라 하원 선거 결과를 선거구 단위로 찾을 수 있다. 같은 선거 안에서 지역별 정당 득표를 비교하기에 적합하다.",
+      "topics": [
+        "elections",
+        "representation"
+      ]
+    },
+    {
+      "id": "1587",
+      "title": "Constitute Project",
+      "url": "https://www.constituteproject.org/",
+      "links": [],
+      "description_ko": "각국의 헌법 원문을 조항과 주제별로 검색한다. 헌법 지표에서 발견한 제도 차이를 실제 조문으로 확인할 수 있다.",
+      "topics": [
+        "law",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1528",
+      "title": "Continent of International Law",
+      "url": "https://cps.isr.umich.edu/continent-of-international-law/",
+      "links": [],
+      "description_ko": "유엔 조약집에서 추출한 표본으로 국제협정을 연구한다. 경제·환경 등 분야별 협정의 설계와 적용 범위를 비교할 수 있다.",
+      "topics": [
+        "international",
+        "law"
+      ]
+    },
+    {
+      "id": "1419",
+      "title": "Cooperative Congressional Election Study",
+      "url": "https://tischcollege.tufts.edu/research-faculty/research-centers/cooperative-election-study",
+      "links": [],
+      "description_ko": "미국 대규모 선거조사로 현재 명칭은 Cooperative Election Study(CES)다. 유권자 집단별 투표행태와 정당일체감을 분석할 수 있다.",
+      "topics": [
+        "elections",
+        "opinion",
+        "us"
+      ],
+      "dataset_ids": [
+        "ces"
+      ]
+    },
+    {
+      "id": "1313",
+      "title": "Correlates of State Policy Project",
+      "url": "https://ippsr.msu.edu/public-policy/correlates-state-policy",
+      "links": [],
+      "description_ko": "미국 주별 정책의 채택과 차이를 모은 자료다. 정책 시행연도를 확인해 주별 제도 변화를 추적할 수 있다.",
+      "topics": [
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1261",
+      "title": "Correlates of War Project Datasets",
+      "url": "https://correlatesofwar.org/data-sets/",
+      "links": [],
+      "description_ko": "전쟁, 국가 간 분쟁과 국제체제에 관한 COW 자료 목록이다. 국가·국가쌍·사건 가운데 연구질문에 맞는 단위의 배포판을 고를 수 있다.",
+      "topics": [
+        "international"
+      ]
+    },
+    {
+      "id": "1487",
+      "title": "Corruption Perceptions Index",
+      "url": "https://www.transparency.org/research/cpi",
+      "links": [
+        {
+          "title": "Transparency International",
+          "url": "https://www.transparency.org/"
+        }
+      ],
+      "description_ko": "국제투명성기구의 부패인식지수(CPI)다. 각국 공공부문에 대한 부패 인식을 비교할 때 점수의 연도별 산정 방식을 확인할 수 있다.",
+      "topics": [
+        "policy",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1094",
+      "title": "Cosponsorship Network Data",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/O22JMY",
+      "links": [],
+      "description_ko": "미국 상·하원 의원의 법안 공동발의 관계를 연결한 자료다. 어느 의원들이 반복해서 협력하는지 네트워크로 분석할 수 있다.",
+      "topics": [
+        "institutions",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1501",
+      "title": "Counter Trafficking Data Collaborative",
+      "url": "https://www.ctdatacollaborative.org/",
+      "links": [],
+      "description_ko": "인신매매 방지기관들이 제공한 통계 자료를 모은다. 이동 경로와 피해 유형을 해석할 때 신고·지원 체계의 차이를 고려할 수 있다.",
+      "topics": [
+        "migration",
+        "law"
+      ]
+    },
+    {
+      "id": "2222",
+      "title": "Create Cross-Tabulations with US Circuit Court Data",
+      "url": "https://www.poliscidata.com/pages/circuitCourtsCrossTabs.php",
+      "links": [],
+      "description_ko": "미국 연방 항소법원 판결 자료의 일부 변수를 웹에서 교차표로 볼 수 있다. 전체 자료를 분석하기 전에 변수 조합을 탐색하기 좋다.",
+      "topics": [
+        "law",
+        "us",
+        "archives"
+      ]
+    },
+    {
+      "id": "1911",
+      "title": "Cross-National Time-Series Data Archive",
+      "url": "https://www.cntsdata.com/",
+      "links": [],
+      "description_ko": "국가별 정치·경제·사회 시계열을 모은 CNTS 자료다. 필요한 변수와 수록기간을 먼저 확인하고 전체판의 이용권을 확인할 수 있다.",
+      "topics": [
+        "economy",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1965",
+      "title": "Daily Kos Elections Datasets",
+      "url": "https://www.dailykos.com/stories/2018/2/21/1742660/-The-ultimate-Daily-Kos-Elections-guide-to-all-of-our-data-sets",
+      "links": [],
+      "description_ko": "Daily Kos Elections가 정리한 미국 선거 자료 목록이다. 선거구별 득표와 지역별 결과를 찾을 때 원 출처와 경계 기준을 볼 수 있다.",
+      "topics": [
+        "elections",
+        "us"
+      ]
+    },
+    {
+      "id": "1474",
+      "title": "Danish General Election Results",
+      "url": "https://github.com/Straubinger/folketingsvalg",
+      "links": [],
+      "description_ko": "덴마크 총선별 득표와 의석 결과를 비교할 수 있다. 전국 단위에서 정당 세력이 변한 시점을 파악하는 데 적합하다.",
+      "topics": [
+        "elections"
+      ]
+    },
+    {
+      "id": "1420",
+      "title": "Danish National Election Study",
+      "url": "https://www.valgprojektet.dk/default.asp?l=eng",
+      "links": [],
+      "description_ko": "덴마크 선거연구의 유권자 조사다. 선거 결과와 개인의 투표 선택을 구분해 정당 지지의 변화를 살펴볼 수 있다.",
+      "topics": [
+        "elections",
+        "opinion"
+      ]
+    },
+    {
+      "id": "984",
+      "title": "Data Foundation",
+      "url": "https://datafoundation.org/",
+      "links": [],
+      "description_ko": "미국 공공데이터의 표준과 활용을 연구하는 기관이다. 데이터 개방 및 증거 기반 정책에 관한 자료와 사례를 찾을 수 있다.",
+      "topics": [
+        "policy",
+        "archives",
+        "us"
+      ]
+    },
+    {
+      "id": "1461",
+      "title": "Data on Governance",
+      "url": "https://www.prio.org/data",
+      "links": [
+        {
+          "title": "Peace Research Institute Oslo",
+          "url": "https://www.prio.org/"
+        }
+      ],
+      "description_ko": "오슬로평화연구소(PRIO)의 거버넌스 관련 연구 자료 모음이다. 분쟁 연구에 결합할 정치 제도 변수를 찾아볼 수 있다.",
+      "topics": [
+        "international",
+        "policy"
+      ]
+    },
+    {
+      "id": "1000",
+      "title": "Data.gov",
+      "url": "https://data.gov/",
+      "links": [],
+      "description_ko": "미국 연방정부의 데이터 목록이다. 주제·기관별로 검색한 뒤 실제 배포기관에서 파일이나 API, 이용조건을 확인할 수 있다.",
+      "topics": [
+        "archives",
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "2612",
+      "title": "Database of Political Institutions",
+      "url": "https://www.iadb.org/en/knowledge-resources/research-idb/research-datasets/database-political-institutions",
+      "links": [],
+      "description_ko": "각국의 집행부·입법부와 선거제도를 비교하는 DPI 자료다. 견제 장치와 정당 구조를 국가·연도 단위로 연구할 수 있다.",
+      "topics": [
+        "institutions",
+        "elections",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1139",
+      "title": "Database on Ideology, Money in Politics, and Elections",
+      "url": "https://data.stanford.edu/dime",
+      "links": [],
+      "description_ko": "미국 정치자금의 기부 관계와 후보의 이념 추정치를 다루는 DIME 자료다. 후원자와 후보·선거의 연결을 분석할 수 있다.",
+      "topics": [
+        "elections",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1915",
+      "title": "Datahub for Field Experiments in Economics and Public Policy",
+      "url": "https://dataverse.harvard.edu/dataverse/DFEEP",
+      "links": [],
+      "description_ko": "경제·공공정책 분야 무작위 현장실험의 자료와 분석 코드를 찾을 수 있다. 처치 배정과 분석 단위는 각 연구의 설명서에서 확인할 수 있다.",
+      "topics": [
+        "evaluation",
+        "policy",
+        "archives"
+      ]
+    },
+    {
+      "id": "1287",
+      "title": "Datorium from GESIS",
+      "url": "https://data.gesis.org/sharing/#!Home",
+      "links": [],
+      "description_ko": "사회과학·경제학 자료를 기탁하던 GESIS의 datorium 서비스다. 과거 논문에서 인용한 자료명이나 식별자로 보존 위치를 찾을 때 쓸 수 있다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1455",
+      "title": "Democracy Barometer",
+      "url": "https://democracybarometer.org/",
+      "links": [],
+      "description_ko": "민주주의의 질을 여러 차원으로 측정한 지표다. 단일 점수 외에 어떤 민주주의 속성이 변했는지 비교할 수 있다.",
+      "topics": [
+        "democracy"
+      ]
+    },
+    {
+      "id": "1976",
+      "title": "Design of Trade Agreements (DESTA) Database",
+      "url": "https://www.designoftradeagreements.org/",
+      "links": [],
+      "description_ko": "특혜무역협정의 내용을 조항별로 부호화한 DESTA 자료다. 협정 체결 여부와 실제 규정의 범위를 나누어 분석할 수 있다.",
+      "topics": [
+        "international",
+        "economy"
+      ]
+    },
+    {
+      "id": "1350",
+      "title": "Development Economics Datasets",
+      "url": "http://devecondata.blogspot.com/",
+      "links": [],
+      "description_ko": "개발경제학 연구에 활용되는 데이터 출처를 주제별로 안내한다. 국가 통계와 개별 연구 자료를 찾는 출발점으로 쓸 수 있다.",
+      "topics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "1924",
+      "title": "Digital Society Project",
+      "url": "https://digitalsocietyproject.org/",
+      "links": [],
+      "description_ko": "Digital Society Project는 인터넷 공간의 정치 활동과 정보 통제를 비교한다. 국가별 디지털 정치 환경을 민주주의 지표와 연결할 수 있다.",
+      "topics": [
+        "democracy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1820",
+      "title": "Documenting the Now",
+      "url": "https://www.docnow.io/",
+      "links": [],
+      "description_ko": "중요한 사회적 사건에 관한 소셜미디어 기록의 보존을 다룬다. 디지털 기록을 연구할 때 수집 맥락과 아카이브 이용조건을 확인할 수 있다.",
+      "topics": [
+        "opinion",
+        "archives"
+      ]
+    },
+    {
+      "id": "1397",
+      "title": "Dutch Parliamentary Voting Dataset",
+      "url": "https://dataverse.harvard.edu/dataverse/dutchparl",
+      "links": [],
+      "description_ko": "네덜란드 의회의 표결 자료다. 의원·정당의 표결 일치도와 사안별 연합을 조사할 수 있다.",
+      "topics": [
+        "institutions"
+      ]
+    },
+    {
+      "id": "1741",
+      "title": "Earl Babbie Research Center",
+      "url": "https://www.chapman.edu/wilkinson/research-centers/babbie-center/index.aspx",
+      "links": [],
+      "description_ko": "얼 배비 연구센터의 인권·사회정의 등 연구 프로젝트를 찾아볼 수 있다. 관심 주제에서 조사 자료와 연구 산출물로 이동할 수 있다.",
+      "topics": [
+        "democracy",
+        "archives"
+      ]
+    },
+    {
+      "id": "1463",
+      "title": "Economic Freedom of the World",
+      "url": "https://www.fraserinstitute.org/economic-freedom/dataset",
+      "links": [
+        {
+          "title": "Fraser Institute",
+          "url": "https://www.fraserinstitute.org/"
+        }
+      ],
+      "description_ko": "프레이저 연구소의 국가별 경제자유 지수다. 종합 점수와 구성 항목을 구분해 제도적 경제 환경을 비교할 수 있다.",
+      "topics": [
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1774",
+      "title": "Economics of National Security: Data Set Index",
+      "url": "http://nber.org/ens/feldstein/ENSA_Dataset_BlueTOC.pdf",
+      "links": [],
+      "description_ko": "국방과 안보의 경제적 측면을 연구하는 데 쓰인 자료 출처 목록이다. 역사적 연구에 인용된 통계의 원 출처를 추적할 수 있다.",
+      "topics": [
+        "international",
+        "economy",
+        "archives"
+      ]
+    },
+    {
+      "id": "1349",
+      "title": "Educational Attainment Dataset",
+      "url": "http://barrolee.com/",
+      "links": [],
+      "description_ko": "국가별 교육 이수 수준을 시기별로 비교하는 자료다. 인적자본이나 세대별 교육 격차를 분석할 때 쓸 수 있다.",
+      "topics": [
+        "population",
+        "policy"
+      ]
+    },
+    {
+      "id": "1842",
+      "title": "EEOC Litigation Project",
+      "url": "https://eeoclitigation.wustl.edu/",
+      "links": [],
+      "description_ko": "미국 고용기회균등위원회(EEOC)의 연방법원 소송 자료다. 고용 차별에 대한 법 집행을 사건 단위로 연구할 수 있다.",
+      "topics": [
+        "law",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1818",
+      "title": "Election Passport",
+      "url": "https://www.electionpassport.com/",
+      "links": [],
+      "description_ko": "여러 나라 선거구의 실제 선거 결과를 찾을 수 있다. 국가별 선거제도와 지역 단위를 확인한 뒤 득표 차이를 비교할 수 있다.",
+      "topics": [
+        "elections"
+      ]
+    },
+    {
+      "id": "1316",
+      "title": "Electoral Integrity Project",
+      "url": "https://www.electoralintegrityproject.com/",
+      "links": [],
+      "description_ko": "선거 과정의 공정성과 무결성에 대한 비교연구 자료다. 투표 결과와 별개로 선거 관리에 대한 평가를 살펴볼 수 있다.",
+      "topics": [
+        "elections",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1885",
+      "title": "Electoral Law Indicators",
+      "url": "https://globalcit.eu/electoral-law-indicators/",
+      "links": [],
+      "description_ko": "ELECLAW는 법률상 선거권이 누구에게 주어지는지 측정한다. 시민권이나 거주 자격에 따른 참정권 차이를 비교할 때 쓰인다.",
+      "topics": [
+        "elections",
+        "migration",
+        "representation"
+      ]
+    },
+    {
+      "id": "1665",
+      "title": "Electoral System Family Map App",
+      "url": "https://ncb13.shinyapps.io/ParlElections/",
+      "links": [],
+      "description_ko": "나라별 선거제도의 유형을 지도와 시기별 빈도로 보여 주는 도구다. 선거제도가 바뀐 나라와 시기를 탐색할 수 있다.",
+      "topics": [
+        "elections",
+        "archives"
+      ]
+    },
+    {
+      "id": "1458",
+      "title": "Electoral Systems & the Personal Vote",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=hdl:1902.1/17901",
+      "links": [],
+      "description_ko": "선거 규칙이 후보 개인에 대한 투표 유인을 어떻게 만드는지 다룬 자료다. 정당 중심 제도와 후보 중심 제도를 비교할 수 있다.",
+      "topics": [
+        "elections",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1805",
+      "title": "Electoral Volatility in the European Parliament Elections",
+      "url": "https://cise.luiss.it/dataset/dataset-of-electoral-volatility-in-the-european-parliament-elections-since-1979/",
+      "links": [],
+      "description_ko": "유럽의회 선거에서 정당 간 득표 이동의 크기를 측정한다. 선거 사이 총변동성과 그 구성 요소를 회원국별로 비교할 수 있다.",
+      "topics": [
+        "elections"
+      ]
+    },
+    {
+      "id": "1332",
+      "title": "Enterprise Surveys",
+      "url": "https://www.enterprisesurveys.org/en/enterprisesurveys",
+      "links": [],
+      "description_ko": "세계은행 기업조사다. 기업이 보고한 사업 환경과 규제 경험을 비교할 때 국가·조사 연도와 표본 구성을 확인할 수 있다.",
+      "topics": [
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1542",
+      "title": "Environmental Performance Index",
+      "url": "https://epi.envirocenter.yale.edu/",
+      "links": [],
+      "description_ko": "환경성과지수(EPI)는 국가별 환경 정책 성과를 비교하는 지표다. 종합 순위뿐 아니라 개별 환경 분야의 측정 항목을 볼 수 있다.",
+      "topics": [
+        "policy",
+        "economy"
+      ]
+    },
+    {
+      "id": "1594",
+      "title": "Equality of Opportunity Project",
+      "url": "http://www.equality-of-opportunity.org/",
+      "links": [
+        {
+          "title": "see data and replication code",
+          "url": "http://www.equality-of-opportunity.org/data/"
+        }
+      ],
+      "description_ko": "현재 Opportunity Insights로 이어지는 미국 경제적 기회 연구 프로젝트다. 지역별 세대 간 소득 이동과 관련 연구의 재현 자료를 찾을 수 있다.",
+      "topics": [
+        "population",
+        "evaluation",
+        "us"
+      ]
+    },
+    {
+      "id": "1505",
+      "title": "Ethnic Power Relations Datasets",
+      "url": "https://icr.ethz.ch/data/epr/",
+      "links": [],
+      "description_ko": "EPR은 민족집단의 국가권력 접근과 거주 분포를 기록한다. 인종·민족 대표성과 정치적 배제를 집단별로 비교할 수 있다.",
+      "topics": [
+        "representation",
+        "democracy",
+        "international"
+      ],
+      "resources": [
+        {
+          "title": "민족집단의 정치 대표성 · EPR Core",
+          "url": "https://icr.ethz.ch/data/epr/core/"
+        }
+      ]
+    },
+    {
+      "id": "1922",
+      "title": "EU Open Data Portal",
+      "url": "https://data.europa.eu/euodp/en/home",
+      "links": [],
+      "description_ko": "유럽연합 기관들이 배포하는 공공데이터의 검색 창구다. 정책 분야별 표를 찾고 자료를 발행한 기관으로 이동할 수 있다.",
+      "topics": [
+        "archives",
+        "policy"
+      ]
+    },
+    {
+      "id": "1338",
+      "title": "Eurobarometer Surveys",
+      "url": "https://europa.eu/eurobarometer/screen/home",
+      "links": [],
+      "description_ko": "유로바로미터는 유럽 시민에게 제도·정책·사회 쟁점에 대한 의견을 반복해서 묻는다. 나라별 여론 변화와 문항 차이를 비교할 수 있다.",
+      "topics": [
+        "opinion",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1464",
+      "title": "European Central Bank Statistical Data Portal",
+      "url": "https://data.ecb.europa.eu/",
+      "links": [],
+      "description_ko": "유럽중앙은행의 통계 포털이다. 유로 지역의 금리·물가·금융 지표를 시계열로 조회할 수 있다.",
+      "topics": [
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1422",
+      "title": "European Election Studies",
+      "url": "https://www.gesis.org/en/services/finding-and-accessing-data/international-survey-programs/european-election-studies",
+      "links": [],
+      "description_ko": "유럽의회 선거연구 자료다. 유권자의 참여와 정당 선택을 국가 간에 비교하고 선거별 설문을 찾을 수 있다.",
+      "topics": [
+        "elections",
+        "opinion",
+        "representation"
+      ]
+    },
+    {
+      "id": "1423",
+      "title": "European Quality of Life Survey",
+      "url": "https://www.eurofound.europa.eu/surveys/european-quality-of-life-surveys",
+      "links": [],
+      "description_ko": "유럽의 삶의 질 조사다. 생활조건과 주관적 만족을 함께 담고 있어 국가·인구집단별 삶의 질 비교에 활용할 수 있다.",
+      "topics": [
+        "population",
+        "opinion",
+        "policy"
+      ]
+    },
+    {
+      "id": "1396",
+      "title": "European Representative Democracy Data Archive",
+      "url": "https://repdem.org/",
+      "links": [],
+      "description_ko": "유럽의 정당·내각·정치 제도를 연구하는 데이터 보관소다. 대표민주주의의 제도적 차이를 비교할 자료를 찾을 수 있다.",
+      "topics": [
+        "institutions",
+        "representation",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1337",
+      "title": "European Social Survey",
+      "url": "https://www.europeansocialsurvey.org/",
+      "links": [],
+      "description_ko": "유럽사회조사(ESS)는 국가 간 비교가 가능한 반복 횡단면 조사다. 이민 태도, 정치 신뢰 등 공통·순환 모듈의 문항을 찾을 수 있다.",
+      "topics": [
+        "opinion",
+        "population"
+      ],
+      "dataset_ids": [
+        "ess"
+      ]
+    },
+    {
+      "id": "5240",
+      "title": "European University Institute Research Data",
+      "url": "https://cadmus.eui.eu/communities/5ebb5084-bbdf-571e-a3a0-ad97123374e8",
+      "links": [],
+      "description_ko": "유럽대학원(EUI) 연구자와 소속 프로젝트가 공개한 자료를 찾을 수 있다. 개별 기록에서 작성자와 연구 맥락을 확인한다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1424",
+      "title": "European Values Study",
+      "url": "https://europeanvaluesstudy.eu/",
+      "links": [],
+      "description_ko": "유럽 여러 나라에서 가족, 종교, 정치에 관한 가치관을 조사했다. 같은 문항을 반복한 차수를 골라 태도 변화를 비교할 수 있다.",
+      "topics": [
+        "opinion",
+        "population"
+      ]
+    },
+    {
+      "id": "1544",
+      "title": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/main/home",
+      "links": [],
+      "description_ko": "유럽연합 통계청의 인구·이주·노동·경제 지표를 찾는 곳이다. 국가와 연도, 연령집단을 고른 뒤 단위와 자료 주석을 함께 확인한다.",
+      "topics": [
+        "population",
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1992",
+      "title": "EveryPolitician",
+      "url": "https://www.everypolitician.org/",
+      "links": [],
+      "description_ko": "나라별 정치인의 이름과 소속 의회 자료를 정리한 프로젝트다. 인물 명부를 구성할 때 각 나라의 수록 시점과 원출처를 확인한다.",
+      "topics": [
+        "representation",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1126",
+      "title": "Executive Order Data",
+      "url": "https://www.archives.gov/federal-register/executive-orders",
+      "links": [],
+      "description_ko": "미국 연방 관보에서 대통령 행정명령을 찾을 수 있다. 대통령, 서명일, 명령 번호를 이용해 정책 연표를 만들 때 쓸 수 있다.",
+      "topics": [
+        "institutions",
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1502",
+      "title": "Explaining Terrorist and Insurgent Behavior",
+      "url": "https://ijlinz.es/investigacion/proyectos/explaining-terrorist-and-insurgent-behavior/",
+      "links": [],
+      "description_ko": "분쟁 당사자의 행동을 연구한 프로젝트의 자료 모음이다. 비교하려는 연구에 맞는 사건·집단 단위와 코딩 기간을 살펴본다.",
+      "topics": [
+        "international"
+      ]
+    },
+    {
+      "id": "1003",
+      "title": "Federal Election Commission's Campaign Finance Reports and Data",
+      "url": "https://www.fec.gov/data/",
+      "links": [],
+      "description_ko": "미국 연방선거위원회(FEC)의 선거자금 신고 자료다. 후보자와 위원회의 수입·지출 기록을 선거 주기별로 조회할 수 있다.",
+      "topics": [
+        "elections",
+        "economy",
+        "us"
+      ]
+    },
+    {
+      "id": "1130",
+      "title": "Federal Judicial Center Biographical Database",
+      "url": "https://www.fjc.gov/history/judges",
+      "links": [],
+      "description_ko": "미국 연방판사의 인물·임명 이력 자료다. 법원 구성과 대표성을 연구할 때 임명 시점과 재임 기간을 구분할 수 있다.",
+      "topics": [
+        "law",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1799",
+      "title": "Federal Reserve Economic Data",
+      "url": "https://fred.stlouisfed.org/",
+      "links": [],
+      "description_ko": "세인트루이스 연방준비은행의 FRED에서 물가, 고용, 생산 등 시계열을 찾는다. 원 통계기관, 계절조정 여부와 빈도가 지표마다 다르다.",
+      "topics": [
+        "economy",
+        "us"
+      ]
+    },
+    {
+      "id": "1570",
+      "title": "Fondazione Rodolfo Debenedetti Foundation",
+      "url": "https://www.frdb.org/en/",
+      "links": [],
+      "description_ko": "유럽 노동시장, 이민, 복지제도 연구 자료를 모았다. 제도 개편을 비교할 때 연구별 대상 국가와 제도 정의를 확인한다.",
+      "topics": [
+        "migration",
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1504",
+      "title": "Fragile States Index",
+      "url": "https://fragilestatesindex.org/",
+      "links": [
+        {
+          "title": "data",
+          "url": "https://fragilestatesindex.org/analytics/"
+        }
+      ],
+      "description_ko": "국가별 취약성을 여러 지표로 측정한다. 국가 간 종합점수와 각 지표의 변화를 함께 살펴볼 수 있다.",
+      "topics": [
+        "international",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1979",
+      "title": "Freedom House",
+      "url": "https://freedomhouse.org/",
+      "links": [],
+      "description_ko": "Freedom House의 정치적 권리와 시민 자유 평가 자료다. 국가별 점수와 연도별 평가 근거를 함께 읽을 수 있다.",
+      "topics": [
+        "democracy",
+        "law"
+      ]
+    },
+    {
+      "id": "4383",
+      "title": "GDELT Project",
+      "url": "https://www.gdeltproject.org/",
+      "links": [],
+      "description_ko": "여러 언어의 뉴스 보도를 바탕으로 사건과 보도량을 정리하는 GDELT 자료다. 지역별 보도를 비교할 때 매체와 언어별 수록 차이를 고려한다.",
+      "topics": [
+        "international",
+        "archives"
+      ]
+    },
+    {
+      "id": "1425",
+      "title": "General Social Survey",
+      "url": "https://gss.norc.org/",
+      "links": [],
+      "description_ko": "미국 General Social Survey(GSS)는 사회·정치 태도와 응답자의 배경을 함께 묻는다. 여러 차수에서 같은 문항을 찾아 집단별 응답을 비교할 수 있다.",
+      "topics": [
+        "opinion",
+        "population",
+        "representation",
+        "us"
+      ],
+      "dataset_ids": [
+        "gss"
+      ],
+      "resources": [
+        {
+          "title": "GSS 데이터 내려받기·문서",
+          "url": "https://gss.norc.org/get-the-data.html"
+        }
+      ]
+    },
+    {
+      "id": "1917",
+      "title": "German Institute on Radicalization and De-radicalization Studies",
+      "url": "http://www.girds.org/",
+      "links": [],
+      "description_ko": "독일의 급진화와 탈급진화 연구기관에서 관련 조사·간행물을 찾는다. 자료가 필요한 경우 각 프로젝트 페이지의 공개 범위를 확인한다.",
+      "topics": [
+        "international",
+        "archives"
+      ]
+    },
+    {
+      "id": "4380",
+      "title": "German Reichstag Election Data, 1871-1912",
+      "url": "https://www.icpsr.umich.edu/web/ICPSR/studies/43/versions/V1",
+      "links": [],
+      "description_ko": "1871~1912년 독일 제국의회 선거 결과다. 선거구와 주 단위 수치를 이용해 정당별 지지의 지역 차이를 살펴볼 수 있다.",
+      "topics": [
+        "elections",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1336",
+      "title": "GESIS: Data Archive for the Social Sciences",
+      "url": "https://www.gesis.org/en/landingpage/data-gesis",
+      "links": [],
+      "description_ko": "GESIS의 사회과학 자료 아카이브다. 국제비교조사의 배포판과 설문 문서, 인용 정보를 한곳에서 찾을 수 있다.",
+      "topics": [
+        "opinion",
+        "archives"
+      ]
+    },
+    {
+      "id": "2212",
+      "title": "Gig Economy Data Hub",
+      "url": "https://www.gigeconomydata.org/",
+      "links": [],
+      "description_ko": "미국 플랫폼 노동과 비전형 고용을 측정하는 자료원을 비교한다. 노동자 정의와 모집단이 조사마다 어떻게 다른지 확인하기 좋다.",
+      "topics": [
+        "economy",
+        "population",
+        "us"
+      ]
+    },
+    {
+      "id": "1479",
+      "title": "Global Elections Database",
+      "url": "http://www.globalelectionsdatabase.com/index.php/index",
+      "links": [],
+      "description_ko": "나라별 전국·지방선거 결과를 찾는 목록이다. 득표와 의석을 비교하기 전에 선거 단위와 선거구를 확인한다.",
+      "topics": [
+        "elections"
+      ]
+    },
+    {
+      "id": "1798",
+      "title": "Global Indicators Database",
+      "url": "https://www.pewresearch.org/global/database/",
+      "links": [],
+      "description_ko": "Pew Research Center의 국제 여론 지표다. 같은 질문을 받은 나라와 조사 시점을 골라 응답 분포를 비교할 수 있다.",
+      "topics": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "1490",
+      "title": "Global Integrity (archived)",
+      "url": "https://gistorageaccount.blob.core.windows.net/$web/index.html",
+      "links": [],
+      "description_ko": "정부 청렴도와 책임성에 대한 과거 평가를 보존한 목록이다. 비교할 연도의 평가 문항과 보존된 보고서를 함께 확인한다.",
+      "topics": [
+        "policy",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1395",
+      "title": "Global Parliamentary Report",
+      "url": "http://archive.ipu.org/dem-e/gpr.htm",
+      "links": [],
+      "description_ko": "나라별 의회 구성, 위원회와 의회 운영에 관한 보고서다. 의원 수나 의회 자원을 비교할 때 양원·단원 구분을 확인한다.",
+      "topics": [
+        "institutions",
+        "representation"
+      ]
+    },
+    {
+      "id": "2613",
+      "title": "Global Party Survey",
+      "url": "https://www.globalpartysurvey.org/",
+      "links": [],
+      "description_ko": "전문가가 각국 정당의 이념과 정책 위치를 평가한 Global Party Survey다. 유권자 자신의 응답과 정당에 대한 전문가 평정을 구별한다.",
+      "topics": [
+        "opinion",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1459",
+      "title": "Global State of Democracy Indices",
+      "url": "https://www.idea.int/gsod-indices/#/indices/world-map",
+      "links": [],
+      "description_ko": "International IDEA의 민주주의 지표를 국가·연도별로 살펴볼 수 있다. 선거, 권리, 참여 등 어떤 하위 영역이 변했는지 비교한다.",
+      "topics": [
+        "democracy"
+      ]
+    },
+    {
+      "id": "1506",
+      "title": "Global Terrorism Database",
+      "url": "https://www.start.umd.edu/data-tools/GTD",
+      "links": [
+        {
+          "title": "National Consortium for the Study of Terrorism and Responses to Terrorism",
+          "url": "https://www.start.umd.edu/"
+        }
+      ],
+      "description_ko": "국가와 시기별 테러 사건 통계를 제공하는 GTD다. 사건의 포함 기준과 시기별 수록 차이를 확인한 뒤 추세를 비교한다.",
+      "topics": [
+        "international"
+      ]
+    },
+    {
+      "id": "1312",
+      "title": "Google Ngram",
+      "url": "https://books.google.com/ngrams/",
+      "links": [],
+      "description_ko": "출판된 책에서 단어나 구절의 사용 빈도가 시대별로 어떻게 변했는지 살펴볼 수 있다. 분석할 언어와 말뭉치 판본을 지정한다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1486",
+      "title": "Governance Indicators",
+      "url": "https://www.hertie-school.org/en/governancereport/govreport-indicators/",
+      "links": [],
+      "description_ko": "Hertie School의 거버넌스 연구 지표다. 정부 역량이나 정책 조정을 비교할 때 원 보고서에서 지표의 의미를 확인한다.",
+      "topics": [
+        "policy"
+      ]
+    },
+    {
+      "id": "1156",
+      "title": "GovTrack.us",
+      "url": "https://www.govtrack.us/",
+      "links": [],
+      "description_ko": "미국 연방의회 의원, 법안과 표결을 찾아볼 수 있다. 한 의원의 활동과 특정 법안의 처리 이력을 연결해서 살펴볼 수 있다.",
+      "topics": [
+        "institutions",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1610",
+      "title": "Groningen Growth & Dev. Center",
+      "url": "https://www.rug.nl/ggdc/",
+      "links": [],
+      "description_ko": "흐로닝언 성장개발센터의 장기 경제자료 모음이다. 국가별 생산성이나 성장 경로를 비교할 때 기간과 가격 기준을 맞춘다.",
+      "topics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "1260",
+      "title": "GROWup - Geographical Research On War, Unified Platform",
+      "url": "https://growup.ethz.ch/",
+      "links": [],
+      "description_ko": "민족집단의 거주 지역과 정치·분쟁 자료를 지도에서 살펴보는 GROWup 플랫폼이다. 집단 단위의 공간 분포와 국가 경계를 함께 볼 수 있다.",
+      "topics": [
+        "representation",
+        "international"
+      ],
+      "resources": [
+        {
+          "title": "민족집단의 정치 대표성 · EPR Core",
+          "url": "https://icr.ethz.ch/data/epr/core/"
+        }
+      ]
+    },
+    {
+      "id": "2608",
+      "title": "Gun Violence Archive",
+      "url": "https://www.gunviolencearchive.org/",
+      "links": [],
+      "description_ko": "미국 총기 폭력 사건의 집계를 열람할 수 있다. 지역별 피해 규모를 해석할 때 기간과 수록 기준을 함께 기록한다.",
+      "topics": [
+        "population",
+        "law",
+        "us"
+      ]
+    },
+    {
+      "id": "1880",
+      "title": "Guttmacher Institute",
+      "url": "https://www.guttmacher.org/",
+      "links": [
+        {
+          "title": "policies in the United States",
+          "url": "https://www.guttmacher.org/geography/united-states"
+        }
+      ],
+      "description_ko": "Guttmacher Institute에서 성·재생산 건강 및 정책 자료를 찾는다. 주·국가 단위 정책과 인구집단별 지표를 비교할 때 활용할 수 있다.",
+      "topics": [
+        "population",
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1153",
+      "title": "High Courts Judicial Database",
+      "url": "http://artsandsciences.sc.edu/poli/juri/highcts.htm",
+      "links": [],
+      "description_ko": "여러 나라 최고법원의 판결을 코딩한 자료다. 국가별 표본 설계와 판결 단위가 같은지 확인한 뒤 비교한다.",
+      "topics": [
+        "law",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1920",
+      "title": "Historical Index of Ethnic Fractionalization Dataset",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2F4JQRCL&fbclid=IwAR2dJnzSwhplFCKM0-9og3oThIThDUKOKkgUVhxHRLWSDUXn0g3KuK6z1Gg",
+      "links": [],
+      "description_ko": "국가별 민족 분할 정도를 연도별로 기록한 역사 자료다. 인구 구성의 변화를 비교할 때 집단 분류와 지수 정의를 확인한다.",
+      "topics": [
+        "representation",
+        "population"
+      ]
+    },
+    {
+      "id": "1319",
+      "title": "Historical Reported Voting Rates",
+      "url": "https://www.census.gov/library/visualizations/time-series/demo/voting-historical-time-series.html",
+      "links": [],
+      "description_ko": "미국에서 조사 응답자가 보고한 투표율을 시기별로 볼 수 있다. 인구집단별 격차를 비교할 때 자기보고 방식과 분모에 유의한다.",
+      "topics": [
+        "elections",
+        "population",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1926",
+      "title": "Human Rights Data Analysis Group",
+      "url": "https://hrdag.org/",
+      "links": [],
+      "description_ko": "HRDAG가 인권 침해 기록을 분석한 프로젝트와 통계 방법을 공개한다. 서로 다른 기록의 중복과 누락을 다룬 연구 사례를 찾을 수 있다.",
+      "topics": [
+        "law",
+        "archives"
+      ]
+    },
+    {
+      "id": "1980",
+      "title": "Human Rights Measurement Initiative",
+      "url": "https://humanrightsmeasurement.org/",
+      "links": [],
+      "description_ko": "인권측정이니셔티브(HRMI)의 국가별 권리 지표다. 평가 대상과 추정의 불확실성을 확인해 국가 간 차이를 해석한다.",
+      "topics": [
+        "law",
+        "democracy"
+      ]
+    },
+    {
+      "id": "987",
+      "title": "ICPSR Web Site",
+      "url": "https://www.icpsr.umich.edu/sites/icpsr/find-data",
+      "links": [],
+      "description_ko": "ICPSR에서 사회과학 조사와 행정자료를 검색한다. 연구별 코드북, 배포판, 회원 자격이나 제한자료 신청 조건을 확인할 수 있다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1508",
+      "title": "Ill-Treatment & Torture (ITT) Data Collection Project",
+      "url": "https://faculty.ucmerced.edu/cconrad2/Academic/ITT_Data_Collection.html",
+      "links": [],
+      "description_ko": "국가에 의한 가혹행위와 고문에 관한 보고를 코딩한 자료다. 보고된 사례의 단위와 출처를 확인해 국가·기간별 기록을 비교한다.",
+      "topics": [
+        "law",
+        "international"
+      ]
+    },
+    {
+      "id": "1918",
+      "title": "Illinois Data Bank",
+      "url": "https://databank.illinois.edu/",
+      "links": [],
+      "description_ko": "일리노이대 연구자들이 기탁한 자료 저장소다. 논문과 연결된 자료의 영구 식별자, 판본과 이용조건을 확인할 수 있다.",
+      "topics": [
+        "archives",
+        "us"
+      ]
+    },
+    {
+      "id": "1867",
+      "title": "IMF Data Archive",
+      "url": "https://www.imf.org/en/data",
+      "links": [],
+      "description_ko": "IMF가 보존하는 경제·금융 시계열 자료다. 환율이나 대출을 비교할 때 통화, 단위, 관측 빈도를 함께 확인한다.",
+      "topics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "1572",
+      "title": "Immigration Policies in Comparison",
+      "url": "http://www.impic-project.eu/",
+      "links": [],
+      "description_ko": "IMPIC의 이민정책 지표로 OECD 국가의 입국·체류 규칙을 비교할 수 있다. 정책 대상 집단과 적용 연도의 구분을 살펴본다.",
+      "topics": [
+        "migration",
+        "policy"
+      ]
+    },
+    {
+      "id": "1492",
+      "title": "Index of African Governance",
+      "url": "https://mo.ibrahim.foundation/our-research/iiag",
+      "links": [],
+      "description_ko": "모 이브라힘 재단의 아프리카 거버넌스 지수다. 국가별 종합 순위와 함께 구성 지표 및 측정 시기를 확인할 수 있다.",
+      "topics": [
+        "policy",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1907",
+      "title": "India's Open Government Data Platform",
+      "url": "https://data.gov.in/",
+      "links": [],
+      "description_ko": "인도 정부 부처가 공개한 통계와 행정자료를 찾는 포털이다. 관심 지역과 부처를 고르고 관측 단위와 갱신일을 확인한다.",
+      "topics": [
+        "policy",
+        "population"
+      ]
+    },
+    {
+      "id": "1889",
+      "title": "Indian States Data",
+      "url": "https://sticerd.lse.ac.uk/_new/Data/indian-states-data/",
+      "links": [],
+      "description_ko": "인도 주 단위의 경제와 공공정책을 분석하는 자료 모음이다. 주 경계와 시계열 범위를 확인해 비교에 쓸 변수를 고른다.",
+      "topics": [
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1354",
+      "title": "Institute for Democracy and Electoral Assistance Datasets",
+      "url": "https://www.idea.int/data-tools",
+      "links": [],
+      "description_ko": "International IDEA가 구축한 선거와 민주주의 자료 목록이다. 투표율, 선거제도와 대표성 등 주제별 데이터베이스로 이동할 수 있다.",
+      "topics": [
+        "elections",
+        "democracy",
+        "representation"
+      ]
+    },
+    {
+      "id": "1718",
+      "title": "Institute for Health Metrics",
+      "url": "https://www.healthdata.org/",
+      "links": [],
+      "description_ko": "워싱턴대 보건계량평가연구소(IHME)의 인구 건강 자료다. 연령·성별·지역에 따라 질병 부담과 사망 지표를 비교할 수 있다.",
+      "topics": [
+        "population"
+      ]
+    },
+    {
+      "id": "1413",
+      "title": "Institute for Social & Econ. Research",
+      "url": "https://www.iser.essex.ac.uk/",
+      "links": [
+        {
+          "title": "British Household Panel Survey",
+          "url": "https://www.iser.essex.ac.uk/bhps/documentation"
+        }
+      ],
+      "description_ko": "영국 사회경제연구소의 자료 안내다. British Household Panel Survey 등 가구패널에서 같은 개인·가구를 추적하는 방식을 확인할 수 있다.",
+      "topics": [
+        "population",
+        "economy"
+      ]
+    },
+    {
+      "id": "1548",
+      "title": "Institute of Citizenship Studies (InCite)",
+      "url": "https://www.unige.ch/sciences-societe/incite/en",
+      "links": [],
+      "description_ko": "시민권의 법적 지위와 정치·사회 참여를 연구하는 기관 자료다. 귀화와 시민권 제도 비교에 필요한 프로젝트와 문헌을 찾을 수 있다.",
+      "topics": [
+        "migration",
+        "representation",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1353",
+      "title": "Institutions and Elections Project",
+      "url": "https://havardhegre.net/iaep/",
+      "links": [],
+      "description_ko": "각국의 선거 규칙, 제도 조항과 선거 사건을 기록한 IAEP 자료다. 제도와 실제 선거일을 연결해 비교할 때 쓴다.",
+      "topics": [
+        "elections",
+        "institutions",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1780",
+      "title": "Int'l Labor Organization Stats",
+      "url": "https://ilostat.ilo.org",
+      "links": [],
+      "description_ko": "국제노동기구(ILO)의 고용·실업·노동시장 통계다. 국가별 격차를 비교할 때 연령 범위, 성별, 조사 기준을 확인한다.",
+      "topics": [
+        "population",
+        "economy"
+      ]
+    },
+    {
+      "id": "1729",
+      "title": "Int'l Political Economy Data Resource",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/X093TV",
+      "links": [],
+      "description_ko": "여러 국제정치경제 자료의 국가 단위 변수를 모은 자료원이다. 통합 변수의 정의와 원 제작자를 거슬러 확인할 수 있다.",
+      "topics": [
+        "economy",
+        "international"
+      ]
+    },
+    {
+      "id": "1566",
+      "title": "Inter-Parliamentary Union",
+      "url": "https://www.ipu.org/",
+      "links": [],
+      "description_ko": "국제의원연맹(IPU)에서 국가별 의회 구성과 의원 대표성 통계를 찾는다. 여성 의원 비율 등을 비교할 때 기준일과 의회 구분을 확인한다.",
+      "topics": [
+        "institutions",
+        "representation"
+      ]
+    },
+    {
+      "id": "1878",
+      "title": "International Social Survey Programme",
+      "url": "https://www.gesis.org/en/issp/home",
+      "links": [],
+      "description_ko": "여러 나라에서 공통 주제를 조사하는 ISSP 자료다. 연도별 모듈을 고른 뒤 나라별 설문지와 통합 코드북을 대조할 수 있다.",
+      "topics": [
+        "opinion",
+        "population"
+      ],
+      "dataset_ids": [
+        "issp"
+      ]
+    },
+    {
+      "id": "1429",
+      "title": "International Social Survey Programme",
+      "url": "https://issp.org/",
+      "links": [],
+      "description_ko": "국제사회조사프로그램(ISSP)을 찾는 또 하나의 원문 항목이다. 국가·모듈별 자료를 선택할 때 조사 연도와 배포판을 함께 확인한다.",
+      "topics": [
+        "opinion",
+        "population"
+      ],
+      "dataset_ids": [
+        "issp"
+      ]
+    },
+    {
+      "id": "1968",
+      "title": "IPUMS",
+      "url": "https://www.ipums.org/",
+      "links": [],
+      "description_ko": "IPUMS의 인구총조사·조사 마이크로데이터를 검색한다. 이민, 인종·민족, 가구구성 변수를 고르고 표본·가중치·이용 조건을 확인할 수 있다.",
+      "topics": [
+        "population",
+        "migration",
+        "representation",
+        "us"
+      ],
+      "resources": [
+        {
+          "title": "IPUMS USA 표본·변수 선택",
+          "url": "https://usa.ipums.org/usa/"
+        }
+      ]
+    },
+    {
+      "id": "1430",
+      "title": "Israel National Election Studies",
+      "url": "http://www.ines.tau.ac.il/",
+      "links": [],
+      "description_ko": "이스라엘 선거조사의 유권자 응답 자료다. 선거와 조사 차수를 지정해 투표 선택, 정당 선호, 정치 태도를 비교할 수 있다.",
+      "topics": [
+        "elections",
+        "opinion"
+      ]
+    },
+    {
+      "id": "1735",
+      "title": "Issue Correlates of War (ICOW)",
+      "url": "http://www.paulhensel.org/icow.html",
+      "links": [],
+      "description_ko": "국가 간 영토·해양·하천 등을 둘러싼 쟁점을 정리한 ICOW 자료다. 분쟁의 단위, 기간과 해결 시도 변수를 확인할 수 있다.",
+      "topics": [
+        "international"
+      ]
+    },
+    {
+      "id": "1819",
+      "title": "Japanese General Social Surveys",
+      "url": "https://jgss.daishodai.ac.jp/english/index.html",
+      "links": [],
+      "description_ko": "일본종합사회조사(JGSS)는 일본의 가구 배경과 사회·정치 태도를 담는다. 차수별 설문지를 확인해 한국·미국 조사와 비교할 문항을 찾을 수 있다.",
+      "topics": [
+        "opinion",
+        "population",
+        "eastasia"
+      ],
+      "dataset_ids": [
+        "jgss"
+      ]
+    },
+    {
+      "id": "995",
+      "title": "Judicial Research Initiative",
+      "url": "http://artsandsciences.sc.edu/poli/juri/",
+      "links": [],
+      "description_ko": "미국 사법정치 연구의 데이터와 설명 문서를 모은 자료원이다. 법원·판결·재판관 중 어느 단위로 코딩했는지 확인한다.",
+      "topics": [
+        "law",
+        "us"
+      ]
+    },
+    {
+      "id": "1599",
+      "title": "Kaggle Datasets Collection",
+      "url": "https://www.kaggle.com/datasets",
+      "links": [],
+      "description_ko": "Kaggle의 데이터셋 저장소다. 정치·인구 자료를 찾은 뒤 업로더, 원 제작기관, 라이선스와 판본을 확인한다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1263",
+      "title": "KOF Index of Globalization",
+      "url": "https://kof.ethz.ch/en/forecasts-and-indicators/indicators/kof-globalisation-index.html",
+      "links": [],
+      "description_ko": "KOF 세계화 지수로 국가별 경제·사회·정치 세계화를 비교할 수 있다. 종합지수와 하위 지수의 구성 항목을 구분한다.",
+      "topics": [
+        "international",
+        "economy"
+      ]
+    },
+    {
+      "id": "1547",
+      "title": "KOF Swiss Economic Institute",
+      "url": "https://kof.ethz.ch/en/",
+      "links": [
+        {
+          "title": "Globalization Index",
+          "url": "https://www.kof.ethz.ch/en/forecasts-and-indicators/indicators/kof-globalisation-index.html"
+        }
+      ],
+      "description_ko": "취리히연방공대 KOF 경제연구소의 지표와 통계 자료다. 관심 경제지표의 관측 주기와 배포 시점을 확인한다.",
+      "topics": [
+        "economy",
+        "archives"
+      ]
+    },
+    {
+      "id": "1509",
+      "title": "Konstanz One-Sided Event Dataset",
+      "url": "https://cms.uni-konstanz.de/fileadmin/archive/kosved/polver/gschneider/forschung/kosved.html",
+      "links": [],
+      "description_ko": "콘스탄츠대의 일방적 폭력 사건 자료다. 민간인 피해를 다루는 집계에서 지역·연도와 보고 기준을 대조할 수 있다.",
+      "topics": [
+        "international",
+        "law"
+      ]
+    },
+    {
+      "id": "1431",
+      "title": "Latinobarometro",
+      "url": "https://www.latinobarometro.org/lat.jsp",
+      "links": [
+        {
+          "title": "online data analysis",
+          "url": "http://www.latinobarometro.org/latOnline.jsp"
+        }
+      ],
+      "description_ko": "라틴아메리카 여러 나라에서 민주주의, 경제와 사회에 관한 시민 태도를 조사한 Latinobarómetro 자료다. 연도별 공통 문항을 찾아 비교할 수 있다.",
+      "topics": [
+        "opinion",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1343",
+      "title": "Legislative Effectiveness Project",
+      "url": "https://thelawmakers.org/",
+      "links": [],
+      "description_ko": "미국 의회에서 의원의 입법 활동과 성과를 측정한 자료다. 의원·회기별 지표를 정당, 선수나 의회 구성과 연결할 수 있다.",
+      "topics": [
+        "institutions",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1991",
+      "title": "legislatoR",
+      "url": "https://www.polver.uni-konstanz.de/cdm/research/data/legislator/",
+      "links": [],
+      "description_ko": "여러 나라 의원의 인물 정보를 모은 legislatoR 자료다. 이름을 연결할 때 의회, 재임 시기와 식별자를 함께 대조한다.",
+      "topics": [
+        "representation",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1432",
+      "title": "Life in Transition Survey",
+      "url": "https://www.ebrd.com/home/what-we-do/office-of-the-chief-economist/lits/life-in-transition-survey.html",
+      "links": [],
+      "description_ko": "체제 전환을 겪은 지역의 생활 여건과 태도를 조사한 Life in Transition Survey다. 차수별 조사국과 질문을 확인해 집단별 응답을 비교한다.",
+      "topics": [
+        "population",
+        "opinion",
+        "economy"
+      ]
+    },
+    {
+      "id": "1679",
+      "title": "LIS Cross-National Data Center",
+      "url": "https://www.lisdatacenter.org/",
+      "links": [
+        {
+          "title": "Luxembourg Income Study",
+          "url": "https://www.lisdatacenter.org/our-data/lis-database/"
+        },
+        {
+          "title": "Luxembourg Wealth Study",
+          "url": "https://www.lisdatacenter.org/our-data/lws-database/"
+        }
+      ],
+      "description_ko": "LIS에서 국가별 소득·가구조사 자료와 비교 지표를 찾는다. 소득 정의, 가구 균등화와 접근 절차는 배포판에서 확인한다.",
+      "topics": [
+        "population",
+        "economy"
+      ]
+    },
+    {
+      "id": "4384",
+      "title": "LobbyView",
+      "url": "https://www.lobbyview.org/",
+      "links": [],
+      "description_ko": "미국 연방 로비 공개자료를 정리한 LobbyView다. 의뢰인, 로비스트와 정책 분야를 시기별로 연결해 살펴볼 수 있다.",
+      "topics": [
+        "institutions",
+        "economy",
+        "us"
+      ]
+    },
+    {
+      "id": "1433",
+      "title": "Longitudinal Internet Studies for the Social Sciences",
+      "url": "https://www.lissdata.nl/",
+      "links": [],
+      "description_ko": "네덜란드 LISS 인터넷 패널 조사다. 패널 구성과 응답자 식별자를 확인해 같은 사람의 태도 변화를 분석할 수 있다.",
+      "topics": [
+        "opinion",
+        "population"
+      ]
+    },
+    {
+      "id": "1826",
+      "title": "Longitudinal Study of American Life",
+      "url": "https://www.lsay.org/index.html",
+      "links": [],
+      "description_ko": "미국인의 생애와 태도를 추적한 종단연구 자료다. 조사 차수와 표본 유지 여부를 확인해 개인의 변화를 살펴본다.",
+      "topics": [
+        "population",
+        "opinion",
+        "us"
+      ]
+    },
+    {
+      "id": "1467",
+      "title": "Macrohistory Lann Bonn",
+      "url": "https://www.macrohistory.net/",
+      "links": [
+        {
+          "title": "Jorda-Schularick-Taylor Macrohistory Database",
+          "url": "http://www.macrohistory.net/data/"
+        }
+      ],
+      "description_ko": "본 대학교 Macrohistory Lab의 장기 거시경제 자료다. 역사적 금융·경제 지표를 비교할 때 계열 정의와 국가별 시작 연도를 확인한다.",
+      "topics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "1324",
+      "title": "Maddison Project Database",
+      "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/",
+      "links": [],
+      "description_ko": "Maddison Project의 국가별 장기 소득·인구 추계다. 역사적 생활수준을 비교할 때 사용한 판본과 구매력 기준을 기록한다.",
+      "topics": [
+        "economy",
+        "population"
+      ]
+    },
+    {
+      "id": "1269",
+      "title": "Manifesto Project Database",
+      "url": "https://manifesto-project.wzb.eu/",
+      "links": [],
+      "description_ko": "정당 선거강령을 내용별로 코딩한 Manifesto Project 자료다. 정당·선거별 정책 강조점을 비교하고 코드북으로 항목의 의미를 확인할 수 있다.",
+      "topics": [
+        "opinion",
+        "institutions",
+        "elections"
+      ],
+      "dataset_ids": [
+        "manifesto"
+      ]
+    },
+    {
+      "id": "1843",
+      "title": "Martin-Quinn Scores",
+      "url": "http://mqscores.wustl.edu/",
+      "links": [],
+      "description_ko": "미국 연방대법관의 이념 위치를 추정한 Martin–Quinn 점수다. 회기별 점수의 변화와 추정 불확실성을 함께 볼 수 있다.",
+      "topics": [
+        "law",
+        "us"
+      ]
+    },
+    {
+      "id": "1846",
+      "title": "Mass Mobilization in Autocracies Database",
+      "url": "https://mmadatabase.org/",
+      "links": [],
+      "description_ko": "권위주의 체제의 집단 동원 사례를 정리한 자료다. 집회가 기록된 시기, 규모와 관측 단위를 확인해 비교한다.",
+      "topics": [
+        "democracy"
+      ]
+    },
+    {
+      "id": "1845",
+      "title": "Mass Mobilization Project",
+      "url": "https://massmobilization.github.io/",
+      "links": [],
+      "description_ko": "시위와 집단 동원을 국가·사건별로 정리한 프로젝트다. 시위대의 요구와 정부 대응을 코딩한 기준을 확인할 수 있다.",
+      "topics": [
+        "democracy"
+      ]
+    },
+    {
+      "id": "5241",
+      "title": "Matt McCubbins Dataverse",
+      "url": "https://dataverse.harvard.edu/dataverse/mccubbins",
+      "links": [],
+      "description_ko": "정치학자 Mat McCubbins 관련 연구자료를 모은 Dataverse다. 개별 연구 페이지에서 자료나 재현 파일, 인용할 판본을 확인한다.",
+      "topics": [
+        "institutions",
+        "archives",
+        "us"
+      ]
+    },
+    {
+      "id": "1557",
+      "title": "Members of the European Parliament Survey Data",
+      "url": "https://mepsurvey.eu/",
+      "links": [],
+      "description_ko": "유럽의회 의원에게 정책 입장과 대표 활동을 물은 조사다. 조사 연도와 문항을 맞춰 정당·회원국별 응답을 비교할 수 있다.",
+      "topics": [
+        "institutions",
+        "opinion",
+        "representation"
+      ]
+    },
+    {
+      "id": "1902",
+      "title": "Mendeley Data",
+      "url": "https://data.mendeley.com/",
+      "links": [],
+      "description_ko": "Mendeley Data에서 연구 데이터와 재현 파일을 찾는다. 개별 기탁 기록에 표시된 DOI, 버전, 라이선스를 확인한다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1921",
+      "title": "Mexican Political Pamphlets, 1808-1832",
+      "url": "https://onesearch.library.utoronto.ca/content/mexican-political-pamphlets-1808-1832",
+      "links": [],
+      "description_ko": "1808~1832년 멕시코 정치 팸플릿을 담은 디지털 자료다. 간행 연도와 주제에 따라 정치 담론의 변화를 연구할 수 있다.",
+      "topics": [
+        "institutions",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1928",
+      "title": "Mexico's Nat'l Inst. of Stats & Geography",
+      "url": "http://en.www.inegi.org.mx/default.html",
+      "links": [],
+      "description_ko": "멕시코 통계지리원(INEGI)의 인구·경제 통계와 지리 자료다. 지역과 조사 연도를 선택해 인구구성과 지역 격차를 살펴볼 수 있다.",
+      "topics": [
+        "population",
+        "economy"
+      ]
+    },
+    {
+      "id": "2217",
+      "title": "Migration Data Portal",
+      "url": "https://www.migrationdataportal.org:443/",
+      "links": [],
+      "description_ko": "Migration Data Portal에서 국제이주·난민 지표와 원 통계기관을 찾는다. 이주민 규모와 이동 건수의 단위, 기준일을 구분한다.",
+      "topics": [
+        "migration",
+        "population"
+      ],
+      "resources": [
+        {
+          "title": "UNHCR 국가별 난민 통계 조회",
+          "url": "https://refugeedata.unhcr.org/en/data-finder/"
+        },
+        {
+          "title": "UNHCR 통계 API 사용법",
+          "url": "https://refugeedata.unhcr.org/en/documentation/technical-reference/api/"
+        }
+      ]
+    },
+    {
+      "id": "1852",
+      "title": "Military Expenditure Database",
+      "url": "https://www.sipri.org/databases/milex",
+      "links": [],
+      "description_ko": "국가별 군사비 지출 통계다. 나라 간 비교에서는 통화, 물가 기준, 국내총생산 대비 비율 중 어떤 수치를 쓸지 확인한다.",
+      "topics": [
+        "international",
+        "economy"
+      ]
+    },
+    {
+      "id": "1514",
+      "title": "Minorities at Risk Project",
+      "url": "http://www.mar.umd.edu/",
+      "links": [],
+      "description_ko": "Minorities at Risk는 정치적으로 소외되거나 동원된 소수집단을 연구하는 자료다. 포함된 집단과 국가·집단별 코딩 규칙을 확인한다.",
+      "topics": [
+        "representation",
+        "population",
+        "law"
+      ]
+    },
+    {
+      "id": "986",
+      "title": "Missouri Census Data Center",
+      "url": "https://mcdc.missouri.edu/",
+      "links": [],
+      "description_ko": "미주리 인구조사 데이터센터의 미국 인구총조사 표와 지역별 추출 도구다. 지역 경계와 연령·인종 집단을 지정해 자료를 조회할 수 있다.",
+      "topics": [
+        "population",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1618",
+      "title": "MIT Election Lab",
+      "url": "https://electionlab.mit.edu/",
+      "links": [],
+      "description_ko": "MIT Election Lab의 미국 선거 결과와 선거행정 자료다. 대통령·의회 등 선거 종류와 지리 단위를 선택하고 원 데이터의 코드북을 확인한다.",
+      "topics": [
+        "elections",
+        "representation",
+        "us"
+      ],
+      "resources": [
+        {
+          "title": "MIT 선거별 배포자료",
+          "url": "https://electionlab.mit.edu/data"
+        }
+      ]
+    },
+    {
+      "id": "1443",
+      "title": "Most Important Problem Dataset",
+      "url": "https://williamslaro.github.io/talks/dataset2",
+      "links": [],
+      "description_ko": "시민이 꼽은 ‘가장 중요한 문제’를 정리한 자료다. 정책 관심도의 변화를 살펴볼 때 질문 방식과 주제 코딩을 확인한다.",
+      "topics": [
+        "opinion",
+        "policy"
+      ]
+    },
+    {
+      "id": "1573",
+      "title": "Multiculturalism Policy Index",
+      "url": "https://www.queensu.ca/mcp/",
+      "links": [],
+      "description_ko": "다문화주의 정책 지수로 이민자와 소수집단을 대상으로 한 국가별 제도를 비교할 수 있다. 집단 유형별 점수와 정책 항목을 살펴본다.",
+      "topics": [
+        "migration",
+        "representation",
+        "policy"
+      ]
+    },
+    {
+      "id": "1967",
+      "title": "Nat'l Bureau of Econ. Research Datasets",
+      "url": "https://data.nber.org/data/",
+      "links": [],
+      "description_ko": "미국경제연구소(NBER)의 공개 연구 데이터 목록이다. 인구·노동·정책평가 주제로 검색해 연구별 파일과 이용 문서를 확인한다.",
+      "topics": [
+        "economy",
+        "population",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "1149",
+      "title": "Nat'l Conf. of State Legislatures",
+      "url": "https://www.ncsl.org/",
+      "links": [],
+      "description_ko": "미국 주의회협의회(NCSL)의 주별 법·제도 조사다. 특정 정책의 도입 시점과 법령 출처를 주 단위로 대조할 수 있다.",
+      "topics": [
+        "institutions",
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1481",
+      "title": "Nat'l Elections Across Democracy & Autocracy Dataset",
+      "url": "https://nelda.co/",
+      "links": [],
+      "description_ko": "민주주의와 권위주의 국가의 전국 선거를 함께 기록한 NELDA다. 경쟁 조건과 선거 사건을 비교할 때 변수의 판정 기준을 확인한다.",
+      "topics": [
+        "elections",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1801",
+      "title": "Nat'l Institute of Statistics of Rwanda",
+      "url": "https://www.statistics.gov.rw/",
+      "links": [],
+      "description_ko": "르완다 통계청의 인구총조사와 경제·사회 통계를 찾는다. 조사 연도와 행정구역을 정해 국가 통계를 확인할 수 있다.",
+      "topics": [
+        "population",
+        "economy"
+      ]
+    },
+    {
+      "id": "2035",
+      "title": "Nat'l Study of Learning, Voting, and Engagement",
+      "url": "https://idhe.tufts.edu/nslve",
+      "links": [],
+      "description_ko": "미국 대학생의 유권자 등록과 투표 참여를 연구하는 NSLVE다. 캠퍼스 단위 결과의 이용 조건과 비교 가능한 선거를 확인한다.",
+      "topics": [
+        "elections",
+        "population",
+        "us"
+      ]
+    },
+    {
+      "id": "1414",
+      "title": "NatCen Social Research",
+      "url": "https://natcen.ac.uk/",
+      "links": [
+        {
+          "title": "British Social Attitudes Data",
+          "url": "http://www.natcen.ac.uk/our-research/research/british-social-attitudes/"
+        }
+      ],
+      "description_ko": "영국 NatCen의 British Social Attitudes 등 사회조사 자료를 찾는다. 조사별 질문 문구와 수집 시점을 확인해 태도 변화를 비교할 수 있다.",
+      "topics": [
+        "opinion",
+        "population"
+      ],
+      "dataset_ids": [
+        "bsa"
+      ]
+    },
+    {
+      "id": "1990",
+      "title": "NatCen Social Research",
+      "url": "https://natcen.ac.uk/",
+      "links": [],
+      "description_ko": "영국 사회조사기관 NatCen의 연구와 결과를 찾는 원문 항목이다. 주제별 보고서에서 사용한 설문·배포 자료로 이동할 수 있다.",
+      "topics": [
+        "opinion",
+        "policy"
+      ]
+    },
+    {
+      "id": "5236",
+      "title": "National and District Level Party Systems Datasets",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ME2W6U",
+      "links": [],
+      "description_ko": "국가 단위와 선거구 단위의 정당체계를 비교하는 자료다. 유효정당 수처럼 집계 수준에 따라 달라지는 지표를 연구할 때 쓸 수 있다.",
+      "topics": [
+        "elections",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1876",
+      "title": "National Archive & Records Service of South Africa",
+      "url": "https://www.nationalarchives.gov.za/",
+      "links": [],
+      "description_ko": "남아프리카공화국 국가기록원의 기록 검색 안내다. 통계의 역사적 맥락이나 행정 문서의 소재와 열람 절차를 확인할 수 있다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1945",
+      "title": "National Archive of Criminal Justice Data (NACJD)",
+      "url": "https://www.icpsr.umich.edu/icpsrweb/content/NACJD/index.html",
+      "links": [],
+      "description_ko": "미국 범죄·사법 자료 아카이브 NACJD다. 범죄피해조사나 형사사법 연구를 찾아 조사 문서와 공개·제한 배포 조건을 살펴볼 수 있다.",
+      "topics": [
+        "law",
+        "us",
+        "archives"
+      ]
+    },
+    {
+      "id": "1998",
+      "title": "National Center for Education Statistics",
+      "url": "https://nces.ed.gov/",
+      "links": [],
+      "description_ko": "미국 교육통계센터(NCES)의 학교·학생·교육재정 자료다. 교육 단계와 분석 단위를 골라 지역·인구집단별 격차를 살펴볼 수 있다.",
+      "topics": [
+        "population",
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1140",
+      "title": "NC Center for Public Policy Research (archived)",
+      "url": "https://www.ednc.org/nccppr/",
+      "links": [],
+      "description_ko": "미국 노스캐롤라이나 공공정책연구센터의 과거 자료다. 주의원과 로비 활동 평가의 조사 연도, 지표 정의를 확인한다.",
+      "topics": [
+        "institutions",
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1619",
+      "title": "New Nation Votes, A",
+      "url": "https://elections.lib.tufts.edu/",
+      "links": [],
+      "description_ko": "A New Nation Votes에서 미국 공화국 초기의 선거 결과를 검색한다. 주·선거구·선출직과 스캔된 원자료를 함께 살펴볼 수 있다.",
+      "topics": [
+        "elections",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "2216",
+      "title": "Nigeria Data Portal",
+      "url": "https://nigeria.opendataforafrica.org/",
+      "links": [],
+      "description_ko": "나이지리아의 인구와 거시경제 통계를 찾는 포털이다. 지표를 선택해 출처 기관, 연도, 측정 단위를 확인한다.",
+      "topics": [
+        "population",
+        "economy"
+      ]
+    },
+    {
+      "id": "1851",
+      "title": "Nonviolent and Violent Campaigns and Outcomes (NAVCO) Data Project",
+      "url": "https://korbel.du.edu/sie/research/data-downloads/",
+      "links": [],
+      "description_ko": "NAVCO는 여러 나라의 집단 저항 운동과 결과를 기록한다. 캠페인 단위와 연도별 관측 단위를 구분해 정치적 결과를 비교할 수 있다.",
+      "topics": [
+        "democracy",
+        "international"
+      ]
+    },
+    {
+      "id": "1989",
+      "title": "Northern Ireland Life and Times Survey",
+      "url": "https://www.ark.ac.uk/nilt/",
+      "links": [],
+      "description_ko": "북아일랜드 주민의 사회정책, 정체성과 정치 태도를 묻는 조사다. 연도별 응답 분포와 질문 문구를 함께 살펴볼 수 있다.",
+      "topics": [
+        "opinion",
+        "policy"
+      ]
+    },
+    {
+      "id": "1838",
+      "title": "Odum Institute for Research in Social Science",
+      "url": "https://odum.unc.edu/",
+      "links": [
+        {
+          "title": "data archive",
+          "url": "https://odum.unc.edu/archive/"
+        }
+      ],
+      "description_ko": "노스캐롤라이나대 Odum Institute의 사회과학 데이터 아카이브다. 기존 조사나 재현자료의 보관 기록과 문서를 찾을 수 있다.",
+      "topics": [
+        "archives",
+        "us"
+      ]
+    },
+    {
+      "id": "1887",
+      "title": "Open Budget Survey",
+      "url": "https://internationalbudget.org/open-budget-survey/",
+      "links": [],
+      "description_ko": "Open Budget Survey에서 정부 예산의 투명성, 감독과 시민참여를 비교한다. 국가별 점수의 근거가 된 예산 문서와 설문 항목을 확인한다.",
+      "topics": [
+        "policy",
+        "opinion"
+      ]
+    },
+    {
+      "id": "1848",
+      "title": "Open Event Data Alliance",
+      "url": "http://openeventdata.org/",
+      "links": [],
+      "description_ko": "정치·사회 사건 데이터를 만드는 프로젝트와 도구를 모은 Open Event Data Alliance다. 분석할 사건의 정의와 자료별 수록 기간을 비교할 수 있다.",
+      "topics": [
+        "international",
+        "archives"
+      ]
+    },
+    {
+      "id": "1586",
+      "title": "Open ICSPR",
+      "url": "https://www.openicpsr.org/openicpsr/",
+      "links": [],
+      "description_ko": "사회·행동과학 자료를 기탁하는 openICPSR 저장소다. 연구 제목이나 DOI로 파일, 판본과 이용조건을 찾을 수 있다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1863",
+      "title": "Open Roboethics Institute",
+      "url": "https://www.openroboethics.org/",
+      "links": [
+        {
+          "title": "public opinion polls",
+          "url": "https://www.openroboethics.org/category/survey/poll/"
+        }
+      ],
+      "description_ko": "Open Roboethics Institute의 조사와 연구를 찾는다. 자동화 기술의 윤리와 수용성에 관한 질문 및 응답 대상이 공개됐는지 확인할 수 있다.",
+      "topics": [
+        "opinion",
+        "policy"
+      ]
+    },
+    {
+      "id": "1135",
+      "title": "Open States by Plural",
+      "url": "https://open.pluralpolicy.com/",
+      "links": [],
+      "description_ko": "미국 주의회 법안, 의원과 표결을 통합 조회하는 Open States다. 주와 회기를 선택해 정책의 입법 경로를 추적할 수 있다.",
+      "topics": [
+        "institutions",
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1955",
+      "title": "Our World in Data",
+      "url": "https://ourworldindata.org/",
+      "links": [],
+      "description_ko": "Our World in Data에서 인구, 보건과 생활수준 지표를 찾는다. 인구 표에서 한국과 미국을 선택하고 원 통계기관, 단위와 추정 기간을 대조할 수 있다.",
+      "topics": [
+        "population",
+        "economy",
+        "policy",
+        "korea",
+        "us",
+        "eastasia"
+      ],
+      "resources": [
+        {
+          "title": "한국·미국 인구 비교표 · UN World Population Prospects",
+          "url": "https://ourworldindata.org/grapher/population-unwpp?tab=table&country=KOR~USA"
+        },
+        {
+          "title": "세계 인구 전체 CSV · OWID와 유엔",
+          "url": "https://ourworldindata.org/grapher/population-unwpp.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        {
+          "title": "인구 추계 자료 설명 · 2026년 11월 2일 보존판",
+          "url": "https://archive.ourworldindata.org/20261102-112946/grapher/population-unwpp.html"
+        }
+      ]
+    },
+    {
+      "id": "1994",
+      "title": "Oxford COVID-19 Gov't Response Tracker",
+      "url": "https://www.bsg.ox.ac.uk/research/covid-19-government-response-tracker",
+      "links": [],
+      "description_ko": "옥스퍼드대 OxCGRT의 국가·일별 코로나19 대응 자료다. 한국과 미국의 정책 도입일과 지수 변화를 비교하고 정책평가에 쓸 설명변수를 구성할 수 있다.",
+      "topics": [
+        "policy",
+        "evaluation",
+        "population",
+        "korea",
+        "us",
+        "eastasia"
+      ],
+      "dataset_ids": [
+        "oxcgrt-national"
+      ]
+    },
+    {
+      "id": "1399",
+      "title": "ParlGov Project",
+      "url": "https://www.parlgov.org/",
+      "links": [],
+      "description_ko": "ParlGov의 정당·선거·내각 자료를 연결하면 의회 구성과 정부 교체를 비교할 수 있다. 국가, 선거, 내각의 고유 식별자를 확인한다.",
+      "topics": [
+        "institutions",
+        "elections"
+      ]
+    },
+    {
+      "id": "2309",
+      "title": "Party Facts",
+      "url": "https://partyfacts.herokuapp.com/",
+      "links": [],
+      "description_ko": "Party Facts는 서로 다른 자료가 사용하는 정당 식별자를 연결한다. 국가와 정당의 존속 기간을 대조해 선거·강령 자료를 결합할 때 쓸 수 있다.",
+      "topics": [
+        "institutions",
+        "elections"
+      ]
+    },
+    {
+      "id": "1927",
+      "title": "Party Systems and Governments Observatory",
+      "url": "https://whogoverns.eu/",
+      "links": [],
+      "description_ko": "주로 유럽 국가의 정당체계와 정부 구성 이력을 담은 자료다. 내각의 출범·종료 시점과 참여 정당을 비교할 수 있다.",
+      "topics": [
+        "institutions"
+      ]
+    },
+    {
+      "id": "1516",
+      "title": "Peace Accords Matrix Implementation",
+      "url": "https://peaceaccords.nd.edu/",
+      "links": [],
+      "description_ko": "평화협정 조항의 이행 과정을 기록한 Peace Accords Matrix다. 협정별 조항과 연도별 이행 판정 근거를 비교할 수 있다.",
+      "topics": [
+        "international",
+        "law"
+      ]
+    },
+    {
+      "id": "1325",
+      "title": "Penn World Table",
+      "url": "https://www.rug.nl/ggdc/productivity/pwt/",
+      "links": [],
+      "description_ko": "Penn World Table에서 국가별 생산, 소득, 생산성 비교 지표를 제공한다. 가격 기준과 구매력 환산 방식에 맞는 계열을 선택한다.",
+      "topics": [
+        "economy"
+      ]
+    },
+    {
+      "id": "1435",
+      "title": "Pew Global Attitudes Surveys",
+      "url": "https://www.pewresearch.org/global/datasets/",
+      "links": [],
+      "description_ko": "Pew의 국제 여론조사 자료다. 각 조사 페이지에서 대상 국가와 현장조사 시점, 질문지와 표본설계를 확인할 수 있다.",
+      "topics": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "1267",
+      "title": "Pew Research Center Datasets",
+      "url": "https://www.pewresearch.org/datasets/",
+      "links": [],
+      "description_ko": "Pew Research Center의 인구·정치·사회 조사 배포자료다. 관심 주제와 조사명을 검색해 설문지와 마이크로데이터 접근 조건을 찾을 수 있다.",
+      "topics": [
+        "opinion",
+        "population",
+        "representation",
+        "us"
+      ],
+      "dataset_ids": [
+        "pew-dec13"
+      ]
+    },
+    {
+      "id": "1975",
+      "title": "Political Advertising on Google",
+      "url": "https://adstransparency.google.com/political?political=",
+      "links": [],
+      "description_ko": "Google의 정치광고 공개 자료다. 지역과 공개 기간을 확인해 광고주, 집행액과 노출에 관한 집계를 조회할 수 있다.",
+      "topics": [
+        "elections",
+        "economy"
+      ]
+    },
+    {
+      "id": "1585",
+      "title": "Political Constraint Index (POLCON)",
+      "url": "https://mgmt.wharton.upenn.edu/faculty/heniszpolcon/polcondataset/",
+      "links": [],
+      "description_ko": "POLCON은 정책 변경에 작용하는 제도적 제약을 측정한다. 국가·연도별 분석에서 지수의 구성과 큰 값이 뜻하는 방향을 확인한다.",
+      "topics": [
+        "institutions",
+        "policy"
+      ]
+    },
+    {
+      "id": "1611",
+      "title": "Political Data Yearbook",
+      "url": "https://politicaldatayearbook.com/",
+      "links": [],
+      "description_ko": "Political Data Yearbook은 선거, 국민투표, 정부 교체와 제도 개편을 국가별로 정리한다. 같은 사건의 해설과 수치를 함께 살펴볼 수 있다.",
+      "topics": [
+        "elections",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1121",
+      "title": "Political Institutions & Public Choice Program Roll Call Datasets",
+      "url": "https://www.ou.edu/carlalbertcenter/research/pipc-votes",
+      "links": [],
+      "description_ko": "미국 연방하원의 호명 표결 자료 모음이다. 의원별 찬반 기록을 회기와 법안에 연결해 대표 활동을 연구할 수 있다.",
+      "topics": [
+        "institutions",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1518",
+      "title": "Political Terror Scale",
+      "url": "https://www.politicalterrorscale.org/",
+      "links": [],
+      "description_ko": "Political Terror Scale은 국가별 정치적 억압 수준을 연도별 척도로 기록한다. 등급 차이를 해석할 때 보고서 출처와 코딩 정의를 확인한다.",
+      "topics": [
+        "law",
+        "international"
+      ]
+    },
+    {
+      "id": "2026",
+      "title": "Politics Resources Guide: Find Data",
+      "url": "https://libguides.princeton.edu/politics/data",
+      "links": [],
+      "description_ko": "프린스턴대 도서관의 정치학 데이터 검색 안내다. 조사, 선거, 제도 등 주제에 맞는 저장소와 접근 조건을 찾을 때 이용할 수 있다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1460",
+      "title": "Polity Project: Political Regime Characteristics and Transitions",
+      "url": "https://www.systemicpeace.org/polity/polity4.htm",
+      "links": [
+        {
+          "title": "The Center for Systematic Peace",
+          "url": "http://www.systemicpeace.org"
+        }
+      ],
+      "description_ko": "Polity의 국가별 정치체제와 체제 전환 자료다. 제도 점수와 전환기 특수 코드의 의미를 코드북에서 확인한다.",
+      "topics": [
+        "democracy",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1436",
+      "title": "PollBase",
+      "url": "https://www.markpack.org.uk/opinion-polls/",
+      "links": [],
+      "description_ko": "PollBase는 영국의 장기 정당 지지도 여론조사를 모았다. 조사기관과 조사일을 구분해 선거 전후 지지 변화의 흐름을 살펴볼 수 있다.",
+      "topics": [
+        "elections",
+        "opinion"
+      ]
+    },
+    {
+      "id": "1963",
+      "title": "Polling the Nations",
+      "url": "http://www.orspub.com/",
+      "links": [],
+      "description_ko": "여러 나라 여론조사의 질문과 결과를 찾는 Polling the Nations다. 조사 시점과 표본, 소속기관의 이용권을 확인한다.",
+      "topics": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "1874",
+      "title": "Portal of Public Use Datasets on Sub-Saharan Africa",
+      "url": "https://www.nber.org/research/data/portal-public-use-datasets-sub-saharan-africa",
+      "links": [],
+      "description_ko": "NBER에서 정리한 사하라 이남 아프리카의 공개 연구자료 목록이다. 국가·조사별 원 배포처와 파일 문서를 찾는 출발점으로 쓸 수 있다.",
+      "topics": [
+        "population",
+        "economy",
+        "archives"
+      ]
+    },
+    {
+      "id": "1840",
+      "title": "President in Congress, The",
+      "url": "https://sites.google.com/ucsd.edu/president-in-congress/",
+      "links": [],
+      "description_ko": "미국 대통령과 의회 관계를 연구하는 자료다. 의원의 표결, 의사소통이나 입법 활동을 다룬 자료의 단위와 기간을 확인한다.",
+      "topics": [
+        "institutions",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1620",
+      "title": "Princeton Gerrymandering Project",
+      "url": "https://princetongerrymander.netlify.app/",
+      "links": [],
+      "description_ko": "프린스턴 게리맨더링 프로젝트의 미국 선거구 획정 자료다. 지역별 지도를 보고 대표성이나 선거구 편향의 측정 방법을 확인할 수 있다.",
+      "topics": [
+        "elections",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1457",
+      "title": "Project on Democratic Accountability & Citizen-Politician Linkages",
+      "url": "https://sites.duke.edu/democracylinkage/",
+      "links": [],
+      "description_ko": "시민과 정당·정치인 사이의 연계 방식을 묻는 국가별 전문가조사다. 정당의 정책 경쟁과 유권자 접촉 방식을 비교할 때 쓸 수 있다.",
+      "topics": [
+        "elections",
+        "representation",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1738",
+      "title": "Public Religion Research Institute",
+      "url": "https://prri.org/",
+      "links": [],
+      "description_ko": "PRRI가 미국에서 실시한 종교·정체성·공공정책 여론조사를 찾는다. 종교, 인종·민족과 정치 태도의 연관성을 조사 차수별로 살펴볼 수 있다.",
+      "topics": [
+        "opinion",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1229",
+      "title": "Qualitative Data Repository",
+      "url": "https://qdr.syr.edu/",
+      "links": [],
+      "description_ko": "Qualitative Data Repository에서 인터뷰·문서 등 질적 연구자료와 혼합방법 연구의 보관 기록을 찾는다. 자료별 접근 제한과 인용 조건이 표시된다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1348",
+      "title": "Quality of Government Institute",
+      "url": "https://www.gu.se/en/quality-government",
+      "links": [
+        {
+          "title": "data download",
+          "url": "https://qog.pol.gu.se/data"
+        }
+      ],
+      "description_ko": "예테보리대 QoG Institute가 모은 정부의 질과 제도 관련 자료다. 국가 비교나 패널 분석에 쓸 변수의 원 제작자와 판본을 확인한다.",
+      "topics": [
+        "policy",
+        "democracy"
+      ],
+      "resources": [
+        {
+          "title": "QoG 표준 자료·코드북",
+          "url": "https://datafinder.qog.gu.se/downloads"
+        }
+      ]
+    },
+    {
+      "id": "1145",
+      "title": "Quandl",
+      "url": "https://data.nasdaq.com/",
+      "links": [],
+      "description_ko": "Quandl이라는 이름으로 알려진 경제·금융 데이터 서비스다. 원하는 시계열의 제공자와 갱신 주기, 무료·유료 이용 조건을 확인한다.",
+      "topics": [
+        "economy",
+        "archives"
+      ]
+    },
+    {
+      "id": "2610",
+      "title": "Racially Polarized Voting Near Me",
+      "url": "https://www.rpvnearme.org/",
+      "links": [],
+      "description_ko": "미국 지역선거에서 인종집단별 투표 선택이 갈리는 현상을 연구하는 자료다. 지역별 분석 범위와 추정 방법을 함께 확인할 수 있다.",
+      "topics": [
+        "elections",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1847",
+      "title": "Real Time Event Data / Phoenix",
+      "url": "https://eventdata.utdallas.edu/",
+      "links": [],
+      "description_ko": "Phoenix의 국제 정치·사회 사건 자료 및 코딩 도구다. 사건 발생일, 보도 출처와 사건 유형을 확인해 시기별 집계를 만들 수 있다.",
+      "topics": [
+        "international",
+        "archives"
+      ]
+    },
+    {
+      "id": "1146",
+      "title": "Reddit Datasets",
+      "url": "https://www.reddit.com/r/datasets/",
+      "links": [],
+      "description_ko": "Reddit 이용자들이 공유하는 데이터셋 목록이다. 분석에 쓰기 전 실제 제작기관과 배포판, 라이선스를 원출처에서 확인한다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "2614",
+      "title": "Refugee Resettlement Data",
+      "url": "https://www.refugeeresettlementdata.com/",
+      "links": [],
+      "description_ko": "미국 난민 재정착 행정기록을 연구용으로 정리한 자료다. 수록 연도와 지역 단위를 확인해 시기별 정착 규모의 변화를 연구할 수 있다.",
+      "topics": [
+        "migration",
+        "population",
+        "us"
+      ]
+    },
+    {
+      "id": "1450",
+      "title": "Religion and State Project",
+      "url": "https://ras.thearda.com/",
+      "links": [],
+      "description_ko": "국가와 종교의 관계를 코딩한 Religion and State Project다. 종교집단 규제나 국가 지원을 비교할 때 지표별 적용 대상을 확인한다.",
+      "topics": [
+        "representation",
+        "policy",
+        "law"
+      ]
+    },
+    {
+      "id": "1320",
+      "title": "Religious Data: Association of Religion Data Archives",
+      "url": "https://www.thearda.com/menu-selection-landing-page?topmenu=Data%20Archive",
+      "links": [],
+      "description_ko": "종교자료 아카이브 ARDA에서 종교 관련 여론조사와 집계 자료를 찾는다. 응답자의 종교·사회적 배경과 태도를 함께 다루는 데 쓸 수 있다.",
+      "topics": [
+        "opinion",
+        "representation",
+        "population"
+      ]
+    },
+    {
+      "id": "1540",
+      "title": "Reporters Without Borders",
+      "url": "https://rsf.org/en",
+      "links": [],
+      "description_ko": "국경없는기자회(RSF)의 세계언론자유지수와 국가별 설명을 볼 수 있다. 순위와 점수, 산식이 바뀐 연도를 구분해 비교한다.",
+      "topics": [
+        "law",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1772",
+      "title": "Rising Powers Diplomatic Network",
+      "url": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/5FISNQ",
+      "links": [],
+      "description_ko": "신흥국의 해외 외교공관 분포를 기록한 자료다. 파견국과 주재국, 시점을 지정해 외교 관계망을 비교할 수 있다.",
+      "topics": [
+        "international"
+      ]
+    },
+    {
+      "id": "1962",
+      "title": "Roper Center",
+      "url": "https://ropercenter.cornell.edu/",
+      "links": [],
+      "description_ko": "Roper Center의 미국·국제 여론조사 아카이브다. 질문 원문, 조사기관과 시점을 검색하고 개별 응답자료의 이용 조건을 확인한다.",
+      "topics": [
+        "opinion",
+        "archives",
+        "us"
+      ]
+    },
+    {
+      "id": "4378",
+      "title": "Sage Data",
+      "url": "https://data.sagepub.com/",
+      "links": [],
+      "description_ko": "Sage Data의 사회과학 통계와 데이터 검색 서비스다. 관심 주제와 지역으로 표를 찾고 이용 가능한 내보내기 형식과 구독 범위를 확인한다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1839",
+      "title": "School Finance Indicators Database",
+      "url": "https://www.schoolfinancedata.org/",
+      "links": [],
+      "description_ko": "미국 주별 학교재정 지표다. 교육비 지출의 충분성과 형평성을 비교할 때 학생 수, 필요 재원 등 지표의 분모를 확인한다.",
+      "topics": [
+        "policy",
+        "economy",
+        "us"
+      ]
+    },
+    {
+      "id": "1520",
+      "title": "Sexual Violence in Armed Conflict",
+      "url": "http://www.sexualviolencedata.org/",
+      "links": [],
+      "description_ko": "무력분쟁 중 성폭력에 관한 보고를 집계한 SVAC 자료다. 보고 출처와 결측 코드를 확인해 국가·시기별 경향을 해석한다.",
+      "topics": [
+        "international",
+        "law"
+      ]
+    },
+    {
+      "id": "1672",
+      "title": "Sie Cheou-Kang Center for International Security & Diplomacy",
+      "url": "https://korbel.du.edu/sie/",
+      "links": [
+        {
+          "title": "data downloads page",
+          "url": "https://www.du.edu/korbel/sie/research/data_downloads.html"
+        }
+      ],
+      "description_ko": "덴버대 Sie Cheou-Kang Center의 국제안보·외교 자료 모음이다. 개별 프로젝트의 자료 단위와 문서를 찾아볼 수 있다.",
+      "topics": [
+        "international"
+      ]
+    },
+    {
+      "id": "1773",
+      "title": "SIPRI Databases on Global Security",
+      "url": "https://www.sipri.org/databases",
+      "links": [],
+      "description_ko": "스톡홀름국제평화연구소(SIPRI)의 군사비, 평화활동 등 국제안보 통계다. 주제별 데이터베이스에서 수록 단위와 추정치를 확인한다.",
+      "topics": [
+        "international",
+        "economy"
+      ]
+    },
+    {
+      "id": "1323",
+      "title": "Social Feed Manager",
+      "url": "https://gwu-libraries.github.io/sfm-ui/",
+      "links": [],
+      "description_ko": "Social Feed Manager는 연구용 소셜미디어 수집 도구다. 보존된 문서에서 지원하던 플랫폼, 수집 범위와 현재 이용 조건을 확인할 수 있다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1574",
+      "title": "Social Policy Indicators (SPIN)",
+      "url": "https://www.sofi.su.se/spin/",
+      "links": [],
+      "description_ko": "SPIN은 사회보장제도의 권리와 급여 규칙을 국가 간에 비교하는 자료다. 정책 개편 전후의 변화나 복지제도의 적용 대상을 살펴볼 수 있다.",
+      "topics": [
+        "policy",
+        "population",
+        "economy"
+      ]
+    },
+    {
+      "id": "2207",
+      "title": "Standardized World Income Inequality Database, The",
+      "url": "https://fsolt.org/swiid/",
+      "links": [],
+      "description_ko": "SWIID는 국가·연도별 소득 불평등 비교자료다. 조세·이전 전후 소득과 추정치의 불확실성을 구분해 분석한다.",
+      "topics": [
+        "economy",
+        "population"
+      ]
+    },
+    {
+      "id": "1551",
+      "title": "State Antiquity Index",
+      "url": "https://sites.google.com/brown.edu/louis-putterman",
+      "links": [],
+      "description_ko": "현대 국가의 영토에서 역사적으로 국가 조직이 얼마나 오래 존재했는지 측정한 지수다. 기간과 영토 기준을 확인해 장기 비교에 사용한다.",
+      "topics": [
+        "democracy",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1972",
+      "title": "State Data and Policy Actions to Address Coronavirus",
+      "url": "https://www.kff.org/health-costs/issue-brief/state-data-and-policy-actions-to-address-coronavirus",
+      "links": [],
+      "description_ko": "미국 주별 코로나19 통계와 정책 대응을 모은 KFF 자료다. 일정 시점의 시행 상태와 보건 지표의 관측 단위를 대조할 수 있다.",
+      "topics": [
+        "policy",
+        "population",
+        "us"
+      ]
+    },
+    {
+      "id": "1930",
+      "title": "State Networks Dataset",
+      "url": "https://ippsr.msu.edu/public-policy/state-networks",
+      "links": [],
+      "description_ko": "미국 주 사이의 경계, 이동, 교역 등 관계를 쌍 단위로 정리한 자료다. 인접 주 사이의 정책 확산이나 지역 연결성을 연구할 때 쓸 수 있다.",
+      "topics": [
+        "international",
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1321",
+      "title": "State of First Amendment Surveys",
+      "url": "https://www.freedomforum.org/",
+      "links": [],
+      "description_ko": "미국 수정헌법 제1조의 언론·종교·집회 등 자유에 대한 여론조사다. 권리별 질문과 응답 시점을 비교할 수 있다.",
+      "topics": [
+        "opinion",
+        "law",
+        "us"
+      ]
+    },
+    {
+      "id": "1314",
+      "title": "State Policy Index",
+      "url": "https://www.statepolicyindex.com/",
+      "links": [],
+      "description_ko": "미국 주·지방정부의 정책 자료를 찾는 목록이다. 주별 정책 차이와 시행 시기를 비교할 때 개별 변수의 정의를 확인한다.",
+      "topics": [
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1877",
+      "title": "Statistics South Africa",
+      "url": "https://www.statssa.gov.za/",
+      "links": [],
+      "description_ko": "남아프리카공화국 통계청의 인구·가계·경제 지표다. 지역과 조사 연도를 골라 생활 여건의 차이를 살펴볼 수 있다.",
+      "topics": [
+        "population",
+        "economy"
+      ]
+    },
+    {
+      "id": "1095",
+      "title": "Supreme Court Citation Network Data",
+      "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/XMBQL6",
+      "links": [],
+      "description_ko": "미국 연방대법원 판결 사이의 인용 관계를 분석하는 자료다. 인용한 판결과 인용된 판결의 방향을 구분해 연결망을 만들 수 있다.",
+      "topics": [
+        "law",
+        "us"
+      ]
+    },
+    {
+      "id": "1137",
+      "title": "Supreme Court Database",
+      "url": "http://scdb.wustl.edu/",
+      "links": [],
+      "description_ko": "미국 연방대법원의 사건·판결·쟁점을 코딩한 Supreme Court Database다. 사건 중심과 대법관 투표 중심 파일을 구분해 사용할 수 있다.",
+      "topics": [
+        "law",
+        "us"
+      ]
+    },
+    {
+      "id": "824",
+      "title": "Supreme Court Database, The",
+      "url": "http://scdb.wustl.edu/data.php",
+      "links": [],
+      "description_ko": "미국 Supreme Court Database를 가리키는 원문의 별도 항목이다. 분석 단위에 맞는 배포판을 고른 뒤 코드북의 판결 결과와 쟁점 코드를 확인한다.",
+      "topics": [
+        "law",
+        "us"
+      ]
+    },
+    {
+      "id": "1331",
+      "title": "Survey Documentation and Analysis",
+      "url": "https://sda.berkeley.edu/index.html",
+      "links": [],
+      "description_ko": "설문자료를 웹에서 집계·분석하는 SDA 도구다. ANES·GSS 등의 문항 분포나 교차표를 확인하고 적용한 가중치를 기록할 수 있다.",
+      "topics": [
+        "opinion",
+        "archives"
+      ]
+    },
+    {
+      "id": "1438",
+      "title": "Survey of Health, Aging and Retirement in Europe",
+      "url": "https://share-eric.eu/",
+      "links": [],
+      "description_ko": "유럽의 건강·고령화·은퇴 패널 SHARE다. 사람과 가구를 여러 차수에 걸쳐 추적해 은퇴 전후의 건강과 가족 변화를 살펴볼 수 있다.",
+      "topics": [
+        "population",
+        "economy"
+      ]
+    },
+    {
+      "id": "1444",
+      "title": "Swedish National Data Service",
+      "url": "https://snd.se/en",
+      "links": [],
+      "description_ko": "스웨덴 연구데이터서비스에서 연구자료와 메타데이터를 검색한다. 연구별 영구 식별자와 다운로드·신청 경로를 확인한다.",
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "1439",
+      "title": "Swedish National Election Studies",
+      "url": "https://www.gu.se/en/swedish-national-election-studies",
+      "links": [],
+      "description_ko": "스웨덴 선거조사의 유권자 자료다. 선거 시점과 조사 문항을 맞춰 정당 선택, 이념과 투표 행동을 비교할 수 있다.",
+      "topics": [
+        "elections",
+        "opinion"
+      ],
+      "resources": [
+        {
+          "title": "스웨덴 국가데이터서비스 선거조사 배포 목록",
+          "url": "https://snd.se/en/theme/election"
+        }
+      ]
+    },
+    {
+      "id": "1879",
+      "title": "Taiwan Election & Democratization Study",
+      "url": "https://teds.nccu.edu.tw/main.php",
+      "links": [],
+      "description_ko": "대만선거민주화조사(TEDS)의 선거별 응답자료다. 정당일체감·국가 정체성·투표 선택의 관계를 살펴볼 때 설문지와 표본설계를 함께 확인한다.",
+      "topics": [
+        "elections",
+        "opinion",
+        "eastasia"
+      ],
+      "dataset_ids": [
+        "teds"
+      ]
+    },
+    {
+      "id": "4385",
+      "title": "Temporary Trade Barriers Database",
+      "url": "https://www.worldbank.org/en/data/interactive/2021/03/02/temporary-trade-barriers-database",
+      "links": [],
+      "description_ko": "국가별 임시 무역장벽 조치를 담은 자료다. 조치의 대상 품목, 시행 기간과 도입국을 확인해 무역정책 변화에 활용한다.",
+      "topics": [
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1941",
+      "title": "Texas Politics Project, The",
+      "url": "https://texaspolitics.utexas.edu/",
+      "links": [],
+      "description_ko": "미국 텍사스주의 정치·선거 여론조사다. 유권자 집단별 후보·정책 선호를 비교할 때 질문 문구와 조사일을 확인한다.",
+      "topics": [
+        "elections",
+        "opinion",
+        "us"
+      ]
+    },
+    {
+      "id": "1982",
+      "title": "Time-Sharing Experiments for the Social Sciences",
+      "url": "https://tessexperiments.org",
+      "links": [],
+      "description_ko": "TESS에서 사회과학 설문실험의 설계, 처리 조건과 연구자료를 찾을 수 있다. 원 보고서를 대조해 무작위 배정과 결과 문항을 확인한다.",
+      "topics": [
+        "evaluation",
+        "opinion",
+        "us"
+      ]
+    },
+    {
+      "id": "1340",
+      "title": "TRAC Immigration Tool",
+      "url": "https://tracreports.org/",
+      "links": [],
+      "description_ko": "TRAC의 미국 이민법원·이민 행정 통계 도구다. 기간과 관할을 골라 사건 처리 추이를 살펴보고 기록의 분모와 갱신 시점을 확인한다.",
+      "topics": [
+        "migration",
+        "law",
+        "us"
+      ]
+    },
+    {
+      "id": "1334",
+      "title": "Transitional Justice Research Collaborative",
+      "url": "https://transitionaljusticedata.com/",
+      "links": [],
+      "description_ko": "체제 전환기의 기소, 진실위원회와 사면을 국가별로 정리한 자료다. 제도 도입과 시행 시점을 구분해 비교할 수 있다.",
+      "topics": [
+        "law",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1356",
+      "title": "Transparency International",
+      "url": "https://www.transparency.org/en/research",
+      "links": [],
+      "description_ko": "Transparency International의 부패 관련 지표와 설명을 제공한다. 인식 조사와 다른 측정 방식의 차이, 비교할 수 있는 연도를 확인한다.",
+      "topics": [
+        "policy",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1908",
+      "title": "Trivedi Centre for Political Data",
+      "url": "https://tcpd.ashoka.edu.in/",
+      "links": [],
+      "description_ko": "인도 Trivedi Centre for Political Data의 선거·정당·정치인 자료다. 선거구와 후보자의 식별 방식을 확인해 시대별 결과를 비교한다.",
+      "topics": [
+        "elections",
+        "institutions"
+      ]
+    },
+    {
+      "id": "1344",
+      "title": "U.S. Elections Project",
+      "url": "https://www.electproject.org/",
+      "links": [],
+      "description_ko": "미국 선거제도와 투표 참여 자료를 제공하는 U.S. Elections Project 항목이다. 투표율 계산에 쓴 투표자 수와 인구 분모를 확인할 수 있다.",
+      "topics": [
+        "elections",
+        "us"
+      ]
+    },
+    {
+      "id": "1861",
+      "title": "U.S. Foreign Aid Explorer",
+      "url": "https://www.foreignassistance.gov/",
+      "links": [],
+      "description_ko": "미국 대외원조를 국가·분야·연도별로 조회하는 자료다. 약정액과 실제 지출액을 구분해 원조 배분의 변화를 살펴볼 수 있다.",
+      "topics": [
+        "international",
+        "economy",
+        "us"
+      ]
+    },
+    {
+      "id": "1004",
+      "title": "U.S. House Election Results Archive",
+      "url": "https://history.house.gov/Institution/Election-Statistics/Election-Statistics/",
+      "links": [],
+      "description_ko": "미국 하원 서기실이 제공하는 연방선거 공식 득표 집계다. 선거 연도와 선거구별 후보 득표를 원문 기록에서 대조할 수 있다.",
+      "topics": [
+        "elections",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1814",
+      "title": "UC Data",
+      "url": "https://dlab.berkeley.edu/uc-data",
+      "links": [],
+      "description_ko": "캘리포니아대 버클리의 사회과학 데이터와 통계 아카이브다. 보관 조사와 현재 제공 경로를 연구 제목이나 기관명으로 확인한다.",
+      "topics": [
+        "archives",
+        "us"
+      ]
+    },
+    {
+      "id": "1358",
+      "title": "UCDP/PRIO Armed Conflict Dataset",
+      "url": "https://www.prio.org/data",
+      "links": [],
+      "description_ko": "UCDP와 PRIO가 정리한 국가 기반 무력분쟁 자료다. 분쟁·연도 단위의 기록과 분쟁 정의, 해당 배포판의 종료 연도를 확인한다.",
+      "topics": [
+        "international"
+      ]
+    },
+    {
+      "id": "1882",
+      "title": "UK Data Service",
+      "url": "https://ukdataservice.ac.uk/",
+      "links": [],
+      "description_ko": "UK Data Service에서 영국 인구총조사, 국제비교조사와 종단자료를 찾는다. 조사별 코드북과 이용허가 등급을 확인할 수 있다.",
+      "topics": [
+        "population",
+        "opinion",
+        "archives"
+      ]
+    },
+    {
+      "id": "1445",
+      "title": "UK Household Longitudinal Study",
+      "url": "https://www.understandingsociety.ac.uk/",
+      "links": [
+        {
+          "title": "data and documentation",
+          "url": "https://www.understandingsociety.ac.uk/documentation"
+        }
+      ],
+      "description_ko": "영국 가구종단조사 Understanding Society다. 같은 가구와 개인을 추적해 고용, 소득, 건강과 가족 변화의 연관성을 살펴볼 수 있다.",
+      "topics": [
+        "population",
+        "economy"
+      ],
+      "dataset_ids": [
+        "ukhls"
+      ]
+    },
+    {
+      "id": "1868",
+      "title": "UN Comtrade Database",
+      "url": "https://comtrade.un.org/",
+      "links": [],
+      "description_ko": "유엔 Comtrade의 국가·상품별 무역 통계다. 보고국, 상대국, 수출입 방향과 품목 분류를 정해 교역량을 비교할 수 있다.",
+      "topics": [
+        "economy",
+        "international"
+      ]
+    },
+    {
+      "id": "1777",
+      "title": "UN Convention against Corruption Coalition",
+      "url": "https://uncaccoalition.org/",
+      "links": [],
+      "description_ko": "반부패 협약 연대의 부패 피해 배상과 법적 당사자 적격 자료다. 국가별 제도·사례의 원문 근거를 찾을 때 쓸 수 있다.",
+      "topics": [
+        "law",
+        "policy"
+      ]
+    },
+    {
+      "id": "1571",
+      "title": "UN Univ. World Inst. for Dev. Econ. Research",
+      "url": "https://www.wider.unu.edu/",
+      "links": [
+        {
+          "title": "see datasets",
+          "url": "https://www.wider.unu.edu/data"
+        }
+      ],
+      "description_ko": "유엔대학 UNU-WIDER의 개발경제 연구자료 모음이다. 불평등, 조세 등 주제별 배포판과 변수 문서를 찾을 수 있다.",
+      "topics": [
+        "economy",
+        "policy"
+      ]
+    },
+    {
+      "id": "1470",
+      "title": "United Nations Statistics Division",
+      "url": "https://unstats.un.org/home/",
+      "links": [],
+      "description_ko": "유엔 통계국에서 국가들이 보고한 인구·사회·경제 통계와 국제 표준을 찾는다. 지표의 정의와 원 통계기관을 함께 확인한다.",
+      "topics": [
+        "population",
+        "economy"
+      ]
+    },
+    {
+      "id": "1345",
+      "title": "United States Election Project",
+      "url": "https://www.electproject.org/home",
+      "links": [],
+      "description_ko": "미국의 투표 참여를 다루는 United States Election Project 항목이다. 투표연령인구와 투표자격인구 중 어느 분모를 사용했는지 확인한다.",
+      "topics": [
+        "elections",
+        "population",
+        "us"
+      ]
+    },
+    {
+      "id": "1533",
+      "title": "Uppsala Conflict Data Program",
+      "url": "https://ucdp.uu.se/",
+      "links": [],
+      "description_ko": "웁살라 분쟁자료프로그램(UCDP)의 배포 목록이다. 국가·분쟁·사건 중 필요한 분석 단위를 골라 자료와 코드북을 함께 받을 수 있다.",
+      "topics": [
+        "international"
+      ],
+      "dataset_ids": [
+        "ucdp"
+      ]
+    },
+    {
+      "id": "1002",
+      "title": "US Policy Agendas Project",
+      "url": "https://www.comparativeagendas.net/project/us",
+      "links": [],
+      "description_ko": "미국 정책 의제 프로젝트는 의회·행정부 등 여러 기록의 정책 주제를 분류한다. 제도와 시기별로 어떤 의제가 주목받았는지 비교할 수 있다.",
+      "topics": [
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1484",
+      "title": "US Presidential Elections Data",
+      "url": "https://github.com/zonination/election-history",
+      "links": [],
+      "description_ko": "미국 대통령선거의 결과와 시각화 자료다. 지도나 표에 쓰인 지역 단위와 득표율 산식을 확인해 시기별 패턴을 살펴볼 수 있다.",
+      "topics": [
+        "elections",
+        "us"
+      ]
+    },
+    {
+      "id": "1347",
+      "title": "V-Dem (Varieties of Democracy)",
+      "url": "https://www.v-dem.net/",
+      "links": [],
+      "description_ko": "Varieties of Democracy(V-Dem)의 민주주의 지표다. 국가별 장기 시계열에서 선거, 참여와 자유 등 분석할 차원을 고르고 불확실성도 확인한다.",
+      "topics": [
+        "democracy",
+        "institutions"
+      ],
+      "dataset_ids": [
+        "ert"
+      ]
+    },
+    {
+      "id": "1123",
+      "title": "Vetoes by U.S. Presidents, 1789-present",
+      "url": "https://www.senate.gov/reference/Legislation/Vetoes/vetoCounts.htm",
+      "links": [],
+      "description_ko": "미국 상원이 집계한 대통령 거부권 기록이다. 대통령별 거부권과 의회의 재의결 결과를 구분해 입법 갈등을 살펴볼 수 있다.",
+      "topics": [
+        "institutions",
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "1986",
+      "title": "Vital Statistics on the U.S. Congress",
+      "url": "https://www.brookings.edu/multi-chapter-report/vital-statistics-on-congress/",
+      "links": [],
+      "description_ko": "Brookings의 미국 연방의회 통계다. 정당 구성, 의원의 특성과 입법 활동을 회기별로 비교할 수 있다.",
+      "topics": [
+        "institutions",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1485",
+      "title": "Voter Turnout Database",
+      "url": "https://www.idea.int/data-tools/data/voter-turnout-database",
+      "links": [],
+      "description_ko": "International IDEA의 투표율 데이터베이스다. 선거 종류와 국가를 지정하고 등록유권자·투표연령인구 기준 수치를 구분해 비교한다.",
+      "topics": [
+        "elections",
+        "population"
+      ]
+    },
+    {
+      "id": "1089",
+      "title": "Voteview (UCLA)",
+      "url": "https://voteview.com/",
+      "links": [],
+      "description_ko": "Voteview에서 미국 연방의회 호명 표결, 의원 이념 추정치와 정당 자료를 찾는다. 의원과 회기 식별자를 맞춰 대표 활동을 분석할 수 있다.",
+      "topics": [
+        "institutions",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "997",
+      "title": "Voteview Legacy Website",
+      "url": "https://legacy.voteview.com/",
+      "links": [],
+      "description_ko": "Keith Poole의 기존 Voteview 자료와 문서를 보존한 사이트다. 과거 연구의 파일명이나 NOMINATE 판본을 찾고 현재 배포판과 구분할 때 쓴다.",
+      "topics": [
+        "institutions",
+        "representation",
+        "us"
+      ]
+    },
+    {
+      "id": "1916",
+      "title": "VoteWatch Europe",
+      "url": "https://www.votewatch.eu/",
+      "links": [],
+      "description_ko": "VoteWatch Europe의 유럽의회 표결·정치 활동 자료다. 자료를 이용할 수 있는 기간과 의원·정당집단별 기록을 확인한다.",
+      "topics": [
+        "institutions",
+        "representation"
+      ]
+    },
+    {
+      "id": "1249",
+      "title": "Voting Technology Project Data",
+      "url": "https://www.votingtechnologyproject.org/data",
+      "links": [],
+      "description_ko": "투표 기술과 선거 행정을 연구하는 프로젝트의 자료다. 투표 장비, 집계 방식, 행정 성과의 측정 단위를 확인할 수 있다.",
+      "topics": [
+        "elections",
+        "policy",
+        "us"
+      ]
+    },
+    {
+      "id": "2218",
+      "title": "Wage Indicator",
+      "url": "https://wageindicator.org/",
+      "links": [],
+      "description_ko": "WageIndicator의 국가별 임금과 노동시장 자료다. 직종, 조사 대상, 통화와 기준 시점을 맞춰 임금 차이를 살펴볼 수 있다.",
+      "topics": [
+        "economy",
+        "population"
+      ]
+    },
+    {
+      "id": "1539",
+      "title": "Wesleyan Media Project",
+      "url": "https://mediaproject.wesleyan.edu/",
+      "links": [
+        {
+          "title": "data access",
+          "url": "http://mediaproject.wesleyan.edu/dataaccess/"
+        }
+      ],
+      "description_ko": "Wesleyan Media Project가 분석한 미국 선거 방송광고 자료다. 선거 주기와 매체 시장을 지정해 광고 주체와 집행 패턴을 비교할 수 있다.",
+      "topics": [
+        "elections",
+        "opinion",
+        "us"
+      ]
+    },
+    {
+      "id": "1864",
+      "title": "Who Governs?",
+      "url": "https://whogoverns.eu/",
+      "links": [],
+      "description_ko": "유럽 등을 대상으로 집권 세력과 정부 구성을 기록한 Who Governs? 자료다. 정부·내각·정당 중 어느 단위를 비교하는지 확인한다.",
+      "topics": [
+        "institutions",
+        "representation"
+      ]
+    },
+    {
+      "id": "1605",
+      "title": "World Bank Open Data",
+      "url": "https://data.worldbank.org/",
+      "links": [],
+      "description_ko": "세계은행 Open Data에서 국가별 인구와 경제·개발 지표를 조회할 수 있다. 지표 코드와 원출처를 기록하면 같은 계열을 다시 찾기 쉽다.",
+      "topics": [
+        "population",
+        "economy",
+        "policy"
+      ],
+      "resources": [
+        {
+          "title": "세계은행의 한국 총인구 지표",
+          "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=kr"
+        },
+        {
+          "title": "세계은행의 미국·한국 지표 비교",
+          "url": "https://data.worldbank.org/?locations=US-KR"
+        }
+      ]
+    },
+    {
+      "id": "1327",
+      "title": "World Bank's Data Catalog",
+      "url": "https://datacatalog.worldbank.org/",
+      "links": [],
+      "description_ko": "세계은행 Data Catalog에서 조사 마이크로데이터, 집계표와 연구자료를 검색한다. 각 항목에서 데이터 생산자와 파일·문서를 확인할 수 있다.",
+      "topics": [
+        "archives",
+        "economy"
+      ]
+    },
+    {
+      "id": "1961",
+      "title": "World Database of Happiness",
+      "url": "https://worlddatabaseofhappiness.eur.nl/",
+      "links": [],
+      "description_ko": "World Database of Happiness는 삶의 만족도 연구 결과를 정리한다. 조사별 질문 방식과 응답 척도를 확인해 비교 가능한 결과를 고른다.",
+      "topics": [
+        "opinion",
+        "population"
+      ]
+    },
+    {
+      "id": "1940",
+      "title": "World Economics and Politics Dataverse",
+      "url": "https://ncgg.princeton.edu/wep/dataverse.html",
+      "links": [],
+      "description_ko": "세계 경제·정치 관련 국가 비교자료를 제공하는 Dataverse다. 결합하려는 변수의 출처, 관측 단위와 배포판을 확인한다.",
+      "topics": [
+        "economy",
+        "international"
+      ]
+    },
+    {
+      "id": "1472",
+      "title": "World Inequality Database",
+      "url": "https://wid.world/",
+      "links": [],
+      "description_ko": "World Inequality Database에서 장기 소득·자산 분포와 상위집단 점유율을 찾는다. 개인·성인·가구 기준과 분모를 맞춰 국가 간 격차를 비교한다.",
+      "topics": [
+        "economy",
+        "population"
+      ]
+    },
+    {
+      "id": "1860",
+      "title": "World Integrated Trade Solution",
+      "url": "https://wits.worldbank.org/Default.aspx?lang=en",
+      "links": [],
+      "description_ko": "WITS에서 국가·품목별 관세와 무역 통계를 조회한다. 적용 관세의 정의, 품목 분류와 상대국을 지정해 정책 차이를 비교할 수 있다.",
+      "topics": [
+        "economy",
+        "international"
+      ]
+    },
+    {
+      "id": "1584",
+      "title": "World Justice Project",
+      "url": "https://worldjusticeproject.org/",
+      "links": [],
+      "description_ko": "World Justice Project의 법치 지표와 조사 설명을 찾는다. 국가별 종합 점수와 사법 접근성 등 하위 영역의 차이를 살펴볼 수 있다.",
+      "topics": [
+        "law",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1286",
+      "title": "World Values Survey",
+      "url": "https://www.worldvaluessurvey.org/wvs.jsp",
+      "links": [],
+      "description_ko": "세계가치관조사(WVS)의 국가·차수별 응답자료다. 한국과 미국의 정치 신뢰, 가치관 등을 비교할 때 같은 질문과 조사 연도, 가중치를 확인한다.",
+      "topics": [
+        "opinion",
+        "population",
+        "korea",
+        "us",
+        "eastasia"
+      ],
+      "dataset_ids": [
+        "wvs"
+      ]
+    },
+    {
+      "id": "1496",
+      "title": "Worldwide Governance Indicators",
+      "url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+      "links": [],
+      "description_ko": "세계은행 Worldwide Governance Indicators의 국가별 거버넌스 추정치다. 정부 효과성·법치 등 차원별 점수와 불확실성 범위를 함께 볼 수 있다.",
+      "topics": [
+        "policy",
+        "democracy"
+      ]
+    },
+    {
+      "id": "1883",
+      "title": "xSub / cross-sub.org",
+      "url": "http://cross-sub.org/",
+      "links": [],
+      "description_ko": "xSub은 여러 출처의 지역 단위 분쟁·집단행동 사건 자료를 모은다. 자료별 공간·시간 단위와 기록 범위를 확인해 결합 여부를 판단한다.",
+      "topics": [
+        "international",
+        "archives"
+      ]
+    },
+    {
+      "id": "1697",
+      "title": "Zenobo - Open Access Data Repository",
+      "url": "https://zenodo.org/",
+      "links": [
+        {
+          "title": "communities",
+          "url": "https://zenodo.org/communities/"
+        }
+      ],
+      "description_ko": "실제 서비스명은 Zenodo다. 연구 제목, DOI나 커뮤니티 이름으로 데이터와 재현 코드를 찾고 파일별 라이선스와 판본을 확인할 수 있다.",
+      "topics": [
+        "archives"
+      ]
+    }
+  ]
+}

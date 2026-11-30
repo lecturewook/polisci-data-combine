@@ -17,7 +17,7 @@ from polihub.core import CAT, digest, study, write
 from polihub.engines import executable
 from polihub.formats import load_frame, unpack
 from polihub.research import workflow
-from polihub.validation import validate
+from polihub.validation import sample_mask, validate
 
 
 def fixture_catalog(i):
@@ -42,6 +42,15 @@ def fixture_catalog(i):
 
 
 class StudyTest(unittest.TestCase):
+    def test_daily_policy_series_country_and_calendar_year(self):
+        frame = pd.DataFrame({
+            "CountryCode": ["KOR", "KOR", "KOR", "USA", "USA"],
+            "Date": ["20201231", "20210101", "20210231", "20211231", "20220101"],
+        })
+        release = CAT["releases"]["oxcgrt-national-release"]
+        chosen = sample_mask(frame, {"countries": ["KOR", "USA"], "period": [2021, 2021]}, release)
+        self.assertEqual(chosen.tolist(), [False, True, False, True, False])
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
