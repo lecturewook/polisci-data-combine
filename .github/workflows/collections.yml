@@ -1,0 +1,28 @@
+name: PoliSciData 원문 자료 목록 대조
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['catalog/collections.json', 'scripts/check_collections.py', '.github/workflows/collections.yml']
+permissions:
+  contents: read
+jobs:
+  directory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m pip install --disable-pip-version-check -r requirements-journals.txt
+      - name: 원문 제목과 자료 링크 대조
+        run: |
+          opts=()
+          if [[ -f catalog/collections.json ]]; then opts+=(--compare catalog/collections.json); fi
+          python -m scripts.check_collections --out "$RUNNER_TEMP/directory.json" "${opts[@]}"
+          jq -c '.records[]' "$RUNNER_TEMP/directory.json"
+          jq -c 'del(.records)' "$RUNNER_TEMP/directory.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: poliscidata-directory
+          path: ${{ runner.temp }}/directory.json
