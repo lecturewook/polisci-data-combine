@@ -1,12 +1,12 @@
 # PoliHub · 정치학 비교연구 데이터 허브
 
-**[PoliHub-v7.html 다운로드](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v7-44642268512-1/PoliHub-v7.html)** · [v7 Release](https://github.com/lecturewook/polisci-data-combine/releases/tag/polihub-v7-44642268512-1) · [이전 v6](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v6-44513527044-1/PoliHub-v6.html) · [이전 v5](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v5-44434383132-1/PoliHub-v5.html) · [배포 기록](https://github.com/lecturewook/polisci-data-combine/releases)
+**[PoliHub-v8.html 다운로드](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v8-46383446989-1/PoliHub-v8.html)** · [v8 Release](https://github.com/lecturewook/polisci-data-combine/releases/tag/polihub-v8-46383446989-1) · [이전 v7](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v7-44642268512-1/PoliHub-v7.html) · [이전 v6](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v6-44513527044-1/PoliHub-v6.html) · [이전 v5](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v5-44434383132-1/PoliHub-v5.html) · [배포 기록](https://github.com/lecturewook/polisci-data-combine/releases)
 
 한국과 동아시아를 중심으로 선거, 정치태도, 의회, 행정, 정책, 민주주의 자료를 찾고 연구별로 수집하는 도구다. 화면과 Python CLI가 같은 카탈로그를 읽는다. 원자료 카탈로그와 PoliSciData 자료원 색인의 기준일은 2026년 11월 30일이다. 69개 저널의 논문·방법론 색인에는 별도로 수집 기간과 갱신일을 표시한다.
 
 ## 시작하기
 
-위에서 내려받은 **PoliHub-v7.html**을 브라우저에서 열면 설치 없이 저널·방법론 색인이 표시된다. 상단 메뉴에서 원자료 탐색, 비교표, 연구명세 내보내기를 이용할 수 있다. 브라우저의 외부 파일 접근이 허용된 경우 제작자 배포처에서 파일을 받아 해시도 대조한다. 연구 폴더에 원자료를 수집하고 R·Stata를 실행하려면 소스 묶음을 풀고 아래 명령을 실행한다.
+위에서 내려받은 **PoliHub-v8.html**을 브라우저에서 열면 정치학 자료원 색인이 표시된다. 상단 메뉴에서 69개 저널의 논문·방법론, 원자료 탐색, 비교표, 연구명세 내보내기를 이용할 수 있다. 브라우저의 외부 파일 접근이 허용된 경우 제작자 배포처에서 파일을 받아 해시도 대조한다. 연구 폴더에 원자료를 수집하고 R·Stata를 실행하려면 소스 묶음을 풀고 아래 명령을 실행한다.
 
 ```bash
 # Python 3.11–3.13. 검증 환경은 Python 3.12 / Linux x86_64
