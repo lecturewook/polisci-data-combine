@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['catalog/collections.json', 'scripts/check_collections.py', '.github/workflows/collections.yml']
+    paths: ['catalog/collections.json', 'scripts/check_collections.py', 'scripts/check_collection_links.py', '.github/workflows/collections.yml']
 permissions:
   contents: read
 jobs:
@@ -26,3 +26,25 @@ jobs:
         with:
           name: poliscidata-directory
           path: ${{ runner.temp }}/directory.json
+
+  access:
+    needs: directory
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: poliscidata-directory
+          path: ${{ runner.temp }}
+      - run: python -m pip install --disable-pip-version-check -r requirements-journals.txt
+      - name: 배포처와 보조 링크의 최초 HTTP 응답 확인
+        run: |
+          python -m scripts.check_collection_links "$RUNNER_TEMP/directory.json" --out "$RUNNER_TEMP/access.json"
+          jq -c '.urls | to_entries[]' "$RUNNER_TEMP/access.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: poliscidata-access
+          path: ${{ runner.temp }}/access.json
