@@ -28,24 +28,33 @@ def extract(html):
         key = parse_qs(urlsplit(marker["href"]).query).get("ID_KEY", [""])[0]
         if not key.isdecimal():
             continue
-        for parent in marker.parents:
-            if len(parent.select('a[href*="linkChangeForm.php"]')) > 1:
-                raise ValueError(f"{key} 항목의 제목과 안내를 분리할 수 없습니다")
-            if parent.find(string=lambda s: s and s.strip().casefold() == "info"):
-                break
-        else:
-            raise ValueError(f"{key} 항목의 범위를 식별할 수 없습니다")
-        links = []
-        for tag in parent.select("a[href]"):
-            href = tag["href"].strip()
+        info = marker.find_previous(string=lambda value: value and value.strip().casefold() == "info")
+        if info is None:
+            raise ValueError(f"{key} 항목의 안내 표지 누락")
+
+        def resource_link(tag):
+            href = tag.get("href", "").strip()
             url = urljoin(SOURCE, href)
             if not href or href.startswith("#") or urlsplit(url).scheme not in ("https", "http"):
-                continue
-            if "linkChangeForm.php" in url or not text_of(tag):
-                continue
-            links.append({"title": text_of(tag), "url": url})
-        if not links or key in identifiers:
+                return None
+            title = text_of(tag)
+            if not title or title.casefold() == "info" or "linkChangeForm.php" in url:
+                return None
+            return {"title": title, "url": url}
+
+        primary = next(
+            (v for a in info.find_all_previous("a", href=True) if (v := resource_link(a))),
+            None,
+        )
+        if not primary or key in identifiers:
             raise ValueError(f"{key} 제목 누락 또는 출처 ID 중복")
+        links = [primary]
+        for anchor in info.find_all_next("a", href=True):
+            if anchor is marker:
+                break
+            link = resource_link(anchor)
+            if link:
+                links.append(link)
         identifiers.add(key)
         records.append(dict(id=key, **links[0], links=links[1:]))
     if not records:
