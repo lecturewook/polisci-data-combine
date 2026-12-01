@@ -1,6 +1,6 @@
 # PoliHub · 정치학 비교연구 데이터 허브
 
-**[PoliHub-v8.html 다운로드](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v8-46383446989-1/PoliHub-v8.html)** · [v8 Release](https://github.com/lecturewook/polisci-data-combine/releases/tag/polihub-v8-46383446989-1) · [이전 v7](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v7-44642268512-1/PoliHub-v7.html) · [이전 v6](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v6-44513527044-1/PoliHub-v6.html) · [이전 v5](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v5-44434383132-1/PoliHub-v5.html) · [배포 기록](https://github.com/lecturewook/polisci-data-combine/releases)
+**[PoliHub-v9.html 다운로드](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v9-46556280217-1/PoliHub-v9.html)** · [v9 Release](https://github.com/lecturewook/polisci-data-combine/releases/tag/polihub-v9-46556280217-1) · [이전 v8](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v8-46383446989-1/PoliHub-v8.html) · [이전 v7](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v7-44642268512-1/PoliHub-v7.html) · [이전 v6](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v6-44513527044-1/PoliHub-v6.html) · [이전 v5](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v5-44434383132-1/PoliHub-v5.html) · [배포 기록](https://github.com/lecturewook/polisci-data-combine/releases)
 
 한국과 동아시아를 중심으로 선거, 정치태도, 의회, 행정, 정책, 민주주의 자료를 찾고 연구별로 수집하는 도구다. 화면과 Python CLI가 같은 카탈로그를 읽는다. 원자료 카탈로그는 2026년 12월 1일, PoliSciData 자료원 목록은 2026년 11월 30일에 확인했다. 69개 저널의 논문·방법론 색인에는 별도로 수집 기간과 갱신일을 표시한다.
 
@@ -80,6 +80,8 @@ v9에는 한국 조사·통계 23종이 있다. 기존 6종의 조사·배포 �
 | 행정·공직 | 2011년 공무원 패널조사 1차의 원자료 목록, 설문지와 코드북을 연결했다. 공식 통계 연혁에서 2012년과 2017년의 조사명 변경을 확인했다. 후속 조사와의 개인 식별키 연결은 미확인이다. 지방재정365에서는 지역·회계연도별 결산을 찾을 수 있다. |
 | 이민·다문화 | 이민자체류실태및고용조사로는 이민자의 고용·체류 경험을, 국민다문화수용성조사로는 성인·청소년의 태도를 볼 수 있다. 전국다문화가족실태조사와 다문화청소년패널조사는 표집 대상과 추적 방식이 다르다. |
 | 가족·교육·보건 | 한국복지패널 본조사와 복지인식 부가조사, 여성가족패널, 고령화연구패널, 청년패널2021, 한국교육고용패널Ⅱ, 한국아동·청소년패널 2018, 한국의료패널 2기를 제공한다. 차수별로 가구·개인·보호자 중 누가 응답했는지 확인할 수 있다. |
+
+행정안전부 원본의 전국 외국인주민 수는 2,662,967명이고 17개 시도 합계와 일치했다. 독립 HTML을 GitHub Release에서 다시 내려받아 파일 일치와 데스크톱·모바일 Chrome의 오프라인 검색을 확인했다. [행정안전부 원자료 수집 및 집계 검증](https://github.com/lecturewook/polisci-data-combine/actions/runs/46556280318) · [HTML 배포·브라우저 검증](https://github.com/lecturewook/polisci-data-combine/actions/runs/46556280217)
 
 한국 조사·통계의 **원자료 이용 → 검증한 파일 다운로드**에는 세 파일이 있다.
 
