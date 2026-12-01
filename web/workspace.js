@@ -208,8 +208,10 @@ function browserResults() {
   return `<section class="surface browser-results"><h3>브라우저 수집 결과</h3><p>원자료 ${received}개 준비 · 대기 ${ids.length - received}개</p><ul>${ids.map((id) => {
     const f = browserFiles.get(id), d = ds(id), r = release(d), pin = C.files[r.files[0]];
     const url = pin?.url || r.access_url || d.source_url;
-    const table = f?.preview.length ? '<details><summary>표 미리보기 · 최대 4행, 8열</summary><div class="table-wrap"><table class="data-table">' +
-      f.preview.map((row,k) => "<tr>" + row.map((cell) => k ? "<td>" + esc(cell) + "</td>" : "<th>" + esc(cell) + "</th>").join("") + "</tr>").join("") + "</table></div></details>" : "";
+    const table = f?.preview.length ? '<details><summary>표 미리보기 · 최대 4행, 8열</summary><div class="table-wrap"><table class="data-table"><thead><tr>' +
+      f.preview[0].map((cell) => '<th scope="col">' + esc(cell) + "</th>").join("") + "</tr></thead><tbody>" +
+      f.preview.slice(1).map((row) => "<tr>" + row.map((cell) => "<td>" + esc(cell) + "</td>").join("") + "</tr>").join("") +
+      "</tbody></table></div></details>" : "";
     return `<li><strong>${esc(d.name)}</strong> · ${f ? (pin ? "공식 파일 일치" : "내 파일 등록") + " · " + f.blob.size.toLocaleString("ko-KR") + "바이트" : esc(browserNotes.get(id))}
       ${link(url, pin ? "공식 원파일" : "기관 제공처")}${table}</li>`;
     }).join("")}</ul><p>ZIP의 <code>inputs</code>에는 받은 파일만 들어갑니다. 등록한 자료는 이 탭에만 머무므로 닫기 전에 ZIP을 저장하세요.</p></section>`;
@@ -217,6 +219,9 @@ function browserResults() {
 
 function localGuide(engine) {
   const e = engine === "stata" ? "Stata" : "R";
+  if (live) return `<aside class="surface runner-guide"><h3>로컬 실행기 연결됨</h3>
+    <p>왼쪽에서 일괄 수집·가져오기를 누르면 선택한 파일을 이 컴퓨터로 받고 ${e}에서 엽니다. 등록이 필요한 자료는 아래에서 직접 받은 파일을 지정하세요.</p>
+    <p>수집이 끝나면 로컬 실행 결과에서 한국어 보고서와 자료별 검증표를 열 수 있습니다. ${link(latestHTML,"단독 HTML 받기")}</p></aside>`;
   const prompt = "현재 폴더는 PoliHub입니다. studies/my/study.json과 함께 받은 inputs 폴더를 사용해 주세요. " +
     "이 연구의 " + e + " 설치 상태를 확인하고 python run_study.py로 수집·가져오기를 실행하세요. " +
     "항목별 성공과 신청 대기를 구분해 설명해 주세요. 연구명세에 분석계획이 없으면 자료 점검까지만 하세요.";

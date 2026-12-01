@@ -44,8 +44,12 @@ def check(browser, target, mobile, fixture, output):
     if output and not mobile:
         output.write_bytes(first)
     view = page.locator(".browser-results")
-    view.get_by_text("표 미리보기", exact=False).click()
-    expect(view.get_by_role("columnheader", name="candidacy_id", exact=True)).to_be_visible()
+    preview = view.locator("details").first
+    preview.locator("summary").click()
+    expect(preview).to_have_attribute("open", "")
+    first_column = preview.locator('thead th[scope="col"]').first
+    expect(first_column).to_be_visible()
+    expect(first_column).to_have_text("candidacy_id")
     page.get_by_text("Codex CLI에 말로 부탁하기", exact=True).click()
     assert "studies/my/study.json" in page.get_by_label("복사할 Codex 요청문").input_value()
     page.locator("#engine").select_option("stata")
