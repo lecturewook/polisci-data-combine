@@ -24,6 +24,31 @@ def copy_limited(src, dst, limit=LIMIT):
         raise ValueError("빈 파일입니다.")
 
 
+def worksheet_csv(raw, dest, options):
+    """고정 해시로 확인한 원표에서 지정한 시트·행·열만 읽는다."""
+    from openpyxl import load_workbook
+
+    layout = options["worksheet"]
+    columns = layout["columns"]
+    first, last = layout["rows"]
+    book = load_workbook(raw, read_only=True, data_only=True)
+    try:
+        sheet = book[layout["title"]]
+        dest.mkdir(parents=True, exist_ok=True)
+        path = dest / "table.csv"
+        with path.open("w", encoding="utf-8", newline="") as output:
+            writer = csv.writer(output)
+            writer.writerow(options["header"])
+            for row in sheet.iter_rows(min_row=first, max_row=last, max_col=max(columns), values_only=True):
+                values = [row[column - 1] for column in columns]
+                if values[0] is None:
+                    raise ValueError("고정 배포판의 표 범위에 관측 단위가 비어 있습니다.")
+                writer.writerow(values)
+        return path
+    finally:
+        book.close()
+
+
 def unpack(raw, dest, member=None):
     """Read one explicit member. No archive-provided path becomes an output path."""
     if raw.suffix.lower() != ".zip":

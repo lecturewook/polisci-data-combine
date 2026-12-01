@@ -34,11 +34,11 @@ def build(out, versioned_only=False):
         html,
     )
     html = re.sub(
-        r'(?m)^[ \t]*<script\b[^>]*src="web/(?:app|journals|collections)\.js"[^>]*>\s*</script>\n?', "", html
+        r'(?m)^[ \t]*<script\b[^>]*src="web/(?:app|journals|collections|korea)\.js"[^>]*>\s*</script>\n?', "", html
     )
     js = "\n".join(
         (ROOT / "web" / f).read_text(encoding="utf-8")
-        for f in ("journals.js", "collections.js", "app.js")
+        for f in ("journals.js", "collections.js", "korea.js", "app.js")
     )
     js = js.replace("</script", "<\\/script")
     html = html.replace(
@@ -52,7 +52,7 @@ def build(out, versioned_only=False):
         + "</script></body>",
     )
     (out / f"PoliHub-v{version}.html").write_text(
-        html.replace("<body>", '<body data-start="collections">'), encoding="utf-8"
+        html.replace("<body>", '<body data-start="korea">'), encoding="utf-8"
     )
     if versioned_only:
         return out

@@ -113,6 +113,7 @@ function collectionPage() {
   $("#main").innerHTML = `<section class="directory" aria-labelledby="dir-title">
     <header class="dir-header"><h1 id="dir-title">정치학 자료원 색인</h1>
     <p>${collectionUrl("PoliSciData 원문 목록", directory.source)}에 실린 <strong>${total}개 항목</strong>을 원문 제목과 한국어 설명으로 찾을 수 있습니다. 제목을 누르면 자료 제공처가 열립니다.</p>
+    <p><a href="#korea">한국 조사·통계에서 노동패널·재정패널·이민자조사 찾기</a></p>
     <p class="dir-caption">대표 주소 ${urlCount}개 · 원문 보조 링크 ${linkCount}개 · 원문 대조 ${esc(directory.checked)}</p></header>
     <form id="dir-form" class="dir-filter" role="search" aria-label="자료원 찾기">
       <label class="dir-query">자료원 검색<input class="form-input" type="search" name="q" value="${esc(params.get("q") || "")}" placeholder="원문 제목, 한국어 설명, 연구 키워드"></label>

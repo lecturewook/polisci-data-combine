@@ -12,7 +12,7 @@ import urllib.request
 from pathlib import Path
 
 from .core import CAT, ROOT, dataset, digest, init_dirs, now, read, release, write
-from .formats import FORMATS, copy_limited, load_frame, unpack
+from .formats import FORMATS, copy_limited, load_frame, unpack, worksheet_csv
 
 
 class SecureRedirect(urllib.request.HTTPRedirectHandler):
@@ -90,7 +90,10 @@ def accept(
         raise ValueError("공식 배포판의 SHA-256과 다릅니다. 배포 공지를 확인하세요.")
     if options.get("bytes") and file.stat().st_size != options["bytes"]:
         raise ValueError("고정 배포판 크기 불일치")
-    tab = unpack(file, tmp / "unpacked", member)
+    if file.suffix.lower() == ".xlsx" and options.get("worksheet") and options.get("sha256"):
+        tab = worksheet_csv(file, tmp / "unpacked", options)
+    else:
+        tab = unpack(file, tmp / "unpacked", member)
     df, details = load_frame(tab, options)
     rawdir = root / "data/raw" / item["id"] / h
     raw = rawdir / ("original" + file.suffix.lower())
@@ -146,7 +149,7 @@ def acquire_one(root, item, old, tmp, progress, local=None):
         elif item.get("version") and r["access"] == "api" and ver != item["version"]:
             raise ValueError("연구명세의 API 버전과 다릅니다.")
         ext = file.suffix.lower()
-        if ext not in FORMATS | {".zip"}:
+        if ext not in FORMATS | {".zip"} and not (ext == ".xlsx" and options.get("worksheet")):
             raise ValueError("지원되지 않는 파일 형식입니다.")
         staged = tmp / ("local" + ext)
         with file.open("rb") as f:

@@ -23,7 +23,7 @@ STATIC = {
     "/index.html": ROOT / "index.html",
     **{
         "/web/" + f: ROOT / "web" / f
-        for f in ("app.js", "journals.js", "collections.js", "style.css", "east-asia.png")
+        for f in ("app.js", "journals.js", "collections.js", "korea.js", "style.css", "east-asia.png")
     },
     **{
         "/catalog/" + f: ROOT / "catalog" / f
@@ -187,7 +187,7 @@ class Hub(BaseHTTPRequestHandler):
                     raise ValueError("브라우저 등록 한도는 100 MiB입니다.")
                 ext = q["ext"][0].lower()
                 if ext not in ("csv", "tsv", "sav", "dta", "zip") and not (
-                    ext in ("rdata", "rda", "rds")
+                    ext in ("rdata", "rda", "rds", "xlsx")
                     and CAT["releases"][CAT["datasets"][q["id"][0]]["default_release"]][
                         "files"
                     ]

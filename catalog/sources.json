@@ -712,5 +712,383 @@
     "title": "PoliSciData · Statistical Data Collections",
     "status": "page_read",
     "detail": "원문 313개 표제·대표 URL·보조 링크를 대조했다. 항목별 기록은 catalog/collections.json에 있다."
+  },
+  {
+    "url": "https://www.kli.re.kr/board.es?act=view&bid=0016&list_no=147529&mid=a40104000000",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "1–27차 자료 공지 · 한국노동패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.kli.re.kr/board.es?act=view&bid=0026&list_no=147526&mid=a40301000000",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "1–27차 통합설문지 · 한국노동패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.kli.re.kr/board.es?act=view&bid=0018&list_no=147527&mid=a40302000000",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "1–27차 통합코드북 · 한국노동패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.kipf.re.kr/panel/",
+    "checked": "2026-12-01",
+    "status": "linked_in_official_document",
+    "detail": "재정패널 홈페이지와 자료 이용 절차를 국가통계 품질보고서에서 확인했다. 이번 직접 열람은 HTTP 502였다."
+  },
+  {
+    "url": "https://mods.go.kr/boardDownload.es?bid=12030&list_no=358275&seq=7",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "조사 품질보고서 · 자료 제공 절차 · 재정패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018643&otpSeq=0",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "2026년 재정패널 소식지 서지와 한국조세재정연구원 발행 정보."
+  },
+  {
+    "url": "https://www.kli.re.kr/board.es?act=view&bid=0032&list_no=148136&mid=a60104000000",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "1–10차 사업체패널 자료 공지 · 사업체패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://kossda.snu.ac.kr/bitstream/20.500.12236/15598/1/kor_que_20110198.pdf",
+    "checked": "2026-12-01",
+    "status": "document_read",
+    "detail": "KOSSDA 공개 문서 색인에서 A1-2011-0198와 표제를 대조했다. PDF 직접 요청은 HTTP 502였다."
+  },
+  {
+    "url": "https://kossda.snu.ac.kr/bitstream/20.500.12236/15598/2/kor_codebook_20110198.pdf",
+    "checked": "2026-12-01",
+    "status": "document_read",
+    "detail": "KOSSDA 공개 문서 색인에서 A1-2011-0198와 표제를 대조했다. PDF 직접 요청은 HTTP 502였다."
+  },
+  {
+    "url": "https://sky.kipa.re.kr/library/10220/contents/7139629",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "원자료·조사개요 · 공무원 패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://sky.kipa.re.kr/library/10110/contents/7529804",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "2024년 조사 보고서 · 공직생활실태조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://sky.kipa.re.kr/library/10110/contents/7711767",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "2025년 조사 보고서 · 공직생활실태조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.kipa.re.kr/html/kor/stt/stat/statDbTab",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "한국행정연구원 통계DB · 공직생활실태조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://mdis.mods.go.kr/ofrData/selectOfrDataDetail.do?itmDiv=&survId=1003792",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "MDIS 원자료 제공 목록 · 이민자체류실태및고용조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://mods.go.kr/board.es?act=view&bid=11109&list_no=442471&mid=a10301030400",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "2025년 조사 결과·통계표 · 이민자체류실태및고용조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.moj.go.kr/bbs/immigration/214/488553/download.do#page=98",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "법무부 조사 개요·대상 · 이민자체류실태및고용조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=705039&mid=plc503",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "2024년 조사 결과보고서 · 전국다문화가족실태조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=705033&mid=plc503",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "2024년 다문화수용성 조사보고서 · 국민다문화수용성조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.nypi.re.kr/archive/board/view?linkId=1205&menuId=MENU00217",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "기수별 공개 데이터·유저가이드 · 다문화청소년패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.nypi.re.kr/archive/board/view?linkId=1206&menuId=MENU00217",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "2025년 조사분 공개 예정 공지 · 다문화청소년패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.koweps.re.kr/",
+    "checked": "2026-12-01",
+    "status": "linked_in_official_document",
+    "detail": "한국보건사회연구원 안내에서 복지패널 자료실을 대조했다."
+  },
+  {
+    "url": "https://www.kihasa.re.kr/news/press/view?seq=68290",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "한국보건사회연구원 공식 2025년 한국복지패널 데이터 설명회."
+  },
+  {
+    "url": "https://gsis.kwdi.re.kr/klowf/portal/dataSet/rdssFileListPage.do",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "차수별 자료 내려받기 · 여성가족패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://gsis.kwdi.re.kr/klowf/portal/introSurveyPage.do",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "조사 개요 · 여성가족패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://gsis.kwdi.re.kr/klowf/portal/klowfIntroPage.do",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "제10차 자료와 문서 안내 · 여성가족패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://survey.keis.or.kr/klosa/klosadown/List.jsp",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "고령화연구패널 자료 다운로드 · 고령화연구패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://survey.keis.or.kr/klosa/klosaguide/index.jsp",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "고령화연구패널 유저가이드 · 고령화연구패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.keis.or.kr/keis/ko/conts/132/web.do",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "한국고용정보원 조사 개요 · 고령화연구패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://statistics.keis.or.kr/keis/ko/conts/128/web.do",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "YP2021 조사 설계 · 청년패널2021의 공식 자료 경로"
+  },
+  {
+    "url": "https://statistics.keis.or.kr/keis/ko/proj/113/pblc/detail.do?categoryIdx=131&pubIdx=11309",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "2024년 청년패널 기초분석보고서 · 청년패널2021의 공식 자료 경로"
+  },
+  {
+    "url": "https://survey.keis.or.kr/sitemap.jsp",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "고용조사분석시스템 자료 메뉴 · 청년패널2021의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.krivet.re.kr/kor/sub.do?menuSn=20",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "한국직업능력연구원 공개 자료 목록에서 KEEPⅡ 설문지·코드북·신청 조건을 대조했다. 이후 직접 조회는 시간 초과였다."
+  },
+  {
+    "url": "https://www.krivet.re.kr/kor/sub.do?menuSn=17",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "표본·조사 연혁 · 한국교육고용패널조사Ⅱ의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.nypi.re.kr/archive/board/view?linkId=1201&menuId=MENU00217",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "1–7차 데이터·유저가이드 공지 · 한국아동·청소년패널조사 2018의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.khp.re.kr:444/",
+    "checked": "2026-12-01",
+    "status": "linked_in_official_document",
+    "detail": "국가통계 자료 제공 안내와 한국보건사회연구원 자료로 확인한 공식 신청처."
+  },
+  {
+    "url": "https://mods.go.kr/boardDownload.es?bid=12030&list_no=428824&seq=1#page=103",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "원자료 신청·자료활용동의 안내 · 한국의료패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.kihasa.re.kr/publish/regular/hsw/view?seq=40070&volume=40066",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "한국의료패널 구성과 조사 개편 · 한국의료패널조사의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "행정안전부 통계표 게시글 · 지방자치단체 외국인주민 현황의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.data.go.kr/data/3033254/fileData.do",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "제공 파일과 기준일 · 행정안전부_지역별(행정동) 성별 주민등록 인구증감의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.data.go.kr/catalog/3033254/fileData.json",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "공공데이터포털 파일 메타데이터 · 행정안전부_지역별(행정동) 성별 주민등록 인구증감의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.data.go.kr/data/15100018/fileData.do",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "제공 파일과 기준일 · 법무부_26(장기체류외국인_등록) 월별 등록외국인 현황의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.data.go.kr/catalog/15100018/fileData.json",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "공공데이터포털 파일 메타데이터 · 법무부_26(장기체류외국인_등록) 월별 등록외국인 현황의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.mois.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_00150089LuQaKAY&fileSn=4",
+    "checked": "2026-12-01",
+    "status": "data_read",
+    "detail": "행정안전부 수정 통계표 전체 수신 · 4,590,602바이트 · 30개 워크시트 · 시도 표 다단 표두와 기준일 대조"
+  },
+  {
+    "url": "https://populationstatistics.github.io/refugees/reference/asylum_applications.html",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "Asylum Applications 조사 또는 배포 안내. 2000년–2026년 상반기 · refugees 2026.6.1"
+  },
+  {
+    "url": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/asylum_applications.Rd",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "원 제공처 변수 설명 · Asylum Applications의 공식 자료 경로"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PopulationStatistics/refugees/ea38ac38425b70d61b1462b110bcf4b1b7196932/data/asylum_applications.rda",
+    "checked": "2026-12-01",
+    "status": "data_read",
+    "detail": "고정 배포판의 R 객체명·열·행 수·비호국 수록연도·복합키와 해시 대조"
+  },
+  {
+    "url": "https://populationstatistics.github.io/refugees/reference/population.html",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "Population figures 조사 또는 배포 안내. 1951년–2026년 상반기 · refugees 2026.6.1"
+  },
+  {
+    "url": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/population.Rd",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "원 제공처 변수 설명 · Population figures의 공식 자료 경로"
+  },
+  {
+    "url": "https://www.unhcr.org/refugee-statistics/methodology/",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "UNHCR 집계 방법 · Population figures의 공식 자료 경로"
+  },
+  {
+    "url": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/NEWS.md",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "2026년 상반기 판본 설명 · Population figures의 공식 자료 경로"
+  },
+  {
+    "url": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/LICENSE.md",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "저작권·CC BY 4.0 · Population figures의 공식 자료 경로"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/PopulationStatistics/refugees/ea38ac38425b70d61b1462b110bcf4b1b7196932/data/population.rda",
+    "checked": "2026-12-01",
+    "status": "data_read",
+    "detail": "고정 배포판의 R 객체명·열·행 수·비호국 수록연도·복합키와 해시 대조"
+  },
+  {
+    "url": "https://mods.go.kr/boardDownload.es?bid=67&list_no=442655&seq=1#page=11",
+    "checked": "2026-12-01",
+    "status": "document_read",
+    "detail": "국가통계 품질진단 · 조사명과 표본 변경 연혁"
+  },
+  {
+    "url": "https://www.kli.re.kr/menu.es?mid=a40402000000",
+    "checked": "2026-12-01",
+    "status": "linked_in_official_document",
+    "detail": "한국노동연구원 공개용 자료 메뉴. 비로그인 조회에서 기관 안내 창이 열렸다."
+  },
+  {
+    "url": "https://www.kihasa.re.kr/publish/report/research/view?page=2&seq=73762",
+    "checked": "2026-12-01",
+    "status": "document_read",
+    "detail": "제20차 조사 결과와 2025년 조사표"
+  },
+  {
+    "url": "https://repository.kihasa.re.kr/bitstream/201002/45366/1/p20240418-01.pdf#page=33",
+    "checked": "2026-12-01",
+    "status": "document_read",
+    "detail": "사용자 지침서 · 본조사와 부가조사의 파일 구성"
+  },
+  {
+    "url": "https://www.kihasa.re.kr/api/kihasa/file/download?seq=20251#page=110",
+    "checked": "2026-12-01",
+    "status": "document_read",
+    "detail": "복지인식 조사의 사회·정치 인식 및 정치참여 문항"
+  },
+  {
+    "url": "https://www.lofin365.go.kr/portal/LF2220000.do?byatcClsTy=LCTSSTL21&pfaIndcCd=A0",
+    "checked": "2026-12-01",
+    "status": "document_read",
+    "detail": "지방재정365 항목별 결산 현황"
+  },
+  {
+    "url": "https://www.data.go.kr/data/15057340/openapi.do",
+    "checked": "2026-12-01",
+    "status": "document_read",
+    "detail": "기능별 단체별 세출결산 API 및 이용 안내"
+  },
+  {
+    "url": "https://www.krivet.re.kr/kor/sub.do?menuSn=12&pstNo=PB0000000654",
+    "checked": "2026-12-01",
+    "status": "document_read",
+    "detail": "제8차 데이터 공개 시점과 활용 예"
+  },
+  {
+    "url": "https://mdis.mods.go.kr/ofrData/selectOrgOfrData.do",
+    "checked": "2026-12-01",
+    "status": "document_read",
+    "detail": "MDIS 조사별 실제 제공 연도"
+  },
+  {
+    "url": "https://mdis.mods.go.kr/schedul/ofrScheduleMainList.do",
+    "checked": "2026-12-01",
+    "status": "page_read",
+    "detail": "2024년 국민다문화수용성조사 2026-01-16, 전국다문화가족실태조사 2026-02-20 원자료 제공일 확인."
+  },
+  {
+    "url": "https://kuirle.korea.ac.kr/ko/news/notice.do?articleNo=800065&attachNo=306916&mode=download&totalBoardNo=&totalNoticeYn=N#page=1",
+    "checked": "2026-12-01",
+    "status": "document_read",
+    "detail": "재정패널팀 작성 공모문. 1–18차 구축 완료·참가자 베타데이터 제공 조건 확인."
   }
 ]

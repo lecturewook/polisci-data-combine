@@ -1183,3 +1183,13 @@ footer a {
   .dir-items { grid-template-columns: minmax(0, 1fr); }
   .dir-results-head { gap: .4rem; }
 }
+
+.korea-card h3 .text-btn { color: inherit; font: inherit; text-align: left; }
+.korea-card h3 .text-btn:hover { text-decoration: underline; }
+.korea-facts { display: grid; grid-template-columns: max-content 1fr; column-gap: .8rem; row-gap: .25rem; margin: .85rem 0; font-size: .9rem; }
+.korea-facts dt { color: var(--muted); }
+.korea-facts dd { margin: 0; }
+.korea-actions, .korea-links { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem .9rem; }
+.korea-card details { margin-top: .7rem; border-top: 1px solid var(--line); padding-top: .6rem; }
+.korea-card summary { cursor: pointer; }
+.korea-card .cardtop { align-items: start; }

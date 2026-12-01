@@ -184,6 +184,7 @@ function score(d) {
       [
         d.summary,
         ...d.topics,
+        ...(d.research_fields || []).map((key) => C.korea_fields[key]),
         ...release(d).regions.map((k) => C.regions[k]),
         C.categories[d.category],
       ].join(" "),
@@ -216,13 +217,13 @@ function resultList() {
       (!f.access || r.access === f.access) &&
       (!f.format ||
         (f.format === "native"
-          ? r.formats.some((x) => ["dta", "rds", "rdata", "sav"].includes(x))
+          ? r.formats.some((x) => ["dta", "rds", "rdata", "rda", "sav"].includes(x))
           : r.formats.includes(f.format))) &&
       (!f.from || (r.years && r.years[1] >= Number(f.from))) &&
       (!f.to || (r.years && r.years[0] <= Number(f.to))) &&
       (!f.comparison ||
         (f.comparison === "confirmed"
-          ? ["ert", "oxcgrt-national"].includes(d.id)
+          ? ["ert", "oxcgrt-national", "unhcr-population", "unhcr-asylum-applications"].includes(d.id)
           : f.comparison === "common"
             ? ["wvs", "cses", "issp", "ert"].includes(d.id)
             : d.comparison_priority === 2)) &&
@@ -276,7 +277,7 @@ function explore() {
    )
    .join("")}</div></section>
  <section class="filters" aria-label="검색 필터"><div class="filterline"><strong>대상 지역</strong>${regionButtons}${btn("filter", icon("filter") + "상세 필터", "morefilter", 'aria-expanded="' + filterOpen + '"')}</div>
- ${filterOpen ? `<div class="filtergrid">${field("panel", "개인 추적 패널", { yes: "포함", no: "그 외" })}${field("design", "자료설계", C.designs)}${field("unit", "분석단위", Object.fromEntries([...new Set(Object.values(C.datasets).map((d) => d.unit))].map((x) => [x, x])))}${field("access", "접근 방식", accessText)}${field("format", "배포 형식", { native: "R·Stata 등 통계 파일", dta: "Stata DTA", rds: "RDS", rdata: "RData", csv: "CSV" })}<label>시작 연도<input class="form-input" type="number" min="1700" max="2200" data-filter="from" value="${esc(filters.from)}"></label><label>종료 연도<input class="form-input" type="number" min="1700" max="2200" data-filter="to" value="${esc(filters.to)}"></label>${field("comparison", "동아시아–서양 비교", { confirmed: "양쪽 국가·지표 확인", common: "동일 프로젝트 우선", module: "공통 모듈 검토" })}</div><p class="muted">지역은 조사 대상 기준입니다. 국제자료의 개별 국가는 배포판에서 확인한 경우에 표시합니다.</p>` : ""}</section>
+ ${filterOpen ? `<div class="filtergrid">${field("panel", "개인 추적 패널", { yes: "포함", no: "그 외" })}${field("design", "자료설계", C.designs)}${field("unit", "분석단위", Object.fromEntries([...new Set(Object.values(C.datasets).map((d) => d.unit))].map((x) => [x, x])))}${field("access", "접근 방식", accessText)}${field("format", "배포 형식", { native: "R·Stata 등 통계 파일", dta: "Stata DTA", rds: "RDS", rdata: "RData (.RData)", rda: "RData (.rda)", csv: "CSV", xlsx: "Excel XLSX" })}<label>시작 연도<input class="form-input" type="number" min="1700" max="2200" data-filter="from" value="${esc(filters.from)}"></label><label>종료 연도<input class="form-input" type="number" min="1700" max="2200" data-filter="to" value="${esc(filters.to)}"></label>${field("comparison", "동아시아–서양 비교", { confirmed: "양쪽 국가·지표 확인", common: "동일 프로젝트 우선", module: "공통 모듈 검토" })}</div><p class="muted">지역은 조사 대상 기준입니다. 국제자료의 개별 국가는 배포판에서 확인한 경우에 표시합니다.</p>` : ""}</section>
  <section id="results" aria-label="자료 목록">${directoryTeaser(query)}${resultList()}</section>`;
 }
 function details(i) {
@@ -291,15 +292,16 @@ function details(i) {
   const dt = (n, x) => "<dt>" + esc(n) + "</dt><dd>" + x + "</dd>";
   openDialog(
     d.name,
-    `<p>${esc(d.summary)}</p><div class="actions">${pick(d)}${f ? actionLink(d) : link(d.source_url, accessText[r.access])}${r.documentation.map((doc) => link(doc.url, "코드북·지침")).join(" ")}</div>
+    `<p>${esc(d.summary)}</p><div class="actions">${pick(d)}${f ? actionLink(d) : link(r.access_url || d.source_url, accessText[r.access])}${r.documentation.map((doc) => link(doc.url, doc.title || "코드북·지침")).join(" ")}</div>
  <dl class="facts">${dt("제작·배포", esc(d.producer) + (d.original_source ? " · 원출처 " + esc(d.original_source) : ""))}
  ${dt("자료설계", esc(C.designs[d.design] + " · " + d.unit))}${dt("조사대상", esc(d.population))}${dt("프로젝트 지역", esc(d.project_regions.map((k) => C.regions[k]).join(" · ")))}
  ${dt("배포판·공개일", esc((r.version?.length === 40 ? r.version.slice(0, 12) : r.version) || "배포판 확인 필요") + " · " + esc(r.release_date || "공개일 확인 필요"))}
  ${dt("시기·차수", esc([r.years?.join("–"), r.waves].filter(Boolean).join(" · ") || "확인 필요"))}${dt("형식·언어", esc([...r.formats.map((x) => x.toUpperCase()), ...r.languages, r.encoding].filter(Boolean).join(" · ") || "배포파일 확인 필요"))}
  ${dt("주요 주제", esc(d.topics.join(" · ")))}${dt("표본·가중치", esc([r.mode, r.weight, r.strata, r.cluster].filter(Boolean).join(" · ") || "배포판 설계 지침 확인 필요"))}
- ${dt("접근·이용조건", esc(r.access_note) + " " + esc(r.terms || "인용·재배포 조건은 배포처에서 확인."))}${dt("확인 단계", esc(C.stage_labels[r.download_stage]) + " · " + esc(r.checked))}
+ ${dt("접근·이용조건", esc(r.access_note) + " " + esc(r.terms || "인용·재배포 조건은 배포처에서 확인."))}${dt("확인 단계", esc(r.verification === "official_documentation" && !f ? "기관 조사·배포 안내 대조 · 원파일 미수신" : C.stage_labels[r.download_stage]) + " · " + esc(r.checked))}
  ${dt("현재 연구 상태", esc(curr ? [curr.acquisition, curr.import, curr.validation].map(label).join(" / ") : "이 작업공간에서 미실행"))}</dl>
  <div class="notice">${esc(d.caution)}</div>
+ ${d.related_datasets?.length ? '<p>함께 볼 자료 · ' + d.related_datasets.map((id) => btn("detail", esc(ds(id).name), "text-btn", 'data-id="' + esc(id) + '"')).join(" · ") + "</p>" : ""}
  <details><summary>실제 수록국과 기간</summary><p>${esc(r.geography_basis)}</p><p>${esc(countryList || "개별 배포판의 국가·기간 미확인")}</p></details>
  <details><summary>변수와 확인 근거</summary>${vars.map((v) => "<p><code>" + esc(v.name) + "</code> · " + esc(v.concept) + " · " + link(v.evidence, v.location) + "</p>").join("") || "<p>코드북에서 변수명을 확인해야 합니다.</p>"}
  <div class="chips">${r.evidence.map((x) => link(x, "공식 출처")).join("")}</div>${f ? "<p>" + esc(f.name) + " · " + f.bytes.toLocaleString() + " bytes</p><pre>SHA-256 " + esc(f.sha256) + "</pre>" : ""}</details>
@@ -443,7 +445,7 @@ function work() {
  }</section>
  ${
    selected.size
-     ? `<section class="surface"><details id="upload-details"><summary>내 파일 가져오기</summary><p>정식 절차로 받은 배포 파일을 원본 상태로 등록하세요. ZIP에 표가 여러 개 있으면 대상 파일의 경로를 입력하세요.</p><div class="filtergrid"><label>자료<select id="upload-id">${[...selected].map((i) => '<option value="' + i + '">' + esc(ds(i).name) + "</option>").join("")}</select></label><label>실제 배포 버전<input id="upload-version" class="form-input" placeholder="배포처의 버전"></label><label>ZIP 내부 파일 (선택)<input id="upload-member" class="form-input"></label><label>CSV 인코딩<select id="upload-encoding"><option>utf-8-sig</option><option>cp949</option><option>euc-kr</option><option>latin1</option></select></label></div><input id="upload" type="file" accept=".csv,.tsv,.sav,.dta,.zip,.rdata,.rds"> ${btn("upload", "파일 등록", "secondary", !live || busy ? "disabled" : "")}</details>
+     ? `<section class="surface"><details id="upload-details"><summary>내 파일 가져오기</summary><p>정식 절차로 받은 배포 파일을 원본 상태로 등록하세요. ZIP에 표가 여러 개 있으면 대상 파일의 경로를 입력하세요.</p><div class="filtergrid"><label>자료<select id="upload-id">${[...selected].map((i) => '<option value="' + i + '">' + esc(ds(i).name) + "</option>").join("")}</select></label><label>실제 배포 버전<input id="upload-version" class="form-input" placeholder="배포처의 버전"></label><label>ZIP 내부 파일 (선택)<input id="upload-member" class="form-input"></label><label>CSV 인코딩<select id="upload-encoding"><option>utf-8-sig</option><option>cp949</option><option>euc-kr</option><option>latin1</option></select></label></div><input id="upload" type="file" accept=".csv,.tsv,.sav,.dta,.zip,.rdata,.rda,.rds,.xlsx"> ${btn("upload", "파일 등록", "secondary", !live || busy ? "disabled" : "")}</details>
  <details><summary>연구명세·분석계획 편집</summary><p>변수사전 근거와 표본 규칙을 지정하세요. 원문값·표본 수·허용오차는 실행 전에 기록합니다.</p><textarea id="plan-edit" aria-label="연구명세 JSON">${esc(JSON.stringify(a?.spec || makeSpec(), null, 2))}</textarea><div class="actions">${btn("save-plan", "연구명세 저장", "secondary", !live || busy ? "disabled" : "")}${btn("run", "저장한 계획 실행", "primary", !a || !live || busy ? "disabled" : "")}</div></details></section>`
      : ""
  }
@@ -470,6 +472,10 @@ function repaint() {
     journalPage();
     return;
   }
+  if (view === "korea") {
+    koreaPage();
+    return;
+  }
   if (view === "collections") {
     collectionPage();
     return;
@@ -479,7 +485,7 @@ function repaint() {
 }
 function navigate() {
   const route = location.hash.slice(1).split("?")[0] || document.body.dataset.start;
-  view = ["work", "guide", "journals", "collections"].includes(route)
+  view = ["work", "guide", "journals", "collections", "korea"].includes(route)
     ? route
     : "explore";
   repaint();

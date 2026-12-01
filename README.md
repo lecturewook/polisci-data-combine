@@ -2,11 +2,11 @@
 
 **[PoliHub-v8.html 다운로드](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v8-46383446989-1/PoliHub-v8.html)** · [v8 Release](https://github.com/lecturewook/polisci-data-combine/releases/tag/polihub-v8-46383446989-1) · [이전 v7](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v7-44642268512-1/PoliHub-v7.html) · [이전 v6](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v6-44513527044-1/PoliHub-v6.html) · [이전 v5](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v5-44434383132-1/PoliHub-v5.html) · [배포 기록](https://github.com/lecturewook/polisci-data-combine/releases)
 
-한국과 동아시아를 중심으로 선거, 정치태도, 의회, 행정, 정책, 민주주의 자료를 찾고 연구별로 수집하는 도구다. 화면과 Python CLI가 같은 카탈로그를 읽는다. 원자료 카탈로그와 PoliSciData 자료원 색인의 기준일은 2026년 11월 30일이다. 69개 저널의 논문·방법론 색인에는 별도로 수집 기간과 갱신일을 표시한다.
+한국과 동아시아를 중심으로 선거, 정치태도, 의회, 행정, 정책, 민주주의 자료를 찾고 연구별로 수집하는 도구다. 화면과 Python CLI가 같은 카탈로그를 읽는다. 원자료 카탈로그는 2026년 12월 1일, PoliSciData 자료원 목록은 2026년 11월 30일에 확인했다. 69개 저널의 논문·방법론 색인에는 별도로 수집 기간과 갱신일을 표시한다.
 
 ## 시작하기
 
-위에서 내려받은 **PoliHub-v8.html**을 브라우저에서 열면 정치학 자료원 색인이 표시된다. 상단 메뉴에서 69개 저널의 논문·방법론, 원자료 탐색, 비교표, 연구명세 내보내기를 이용할 수 있다. 브라우저의 외부 파일 접근이 허용된 경우 제작자 배포처에서 파일을 받아 해시도 대조한다. 연구 폴더에 원자료를 수집하고 R·Stata를 실행하려면 소스 묶음을 풀고 아래 명령을 실행한다.
+**PoliHub-v9.html**을 브라우저에서 열면 한국 조사·통계에서 자료명·분야·조사 설계를 검색할 수 있다. 상단 메뉴에서 69개 저널의 논문·방법론, 원자료 탐색, 비교표, 연구명세 내보내기를 이용할 수 있다. 브라우저의 외부 파일 접근이 허용된 경우 제작자 배포처에서 파일을 받아 해시도 대조한다. 연구 폴더에 원자료를 수집하고 R·Stata를 실행하려면 소스 묶음을 풀고 아래 명령을 실행한다.
 
 ```bash
 # Python 3.11–3.13. 검증 환경은 Python 3.12 / Linux x86_64
@@ -52,7 +52,7 @@ python -m polihub status --spec studies/my/study.json
 ## 접근조건과 파일 보관
 
 - 공개 파일은 제작자 배포판의 버전·파일명·크기·SHA-256을 카탈로그와 대조한다. 출처가 공공기관이어도 민간 가공본이면 제작자와 원출처를 함께 표시한다. 다른 연구에서도 해시가 같은 파일을 재사용한다. 기본 캐시는 `.cache/polihub`이며 `POLIHUB_CACHE`로 위치를 지정할 수 있다.
-- 등록·신청 자료는 기관에서 해당 배포판의 이용조건을 확인하고 내려받은 뒤 등록한다. CSV·TSV·DTA·SAV, 단일 표 RDS·RData와 해당 표를 담은 ZIP을 지원한다. CES의 배포 형식 중 DTA와 RDS를 지원한다. ZIP 내부에 표가 여럿이면 `--member "경로/파일명"`을 지정한다. CSV 인코딩은 `--encoding cp949`처럼 지정할 수 있다. 스프레드시트·Feather·HWP의 자동 추출은 제공하지 않는다.
+- 등록·신청 자료는 기관에서 해당 배포판의 이용조건을 확인하고 내려받은 뒤 등록한다. CSV·TSV·DTA·SAV, 단일 표 RDS·RData와 해당 표를 담은 ZIP을 지원한다. 행정안전부 외국인주민 고정판 XLSX는 원본과 시도별 분석 표를 함께 보존한다. CES의 배포 형식 중 DTA와 RDS를 지원한다. ZIP 내부에 표가 여럿이면 `--member "경로/파일명"`을 지정한다. CSV 인코딩은 `--encoding cp949`처럼 지정할 수 있다. 스프레드시트·Feather·HWP의 자동 추출은 제공하지 않는다.
 - R 자료의 Python 점검은 pyreadr가 읽을 수 있는 단일 데이터프레임을 사용한다. 로컬 R은 원본 객체의 속성과 factor 레벨을 보존한다. Stata용 변환은 R과 haven으로 별도 DTA를 만든다. 출처와 읽기 권한이 확인된 파일을 등록한다.
 - Manifesto Project는 기관에서 발급한 키를 `MANIFESTO_API_KEY`로 설정하고 선택 항목의 `version`에 실제 MPDS 버전을 지정한다. CLI는 공식 클라이언트의 POST 규격을 사용한다. 응답 JSON 원본과 디코딩한 DTA를 분리해 보관한다. 이번 검증에서 인증 수집은 대기 상태였다.
 - 원자료·인증정보를 소스 묶음과 웹사이트에 포함하지 않는다. 프로젝트의 `data/raw`는 해시별 원본을 보존한다. 변환파일은 `data/processed`에 저장한다. 네트워크 오류·로그인 HTML·파일형식 불일치·해시 불일치는 자료별 실패로 기록한다.
@@ -70,6 +70,30 @@ python -m polihub status --spec studies/my/study.json
 
 기능 시험은 `python -m unittest discover -s tests -v`로 실행한다. 단독 HTML과 원자료 없는 소스 묶음은 `python scripts/package.py --out /원하는/폴더`로 만든다. 지도는 Natural Earth의 공용 도메인 1:110m 국가 경계로 그렸다. [Natural Earth 원본](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson)
 
+## 한국 조사·통계
+
+v9에는 한국 조사·통계 23종이 있다. 기존 6종의 조사·배포 안내를 보완하고 17종을 추가했다. 전체 연구 자료는 61종, 크기와 SHA-256을 기록한 원파일은 13개다. 자료명·약칭·분야를 검색하고 조사 설계와 원자료 이용 방식으로 좁힐 수 있다. 데이터 이름을 누르면 조사대상, 확인한 차수, 원자료 신청처, 조사 문서가 열린다. [자료별 출처·배포판](catalog/catalog.json)
+
+| 찾는 자료 | 확인한 내용 |
+| --- | --- |
+| 노동·재정 | 한국노동패널조사는 1998–2024년 1–27차 가구·개인 자료, 통합설문지와 코드북을 연결했다. 재정패널조사는 일반 자료실과 1–18차 학술대회용 베타판 제공 조건을 구분해 표시한다. 사업체패널조사의 추적 단위는 사업체다. |
+| 행정·공직 | 2011년 공무원 패널조사 1차의 원자료 목록, 설문지와 코드북을 연결했다. 공식 통계 연혁에서 2012년과 2017년의 조사명 변경을 확인했다. 후속 조사와의 개인 식별키 연결은 미확인이다. 지방재정365에서는 지역·회계연도별 결산을 찾을 수 있다. |
+| 이민·다문화 | 이민자체류실태및고용조사로는 이민자의 고용·체류 경험을, 국민다문화수용성조사로는 성인·청소년의 태도를 볼 수 있다. 전국다문화가족실태조사와 다문화청소년패널조사는 표집 대상과 추적 방식이 다르다. |
+| 가족·교육·보건 | 한국복지패널 본조사와 복지인식 부가조사, 여성가족패널, 고령화연구패널, 청년패널2021, 한국교육고용패널Ⅱ, 한국아동·청소년패널 2018, 한국의료패널 2기를 제공한다. 차수별로 가구·개인·보호자 중 누가 응답했는지 확인할 수 있다. |
+
+한국 조사·통계의 **원자료 이용 → 검증한 파일 다운로드**에는 세 파일이 있다.
+
+- **지방자치단체 외국인주민 현황**은 행정안전부의 2025년 11월 1일 기준 수정본이다. 엑셀 원본 30개 시트를 보존하고, 연구 작업공간에는 전국과 17개 시도의 10개 열을 별도 CSV로 만든다. 전국 합계에는 시도가 이미 포함돼 있다. [공식 통계표](https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568)
+- **Asylum Applications** 125,071행과 **Population figures** 145,098행은 UNHCR의 `refugees 2026.6.1` 배포판이다. 출신국은 `coo_iso`, 신청·비호국은 `coa_iso`다. 2026년은 상반기 자료다. 난민신청을 비교할 때 `app_pc`에서 사람·사건 단위를 확인한다. [UNHCR 원자료·코드북](https://populationstatistics.github.io/refugees/)
+- 개별 패널 원자료는 제공기관의 동의·신청 절차를 거쳐 연구 폴더에 등록한다. 설문지·코드북 링크는 원자료와 별도로 제공한다. [공무원 패널조사](https://sky.kipa.re.kr/library/10220/contents/7139629) · [이민자체류실태및고용조사](https://mdis.mods.go.kr/ofrData/selectOfrDataDetail.do?itmDiv=&survId=1003792)
+
+```bash
+python -m polihub plan --ids mois-foreign-residents unhcr-asylum-applications unhcr-population --spec studies/migration/study.json
+python -m polihub acquire --spec studies/migration/study.json
+python -m polihub validate --spec studies/migration/study.json
+python -m polihub prepare --engine r --spec studies/migration/study.json
+```
+
 ## PoliSciData 자료원 색인
 
 v8의 첫 화면에서 PoliSciData의 313개 항목을 원문 제목과 한국어 설명으로 찾을 수 있다. 원문에 실린 대표 주소는 309개이고 보조 링크는 31개다. 원문 ID가 다르면 같은 제목이나 같은 주소여도 각각 보존했다. 예를 들어 `Zenodo`로 검색하면 원문에 적힌 **Zenobo - Open Access Data Repository**가 열린다. [원문 목록](https://www.poliscidata.com/pages/statisticalDataCollections.php) · [제목·한국어 설명·주소 확인 기록](catalog/collections.json)
@@ -78,7 +102,7 @@ v8의 첫 화면에서 PoliSciData의 313개 항목을 원문 제목과 한국�
 
 원문에 실린 서로 다른 340개 주소에서 최초 HTTP 응답 또는 조회를 중단한 이유를 기록했다. 대표 주소 309개 중 정상 응답 224개, 이동 응답 17개, 접근 제한 29개, 자동 조회 제한 7개, 정책 미확인 27개, 대기시간으로 미조회 3개, 응답 오류 2개였다. 주소가 열려도 개별 마이크로데이터에 기관 등록이나 신청이 필요할 수 있다. 예테보리대의 두 원주소에는 별도로 확인한 QoG와 스웨덴 선거조사 배포 경로도 표시했다.
 
-연구 작업공간 카탈로그는 44개 자료로 구성되며 고정 파일 10개에 크기와 SHA-256을 기록했다. 이번에 검증한 미국 연방의원 명부(539명)와 OxCGRT 국가별 정책 파일(185개 국가·지역, 2020~2022년 202,760행)은 **자료 연결 → 검증한 직접 다운로드**로 찾을 수 있다. 한국(KOR)과 미국(USA)은 각각 1,096일이다. [미국 의원 명부와 변수 설명](https://github.com/unitedstates/congress-legislators) · [옥스퍼드대 배포판과 코드북](https://github.com/OxCGRT/covid-policy-dataset)
+v8 당시 연구 작업공간에는 자료 44종과 고정 파일 10개가 있었다. v8에서 검증한 미국 연방의원 명부(539명)와 OxCGRT 국가별 정책 파일(185개 국가·지역, 2020~2022년 202,760행)은 **자료 연결 → 검증한 직접 다운로드**로 찾을 수 있다. 한국(KOR)과 미국(USA)은 각각 1,096일이다. [미국 의원 명부와 변수 설명](https://github.com/unitedstates/congress-legislators) · [옥스퍼드대 배포판과 코드북](https://github.com/OxCGRT/covid-policy-dataset)
 
 ```bash
 python -m scripts.check_collections --compare catalog/collections.json --out /tmp/poliscidata.json

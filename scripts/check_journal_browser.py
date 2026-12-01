@@ -11,6 +11,52 @@ from urllib.parse import parse_qs, urlsplit
 from playwright.sync_api import expect, sync_playwright
 
 
+def check_korea(page):
+    section = page.locator(".korea-directory")
+    section.get_by_role("heading", name="한국 조사·통계").wait_for()
+    cards = section.locator(".korea-card")
+    total = cards.count()
+    assert total >= 23
+
+    def find(term):
+        section.get_by_role("searchbox").fill(term)
+        section.get_by_role("button", name="검색", exact=True).click()
+
+    find("행정 패널")
+    expect(cards).to_have_count(1)
+    cards.get_by_role("button", name="공무원 패널조사", exact=True).click()
+    modal = page.locator("#modal[open]")
+    expect(modal).to_contain_text("1,500명")
+    expect(modal).to_contain_text("패널 기초조사")
+    assert "kor_codebook_20110198" in modal.get_by_role("link", name="제1차 코드북").get_attribute("href")
+    modal.get_by_role("button", name="닫기").click()
+    find("노동패널")
+    expect(cards).to_have_count(1)
+    expect(cards).to_contain_text("1–27차")
+    find("이민자조사")
+    expect(cards).to_have_count(1)
+    expect(cards).to_contain_text("반복횡단면")
+    assert "survId=1003792" in cards.get_by_role("link", name="제공처·신청 안내").get_attribute("href")
+    section.get_by_role("link", name="조건 초기화").click()
+    expect(cards).to_have_count(total)
+    section.get_by_label("연구 분야").select_option("migration")
+    section.get_by_label("조사 설계", exact=True).select_option("panel")
+    expect(cards).to_have_count(1)
+    expect(cards).to_contain_text("다문화청소년패널조사")
+    section.get_by_role("link", name="조건 초기화").click()
+    expect(cards).to_have_count(total)
+    section.get_by_label("원자료 이용", exact=True).select_option("direct")
+    for i in ("unhcr-population", "unhcr-asylum-applications", "mois-foreign-residents"):
+        expect(section.locator(f'[data-study="{i}"]')).to_be_visible()
+    workbook = section.locator('[data-study="mois-foreign-residents"]')
+    workbook.get_by_role("button", name="원자료 다운로드").click()
+    fallback = page.locator("#modal[open]").get_by_role("link", name="공식 배포파일 열기")
+    assert fallback.get_attribute("href").startswith("https://www.mois.go.kr/cmm/fms/FileDown.do?")
+    page.locator("#modal[open]").get_by_role("button", name="닫기").click()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+    page.get_by_role("link", name="자료원 색인", exact=True).click()
+
+
 def check_directory(page):
     index = page.locator(".directory")
     index.get_by_role("heading", name="정치학 자료원 색인").wait_for()
@@ -83,6 +129,7 @@ def check(browser, url, mobile):
     context.route("https://**/*", lambda route: route.abort())
     page.goto(url)
     context.set_offline(True)
+    check_korea(page)
     check_directory(page)
     page.get_by_role("heading", name="저널·방법론 색인").wait_for()
     legend = page.get_by_label("방법별 막대 범례")
@@ -236,7 +283,7 @@ if __name__ == "__main__":
         for mobile in (False, True):
             check(browser, url, mobile)
             print(
-                f"{'모바일' if mobile else '데스크톱'} Chrome에서 자료원 원문 제목·필터·배포판·CSV/JSON, 관심 저널·초록·범례·방법 그래프·원문 확인",
+                f"{'모바일' if mobile else '데스크톱'} Chrome에서 한국 조사·통계 검색·설계·원자료와 설문지, 자료원 CSV/JSON, 저널·초록·범례·방법 그래프·원문 확인",
                 flush=True,
             )
         browser.close()

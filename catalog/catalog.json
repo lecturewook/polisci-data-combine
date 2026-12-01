@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "categories": {
     "election": "선거·정당·투표",
     "attitudes": "정치태도·참여·신뢰",
@@ -17,7 +17,8 @@
     "event": "사건자료",
     "text": "텍스트자료",
     "mixed": "혼합·기타 설계",
-    "single_cross": "단일 횡단면"
+    "single_cross": "단일 횡단면",
+    "panel_baseline": "패널 기초조사 · 첫 차수 확인"
   },
   "regions": {
     "KR": "한국",
@@ -40,7 +41,8 @@
     "한국행정연구원": {
       "name": "한국행정연구원",
       "source_urls": [
-        "https://sky.kipa.re.kr/"
+        "https://sky.kipa.re.kr/",
+        "https://sky.kipa.re.kr/library/10220/contents/7139629"
       ]
     },
     "서울대학교 통일평화연구원": {
@@ -95,7 +97,9 @@
     "행정안전부": {
       "name": "행정안전부",
       "source_urls": [
-        "https://www.lofin365.go.kr/"
+        "https://www.lofin365.go.kr/",
+        "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+        "https://www.data.go.kr/data/3033254/fileData.do"
       ]
     },
     "공공기관 경영정보 공개시스템": {
@@ -254,6 +258,64 @@
       "source_urls": [
         "https://github.com/OxCGRT/covid-policy-dataset"
       ]
+    },
+    "국가데이터처·법무부": {
+      "name": "국가데이터처·법무부",
+      "source_urls": [
+        "https://mdis.mods.go.kr/ofrData/selectOfrDataDetail.do?itmDiv=&survId=1003792"
+      ]
+    },
+    "여성가족부(2024년 조사)": {
+      "name": "여성가족부(2024년 조사)",
+      "source_urls": [
+        "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=705039&mid=plc503",
+        "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=705033&mid=plc503"
+      ]
+    },
+    "한국청소년정책연구원": {
+      "name": "한국청소년정책연구원",
+      "source_urls": [
+        "https://www.nypi.re.kr/archive/board/view?linkId=1205&menuId=MENU00217",
+        "https://www.nypi.re.kr/archive/board/view?linkId=1201&menuId=MENU00217"
+      ]
+    },
+    "한국여성정책연구원": {
+      "name": "한국여성정책연구원",
+      "source_urls": [
+        "https://gsis.kwdi.re.kr/klowf/portal/klowfIntroPage.do"
+      ]
+    },
+    "한국고용정보원": {
+      "name": "한국고용정보원",
+      "source_urls": [
+        "https://www.keis.or.kr/keis/ko/conts/132/web.do",
+        "https://statistics.keis.or.kr/keis/ko/conts/128/web.do"
+      ]
+    },
+    "한국직업능력연구원": {
+      "name": "한국직업능력연구원",
+      "source_urls": [
+        "https://www.krivet.re.kr/kor/sub.do?menuSn=17"
+      ]
+    },
+    "한국보건사회연구원·국민건강보험공단": {
+      "name": "한국보건사회연구원·국민건강보험공단",
+      "source_urls": [
+        "https://www.khp.re.kr:444/"
+      ]
+    },
+    "법무부": {
+      "name": "법무부",
+      "source_urls": [
+        "https://www.data.go.kr/data/15100018/fileData.do"
+      ]
+    },
+    "UNHCR": {
+      "name": "UNHCR",
+      "source_urls": [
+        "https://populationstatistics.github.io/refugees/reference/asylum_applications.html",
+        "https://populationstatistics.github.io/refugees/reference/population.html"
+      ]
     }
   },
   "datasets": {
@@ -320,7 +382,9 @@
       "id": "kipa-officials",
       "name": "공직생활실태조사",
       "aliases": [
-        "KIPA"
+        "KIPA",
+        "공무원 실태조사",
+        "공직생활에 대한 인식조사"
       ],
       "category": "public",
       "topics": [
@@ -336,13 +400,20 @@
       "political_use": "조직관리와 공공봉사동기의 관계를 검토할 수 있다",
       "producer": "한국행정연구원",
       "distributor": "한국행정연구원",
-      "source_url": "https://sky.kipa.re.kr/",
+      "source_url": "https://sky.kipa.re.kr/library/10110/contents/7529804",
       "project_regions": [
         "KR"
       ],
       "scope": "national",
-      "caution": "조사차수와 기관 표집틀을 확인한다.",
-      "default_release": "kipa-officials-release"
+      "caution": "2011년 공무원 패널조사에서 출발해 조사명과 표본이 바뀌었다. 연도별 비교에는 표본틀·측정 문항을 대조한다.",
+      "default_release": "kipa-officials-release",
+      "research_fields": [
+        "government",
+        "labor"
+      ],
+      "related_datasets": [
+        "kipa-panel-2011"
+      ]
     },
     "kipa-citizen": {
       "id": "kipa-citizen",
@@ -541,7 +612,9 @@
       "id": "nastab",
       "name": "재정패널조사",
       "aliases": [
-        "NaSTaB"
+        "NaSTaB",
+        "재정패널",
+        "National Survey of Tax and Benefit"
       ],
       "category": "policy",
       "topics": [
@@ -563,13 +636,18 @@
       ],
       "scope": "national",
       "caution": "소득 귀속연도와 조사시점을 분리하고 인식 문항의 차수를 확인한다.",
-      "default_release": "nastab-release"
+      "default_release": "nastab-release",
+      "research_fields": [
+        "tax",
+        "family"
+      ]
     },
     "koweps": {
       "id": "koweps",
       "name": "한국복지패널 복지인식 부가조사",
       "aliases": [
-        "KOWEPS"
+        "KOWEPS",
+        "복지인식 부가조사"
       ],
       "category": "policy",
       "topics": [
@@ -591,13 +669,22 @@
       ],
       "scope": "national",
       "caution": "부가조사 차수·응답대상·가중치와 가구 분리를 확인한다.",
-      "default_release": "koweps-release"
+      "default_release": "koweps-release",
+      "research_fields": [
+        "family",
+        "tax"
+      ],
+      "related_datasets": [
+        "koweps-main"
+      ]
     },
     "klips": {
       "id": "klips",
       "name": "한국노동패널조사",
       "aliases": [
-        "KLIPS"
+        "KLIPS",
+        "노동패널",
+        "Korean Labor and Income Panel Study"
       ],
       "category": "policy",
       "topics": [
@@ -613,19 +700,25 @@
       "political_use": "고용정책 노출과 노동시장 성과를 정의한 연구에 활용할 수 있다",
       "producer": "한국노동연구원",
       "distributor": "한국노동연구원",
-      "source_url": "https://www.kli.re.kr/klips/",
+      "source_url": "https://www.kli.re.kr/board.es?act=view&bid=0016&list_no=147529&mid=a40104000000",
       "project_regions": [
         "KR"
       ],
       "scope": "national",
       "caution": "정치태도 변수를 전제하지 않는다. 표본보충과 조사 시점에 주의한다.",
-      "default_release": "klips-release"
+      "default_release": "klips-release",
+      "research_fields": [
+        "labor",
+        "family"
+      ]
     },
     "wps": {
       "id": "wps",
       "name": "사업체패널조사",
       "aliases": [
-        "WPS"
+        "WPS",
+        "Workplace Panel Survey",
+        "사업체패널"
       ],
       "category": "policy",
       "topics": [
@@ -641,18 +734,25 @@
       "political_use": "사업장 수준의 노조 대표성과 노동정책 효과를 연구할 수 있다",
       "producer": "한국노동연구원",
       "distributor": "한국노동연구원",
-      "source_url": "https://www.kli.re.kr/wps/",
+      "source_url": "https://www.kli.re.kr/board.es?act=view&bid=0032&list_no=148136&mid=a60104000000",
       "project_regions": [
         "KR"
       ],
       "scope": "national",
       "caution": "사업체가 관측단위다. 개인의 정치태도로 해석할 수 없다.",
-      "default_release": "wps-release"
+      "default_release": "wps-release",
+      "research_fields": [
+        "labor",
+        "government"
+      ]
     },
     "lofin": {
       "id": "lofin",
       "name": "지방재정365 지방자치단체 결산",
-      "aliases": [],
+      "aliases": [
+        "지방재정",
+        "지방결산"
+      ],
       "category": "policy",
       "topics": [
         "지방재정",
@@ -673,7 +773,12 @@
       ],
       "scope": "national",
       "caution": "예산·결산, 일반·특별회계, 지역 경계 변경을 구분한다.",
-      "default_release": "lofin-release"
+      "default_release": "lofin-release",
+      "research_fields": [
+        "tax",
+        "government",
+        "population"
+      ]
     },
     "alio": {
       "id": "alio",
@@ -1541,6 +1646,608 @@
       "scope": "international",
       "caution": "정책 강도는 정부 조치의 지표다. 정책 효과를 추정하려면 별도의 비교 설계와 결과변수가 필요하다. 개별 지표의 결측은 코드북을 확인한다.",
       "default_release": "oxcgrt-national-release"
+    },
+    "kipa-panel-2011": {
+      "id": "kipa-panel-2011",
+      "name": "공무원 패널조사",
+      "aliases": [
+        "행정패널",
+        "공무원패널",
+        "2011년도 제1차 공무원 패널조사"
+      ],
+      "category": "public",
+      "topics": [
+        "행정·공직",
+        "노동·고용"
+      ],
+      "design": "panel_baseline",
+      "unit": "공무원 개인",
+      "individual_panel": false,
+      "population": "전국 국가직·지방직 공무원 1,500명",
+      "summary": "2011년 9월 공무원이 자신의 직무와 공직생활에 대해 응답했다. 기초조사 설문지와 원자료가 함께 등록돼 있다.",
+      "political_use": "중앙·지방 공무원의 근무 경험과 조직 인식을 비교할 수 있다.",
+      "producer": "한국행정연구원",
+      "distributor": "한국행정연구원",
+      "source_url": "https://sky.kipa.re.kr/library/10220/contents/7139629",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "2012년 공직생활에 대한 인식조사, 2017년 공직생활실태조사로 명칭이 바뀌었다. 후속 공표자료에서 2011년 개인을 연결할 식별자는 확인되지 않았다.",
+      "default_release": "kipa-panel-2011-release",
+      "research_fields": [
+        "government",
+        "labor"
+      ],
+      "related_datasets": [
+        "kipa-officials"
+      ]
+    },
+    "iscl": {
+      "id": "iscl",
+      "name": "이민자체류실태및고용조사",
+      "aliases": [
+        "이민자조사",
+        "이민자 체류실태 및 고용조사",
+        "Survey on Immigrants’ Living Conditions and Labour Force"
+      ],
+      "category": "policy",
+      "topics": [
+        "이민·다문화·난민",
+        "노동·고용",
+        "인구·지역"
+      ],
+      "design": "cross",
+      "unit": "개인",
+      "individual_panel": false,
+      "population": "국내 상주 15세 이상 외국인과 최근 귀화허가자",
+      "summary": "체류자격, 취업, 직업, 소득 등 이민자의 한국 생활과 노동시장 참여를 조사한다.",
+      "political_use": "체류자격별 고용 격차와 이민정책의 대상 인구를 살펴볼 수 있다.",
+      "producer": "국가데이터처·법무부",
+      "distributor": "국가데이터처·법무부",
+      "source_url": "https://mdis.mods.go.kr/ofrData/selectOfrDataDetail.do?itmDiv=&survId=1003792",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "해마다 표본·조사대상 범위와 가중치를 확인한다. 개인 단위로 연도를 잇는 식별자를 전제하지 않는다.",
+      "default_release": "iscl-release",
+      "research_fields": [
+        "migration",
+        "labor",
+        "population"
+      ]
+    },
+    "multicultural-families": {
+      "id": "multicultural-families",
+      "name": "전국다문화가족실태조사",
+      "aliases": [
+        "다문화가족실태조사",
+        "National Survey of Multicultural Families"
+      ],
+      "category": "policy",
+      "topics": [
+        "이민·다문화·난민",
+        "가족·복지·보건",
+        "교육·청년"
+      ],
+      "design": "cross",
+      "unit": "다문화가구·가구원",
+      "individual_panel": false,
+      "population": "다문화가구, 결혼이민자·귀화자, 배우자와 자녀 등 조사표별 대상",
+      "summary": "가족생활과 경제활동, 자녀 양육·교육, 지원 서비스 경험을 조사한다.",
+      "political_use": "가족정책의 수혜 경험과 출신 배경별 생활 여건을 비교할 수 있다.",
+      "producer": "여성가족부(2024년 조사)",
+      "distributor": "여성가족부(2024년 조사)",
+      "source_url": "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=705039&mid=plc503",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "조사표마다 대상과 가중치가 다르다. 전체 이민자를 대표하는 표본으로 확대하지 않는다.",
+      "default_release": "multicultural-families-release",
+      "research_fields": [
+        "migration",
+        "family",
+        "education"
+      ]
+    },
+    "multicultural-attitudes": {
+      "id": "multicultural-attitudes",
+      "name": "국민다문화수용성조사",
+      "aliases": [
+        "다문화수용성",
+        "다문화 수용성"
+      ],
+      "category": "attitudes",
+      "topics": [
+        "이민·다문화·난민",
+        "교육·청년"
+      ],
+      "design": "cross",
+      "unit": "개인",
+      "individual_panel": false,
+      "population": "전국 성인과 중·고등학생",
+      "summary": "성인과 청소년이 문화적 다양성·다문화 관계를 어떻게 인식하는지 조사한다.",
+      "political_use": "다문화 수용 태도와 접촉 경험의 관계를 살펴볼 수 있다.",
+      "producer": "여성가족부(2024년 조사)",
+      "distributor": "여성가족부(2024년 조사)",
+      "source_url": "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=705033&mid=plc503",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "성인·청소년의 표본틀과 문항이 다르므로 같은 척도인지 확인한 뒤 비교한다.",
+      "default_release": "multicultural-attitudes-release",
+      "research_fields": [
+        "migration",
+        "education"
+      ]
+    },
+    "maps": {
+      "id": "maps",
+      "name": "다문화청소년패널조사",
+      "aliases": [
+        "MAPS",
+        "Multicultural Adolescents Panel Study",
+        "다문화청소년패널"
+      ],
+      "category": "policy",
+      "topics": [
+        "이민·다문화·난민",
+        "가족·복지·보건",
+        "교육·청년"
+      ],
+      "design": "panel",
+      "unit": "청소년·보호자",
+      "individual_panel": true,
+      "population": "다문화가정 청소년과 보호자, 표집 시점이 다른 두 코호트",
+      "summary": "같은 청소년을 추적해 학교생활, 사회 적응, 가족 관계가 어떻게 변하는지 살펴본다.",
+      "political_use": "다문화 청소년의 교육·정착 경험이 성장 과정에서 어떻게 달라지는지 분석할 수 있다.",
+      "producer": "한국청소년정책연구원",
+      "distributor": "한국청소년정책연구원",
+      "source_url": "https://www.nypi.re.kr/archive/board/view?linkId=1205&menuId=MENU00217",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "1기의 2021·2023년은 패널 유지조사로 공개 목록에서 빠진다. 기수별 표집 기준과 차수 번호를 따로 확인한다.",
+      "default_release": "maps-release",
+      "research_fields": [
+        "migration",
+        "family",
+        "education"
+      ]
+    },
+    "koweps-main": {
+      "id": "koweps-main",
+      "name": "한국복지패널조사",
+      "aliases": [
+        "Korea Welfare Panel Study",
+        "KoWePS",
+        "한국복지패널 본조사",
+        "복지패널"
+      ],
+      "category": "policy",
+      "topics": [
+        "가족·복지·보건",
+        "조세·재정",
+        "노동·고용"
+      ],
+      "design": "panel",
+      "unit": "가구·개인",
+      "individual_panel": true,
+      "population": "전국 일반가구와 가구원 · 저소득 가구 과대표집",
+      "summary": "소득, 가구 구성, 사회보장급여와 경제활동을 같은 가구와 가구원에게 반복 조사한다.",
+      "political_use": "수급 전후의 소득과 생활 변화, 지역별 사회보장 접근을 탐색할 수 있다.",
+      "producer": "한국보건사회연구원·서울대학교",
+      "distributor": "한국보건사회연구원·서울대학교",
+      "source_url": "https://www.koweps.re.kr/",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "본조사와 복지인식 부가조사는 수록 차수와 응답자가 다르다. 횡단·종단 가중치, 분가 가구를 확인한다.",
+      "default_release": "koweps-main-release",
+      "research_fields": [
+        "family",
+        "tax",
+        "labor"
+      ],
+      "related_datasets": [
+        "koweps"
+      ]
+    },
+    "klowf": {
+      "id": "klowf",
+      "name": "여성가족패널조사",
+      "aliases": [
+        "KLoWF",
+        "Korean Longitudinal Survey of Women & Families",
+        "여성가족패널"
+      ],
+      "category": "policy",
+      "topics": [
+        "가족·복지·보건",
+        "노동·고용",
+        "인구·지역"
+      ],
+      "design": "panel",
+      "unit": "여성 개인·가구",
+      "individual_panel": true,
+      "population": "조사에 참여한 여성과 그 가구",
+      "summary": "같은 여성의 경제활동, 혼인·출산, 돌봄과 경력 변화를 추적한다.",
+      "political_use": "일·가족 양립 정책과 노동시장 이행을 생애사건의 순서에 맞춰 분석할 수 있다.",
+      "producer": "한국여성정책연구원",
+      "distributor": "한국여성정책연구원",
+      "source_url": "https://gsis.kwdi.re.kr/klowf/portal/klowfIntroPage.do",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "조사대상 연령과 추가표본, 유배우자·취업자에게만 묻는 문항을 차수별로 확인한다.",
+      "default_release": "klowf-release",
+      "research_fields": [
+        "family",
+        "labor",
+        "population"
+      ]
+    },
+    "klosa": {
+      "id": "klosa",
+      "name": "고령화연구패널조사",
+      "aliases": [
+        "KLoSA",
+        "Korean Longitudinal Study of Ageing",
+        "고령화패널"
+      ],
+      "category": "policy",
+      "topics": [
+        "인구·지역",
+        "노동·고용",
+        "가족·복지·보건"
+      ],
+      "design": "panel",
+      "unit": "개인·가구",
+      "individual_panel": true,
+      "population": "2006년 첫 조사 때 제주도를 제외한 일반가구의 만 45세 이상 인구",
+      "summary": "고령층의 고용, 은퇴, 연금과 건강·가족 상황을 추적한다.",
+      "political_use": "은퇴와 연금 수급이 노동 공급·가구 생활과 어떻게 연결되는지 연구할 수 있다.",
+      "producer": "한국고용정보원",
+      "distributor": "한국고용정보원",
+      "source_url": "https://www.keis.or.kr/keis/ko/conts/132/web.do",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "격년 기본조사와 별도 특별조사의 시점을 구분한다. 첫 조사 연령을 후속 표본 전체에 적용하지 않는다.",
+      "default_release": "klosa-release",
+      "research_fields": [
+        "population",
+        "labor",
+        "family"
+      ]
+    },
+    "yp2021": {
+      "id": "yp2021",
+      "name": "청년패널2021",
+      "aliases": [
+        "YP2021",
+        "Youth Panel 2021",
+        "청년패널조사"
+      ],
+      "category": "policy",
+      "topics": [
+        "노동·고용",
+        "교육·청년"
+      ],
+      "design": "panel",
+      "unit": "청년 개인",
+      "individual_panel": true,
+      "population": "2021년 기준 만 19–28세 청년",
+      "summary": "교육·훈련, 일자리 탐색과 취업 이행을 같은 청년에게 반복 조사한다.",
+      "political_use": "청년고용 지원과 노동시장 진입의 시점·경로를 살펴볼 수 있다.",
+      "producer": "한국고용정보원",
+      "distributor": "한국고용정보원",
+      "source_url": "https://statistics.keis.or.kr/keis/ko/conts/128/web.do",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "YP2001·YP2007·YP2021은 별도 코호트다. 서로 다른 패널의 개인 번호는 연결할 수 없다.",
+      "default_release": "yp2021-release",
+      "research_fields": [
+        "labor",
+        "education"
+      ]
+    },
+    "keep2": {
+      "id": "keep2",
+      "name": "한국교육고용패널조사Ⅱ",
+      "aliases": [
+        "KEEPⅡ",
+        "KEEP II",
+        "Korean Education & Employment Panel",
+        "교육고용패널",
+        "Korean Education and Employment PanelⅡ"
+      ],
+      "category": "policy",
+      "topics": [
+        "교육·청년",
+        "노동·고용"
+      ],
+      "design": "panel",
+      "unit": "개인",
+      "individual_panel": true,
+      "population": "2016년 전국 고등학교 2학년 표본 10,558명에서 출발한 코호트",
+      "summary": "졸업 전후의 교육과 진학, 구직·일자리 경험을 추적한다.",
+      "political_use": "교육 경로와 직업훈련이 취업 기회와 함께 어떻게 변하는지 살펴볼 수 있다.",
+      "producer": "한국직업능력연구원",
+      "distributor": "한국직업능력연구원",
+      "source_url": "https://www.krivet.re.kr/kor/sub.do?menuSn=17",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "1차는 2016년, 2차는 2018년이다. 차수 차이를 곧바로 경과 연수로 바꾸지 않는다.",
+      "default_release": "keep2-release",
+      "research_fields": [
+        "education",
+        "labor"
+      ]
+    },
+    "kcyps2018": {
+      "id": "kcyps2018",
+      "name": "한국아동·청소년패널조사 2018",
+      "aliases": [
+        "KCYPS 2018",
+        "Korean Children and Youth Panel Survey",
+        "아동청소년패널"
+      ],
+      "category": "policy",
+      "topics": [
+        "교육·청년",
+        "가족·복지·보건"
+      ],
+      "design": "panel",
+      "unit": "아동·청소년·보호자",
+      "individual_panel": true,
+      "population": "2018년 당시 초등학교 4학년과 중학교 1학년, 보호자",
+      "summary": "서로 다른 두 학년 코호트를 추적해 가정, 학교, 또래 관계의 변화를 살펴본다.",
+      "political_use": "학교 및 청소년 정책이 적용되는 발달 시기와 집단을 구분할 수 있다.",
+      "producer": "한국청소년정책연구원",
+      "distributor": "한국청소년정책연구원",
+      "source_url": "https://www.nypi.re.kr/archive/board/view?linkId=1201&menuId=MENU00217",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "두 코호트의 같은 차수는 서로 다른 나이를 가리킨다. 보호자·학생 응답을 구분한다.",
+      "default_release": "kcyps2018-release",
+      "research_fields": [
+        "education",
+        "family"
+      ]
+    },
+    "khp2": {
+      "id": "khp2",
+      "name": "한국의료패널조사",
+      "aliases": [
+        "한국의료패널 2기",
+        "Korea Health Panel Survey",
+        "KHP"
+      ],
+      "category": "policy",
+      "topics": [
+        "가족·복지·보건",
+        "조세·재정",
+        "인구·지역"
+      ],
+      "design": "panel",
+      "unit": "가구·개인",
+      "individual_panel": true,
+      "population": "제2기 표본 가구와 가구원",
+      "summary": "의료이용, 의료비 지출과 건강 관련 특성을 가구·개인별로 추적한다.",
+      "political_use": "본인부담 정책과 가구 의료비 부담의 관계를 분석할 수 있다.",
+      "producer": "한국보건사회연구원·국민건강보험공단",
+      "distributor": "한국보건사회연구원·국민건강보험공단",
+      "source_url": "https://www.khp.re.kr:444/",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "1기와 2기의 표본이 다르다. 가구 의료비와 개인 진료 건, 조사연도와 대상 기간을 구분한다.",
+      "default_release": "khp2-release",
+      "research_fields": [
+        "family",
+        "tax",
+        "population"
+      ]
+    },
+    "mois-foreign-residents": {
+      "id": "mois-foreign-residents",
+      "name": "지방자치단체 외국인주민 현황",
+      "aliases": [
+        "외국인주민현황",
+        "지역별 외국인주민",
+        "행정안전부 외국인주민 통계"
+      ],
+      "category": "public",
+      "topics": [
+        "이민·다문화·난민",
+        "인구·지역",
+        "행정·공직"
+      ],
+      "design": "series",
+      "unit": "지역별 집계",
+      "individual_panel": false,
+      "population": "2025년 11월 1일 기준 전국과 각 지방자치단체의 외국인주민",
+      "summary": "국적 보유 여부와 유형별 외국인주민을 지역별로 집계한다. 원본에는 시도와 시군구·읍면동 등 30개 시트가 있다.",
+      "political_use": "이주민 정주 지역과 지방정부 서비스 수요를 파악하는 데 쓸 수 있다.",
+      "producer": "행정안전부",
+      "distributor": "행정안전부",
+      "source_url": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "외국인주민에는 한국 국적 취득자와 외국인주민 자녀도 포함된다. 전국 합계와 17개 시도의 값을 중복 합산하지 않는다. 읍면동 표의 별표는 비공개 값이다.",
+      "default_release": "mois-foreign-residents-release",
+      "research_fields": [
+        "migration",
+        "population",
+        "government"
+      ]
+    },
+    "resident-change": {
+      "id": "resident-change",
+      "name": "행정안전부_지역별(행정동) 성별 주민등록 인구증감",
+      "aliases": [
+        "주민등록인구",
+        "행정동 인구증감"
+      ],
+      "category": "public",
+      "topics": [
+        "인구·지역",
+        "행정·공직"
+      ],
+      "design": "series",
+      "unit": "행정동·성별·월",
+      "individual_panel": false,
+      "population": "주민등록 인구(외국인 제외)",
+      "summary": "행정동별 주민등록 인구의 성별 증감을 월별로 제공한다.",
+      "political_use": "인구감소 지역의 지방행정 수요와 인구 분모 변화를 확인할 수 있다.",
+      "producer": "행정안전부",
+      "distributor": "행정안전부",
+      "source_url": "https://www.data.go.kr/data/3033254/fileData.do",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "주민등록 인구에는 외국인이 포함되지 않는다. 행정동 통폐합을 확인한 뒤 전후를 비교한다.",
+      "default_release": "resident-change-release",
+      "research_fields": [
+        "population",
+        "government"
+      ]
+    },
+    "registered-foreigners": {
+      "id": "registered-foreigners",
+      "name": "법무부_26(장기체류외국인_등록) 월별 등록외국인 현황",
+      "aliases": [
+        "등록외국인 수",
+        "등록외국인현황"
+      ],
+      "category": "public",
+      "topics": [
+        "이민·다문화·난민",
+        "인구·지역"
+      ],
+      "design": "series",
+      "unit": "전국·월",
+      "individual_panel": false,
+      "population": "해당 월 등록외국인",
+      "summary": "등록외국인 수를 연·월 단위로 제공한다.",
+      "political_use": "등록체류 규모의 월별 추세와 체류정책 시점을 비교할 수 있다.",
+      "producer": "법무부",
+      "distributor": "법무부",
+      "source_url": "https://www.data.go.kr/data/15100018/fileData.do",
+      "project_regions": [
+        "KR"
+      ],
+      "scope": "national",
+      "caution": "기준 시점에 등록된 인원이다. 입국 횟수, 난민신청 건수, 행정안전부 외국인주민 수와 모집단이 다르다.",
+      "default_release": "registered-foreigners-release",
+      "research_fields": [
+        "migration",
+        "population"
+      ]
+    },
+    "unhcr-asylum-applications": {
+      "id": "unhcr-asylum-applications",
+      "name": "Asylum Applications",
+      "aliases": [
+        "UNHCR",
+        "Refugee Data Finder",
+        "난민신청 통계"
+      ],
+      "category": "world",
+      "topics": [
+        "이민·다문화·난민",
+        "인구·지역"
+      ],
+      "design": "admin",
+      "unit": "출신국·비호국·기간·신청 유형",
+      "individual_panel": false,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "summary": "출신국과 신청국별 난민신청을 연도·심사 단계·접수기관별로 집계한다.",
+      "political_use": "한국과 미국에서 신청의 구성과 심사제도 변화 전후의 기록을 비교할 수 있다.",
+      "producer": "UNHCR",
+      "distributor": "UNHCR",
+      "source_url": "https://populationstatistics.github.io/refugees/reference/asylum_applications.html",
+      "project_regions": [
+        "KR",
+        "JP",
+        "CN",
+        "EA",
+        "US",
+        "GB",
+        "WE",
+        "INT"
+      ],
+      "scope": "international",
+      "caution": "신청·재신청·항소를 구분한다. app_pc는 사람과 사건 단위를 구별하며 미국 수치에 사건 단위가 섞인다. 2026년은 상반기 자료다.",
+      "default_release": "unhcr-asylum-applications-release",
+      "research_fields": [
+        "migration",
+        "population"
+      ],
+      "related_datasets": [
+        "unhcr-population"
+      ]
+    },
+    "unhcr-population": {
+      "id": "unhcr-population",
+      "name": "Population figures",
+      "aliases": [
+        "UNHCR",
+        "Refugee Data Finder",
+        "난민 인구 통계"
+      ],
+      "category": "world",
+      "topics": [
+        "이민·다문화·난민",
+        "인구·지역"
+      ],
+      "design": "admin",
+      "unit": "출신국·비호국·기간",
+      "individual_panel": false,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "summary": "출신국과 비호국별 난민, 비호신청자, 국내실향민 등 인구 유형을 기준 시점별로 제공한다.",
+      "political_use": "한국·미국을 비호국으로 정해 난민과 심사 대기 인구의 변화를 비교할 수 있다.",
+      "producer": "UNHCR",
+      "distributor": "UNHCR",
+      "source_url": "https://populationstatistics.github.io/refugees/reference/population.html",
+      "project_regions": [
+        "KR",
+        "JP",
+        "CN",
+        "EA",
+        "US",
+        "GB",
+        "WE",
+        "INT"
+      ],
+      "scope": "international",
+      "caution": "2025년까지의 연말 수치와 2026년 상반기 기준 수치를 구분한다. 반환 인구 등 흐름 지표와 시점별 인구를 합산하지 않는다.",
+      "default_release": "unhcr-population-release",
+      "research_fields": [
+        "migration",
+        "population"
+      ],
+      "related_datasets": [
+        "unhcr-asylum-applications"
+      ]
     }
   },
   "releases": {
@@ -1623,7 +2330,7 @@
       "dataset": "kipa-officials",
       "version": null,
       "release_date": null,
-      "waves": null,
+      "waves": "2024 조사 보고서 · 2025 조사 보고서 별도 제공",
       "years": null,
       "countries": {},
       "regions": [
@@ -1632,7 +2339,9 @@
       "geography_basis": "단일 국가 조사대상. 배포판 수록기간 별도 확인",
       "files": [],
       "formats": [],
-      "languages": [],
+      "languages": [
+        "ko"
+      ],
       "encoding": null,
       "keys": [],
       "time_key": null,
@@ -1643,17 +2352,42 @@
       "mode": null,
       "access": "review",
       "authentication": null,
-      "access_note": "해당 배포판의 신청·로그인·약관을 배포처에서 확인한 뒤 파일을 등록한다.",
+      "access_note": "한국행정연구원 통계DB에서 조사와 차수를 선택한다. 연도별 공직생활 지표를 비교할 수 있다.",
       "terms": null,
       "citation": null,
-      "documentation": [],
-      "evidence": [
-        "https://sky.kipa.re.kr/"
+      "documentation": [
+        {
+          "title": "2024년 조사 보고서",
+          "url": "https://sky.kipa.re.kr/library/10110/contents/7529804",
+          "kind": "guide"
+        },
+        {
+          "title": "2025년 조사 보고서",
+          "url": "https://sky.kipa.re.kr/library/10110/contents/7711767",
+          "kind": "guide"
+        },
+        {
+          "title": "한국행정연구원 통계DB",
+          "url": "https://www.kipa.re.kr/html/kor/stt/stat/statDbTab",
+          "kind": "guide"
+        },
+        {
+          "kind": "guide",
+          "title": "국가통계 품질진단 · 조사명과 표본 변경 연혁",
+          "url": "https://mods.go.kr/boardDownload.es?bid=67&list_no=442655&seq=1#page=11"
+        }
       ],
-      "verification": "release_unconfirmed",
-      "checked": "2026-11-18",
+      "evidence": [
+        "https://sky.kipa.re.kr/library/10110/contents/7529804",
+        "https://sky.kipa.re.kr/library/10110/contents/7711767",
+        "https://www.kipa.re.kr/html/kor/stt/stat/statDbTab",
+        "https://mods.go.kr/boardDownload.es?bid=67&list_no=442655&seq=1#page=11"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
       "download_stage": 0,
-      "analysis_status": "not_run"
+      "analysis_status": "not_run",
+      "access_url": "https://www.kipa.re.kr/html/kor/stt/stat/statDbTab"
     },
     "kipa-citizen-release": {
       "id": "kipa-citizen-release",
@@ -1919,7 +2653,7 @@
       "dataset": "nastab",
       "version": null,
       "release_date": null,
-      "waves": null,
+      "waves": "2008년 시작 · 1–18차 자료 구축, 학술대회용 베타판 제공 확인",
       "years": null,
       "countries": {},
       "regions": [
@@ -1928,7 +2662,9 @@
       "geography_basis": "단일 국가 조사대상. 배포판 수록기간 별도 확인",
       "files": [],
       "formats": [],
-      "languages": [],
+      "languages": [
+        "ko"
+      ],
       "encoding": null,
       "keys": [],
       "time_key": null,
@@ -1937,17 +2673,41 @@
       "strata": null,
       "cluster": null,
       "mode": null,
-      "access": "review",
+      "access": "application",
       "authentication": null,
-      "access_note": "해당 배포판의 신청·로그인·약관을 배포처에서 확인한 뒤 파일을 등록한다.",
+      "access_note": "재정패널 자료실에서 연구 이용 정보를 제출하고 제공 차수와 코드북을 확인한다. 연구원은 2026년 학술대회 심사를 거친 참가자에게 1–18차 자료를 제공했다. 일반 공개 파일의 최신 판본은 별도 확인이 필요하다.",
       "terms": null,
       "citation": null,
-      "documentation": [],
-      "evidence": [
-        "https://www.kipf.re.kr/panel/"
+      "documentation": [
+        {
+          "title": "재정패널 자료실",
+          "url": "https://www.kipf.re.kr/panel/",
+          "kind": "guide"
+        },
+        {
+          "title": "조사 품질보고서 · 자료 제공 절차",
+          "url": "https://mods.go.kr/boardDownload.es?bid=12030&list_no=358275&seq=7",
+          "kind": "guide"
+        },
+        {
+          "title": "연구원 발간 2026년 재정패널 소식지",
+          "url": "https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018643&otpSeq=0",
+          "kind": "guide"
+        },
+        {
+          "title": "한국조세재정연구원 1–18차 자료·학술대회 신청 안내",
+          "url": "https://kuirle.korea.ac.kr/ko/news/notice.do?articleNo=800065&attachNo=306916&mode=download&totalBoardNo=&totalNoticeYn=N#page=1",
+          "kind": "guide"
+        }
       ],
-      "verification": "release_unconfirmed",
-      "checked": "2026-11-18",
+      "evidence": [
+        "https://www.kipf.re.kr/panel/",
+        "https://mods.go.kr/boardDownload.es?bid=12030&list_no=358275&seq=7",
+        "https://www.nkis.re.kr/subject_view1.do?otpId=OTP_0000000000018643&otpSeq=0",
+        "https://kuirle.korea.ac.kr/ko/news/notice.do?articleNo=800065&attachNo=306916&mode=download&totalBoardNo=&totalNoticeYn=N#page=1"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
       "download_stage": 0,
       "analysis_status": "not_run"
     },
@@ -1956,8 +2716,11 @@
       "dataset": "koweps",
       "version": null,
       "release_date": null,
-      "waves": null,
-      "years": null,
+      "waves": "2·5·8·11·14·17차 공개자료 · 20차(2025년) 조사 보고",
+      "years": [
+        2007,
+        2025
+      ],
       "countries": {},
       "regions": [
         "KR"
@@ -1965,7 +2728,9 @@
       "geography_basis": "단일 국가 조사대상. 배포판 수록기간 별도 확인",
       "files": [],
       "formats": [],
-      "languages": [],
+      "languages": [
+        "ko"
+      ],
       "encoding": null,
       "keys": [],
       "time_key": null,
@@ -1976,33 +2741,61 @@
       "mode": null,
       "access": "review",
       "authentication": null,
-      "access_note": "해당 배포판의 신청·로그인·약관을 배포처에서 확인한 뒤 파일을 등록한다.",
+      "access_note": "복지패널 자료실의 가구원용 복지인식 부가조사와 해당 차수 가중치를 사용한다. 사용자 지침서에서 차수별 파일 구성을 확인할 수 있다.",
       "terms": null,
       "citation": null,
-      "documentation": [],
-      "evidence": [
-        "https://www.koweps.re.kr/"
+      "documentation": [
+        {
+          "kind": "codebook",
+          "title": "사용자 지침서 · 본조사와 부가조사의 파일 구성",
+          "url": "https://repository.kihasa.re.kr/bitstream/201002/45366/1/p20240418-01.pdf#page=33"
+        },
+        {
+          "kind": "questionnaire",
+          "title": "제20차 보고서 · 복지인식 부가조사와 조사표",
+          "url": "https://www.kihasa.re.kr/publish/report/research/view?page=2&seq=73762"
+        },
+        {
+          "kind": "questionnaire",
+          "title": "복지인식 조사의 사회·정치 인식 및 정치참여 문항",
+          "url": "https://www.kihasa.re.kr/api/kihasa/file/download?seq=20251#page=110"
+        }
       ],
-      "verification": "release_unconfirmed",
-      "checked": "2026-11-18",
+      "evidence": [
+        "https://www.koweps.re.kr/",
+        "https://repository.kihasa.re.kr/bitstream/201002/45366/1/p20240418-01.pdf#page=33",
+        "https://www.kihasa.re.kr/publish/report/research/view?page=2&seq=73762",
+        "https://www.kihasa.re.kr/api/kihasa/file/download?seq=20251#page=110"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
       "download_stage": 0,
       "analysis_status": "not_run"
     },
     "klips-release": {
       "id": "klips-release",
       "dataset": "klips",
-      "version": null,
-      "release_date": null,
-      "waves": null,
-      "years": null,
+      "version": "1–27차",
+      "release_date": "2025-12-23",
+      "waves": "1–27차, 1998–2024년",
+      "years": [
+        1998,
+        2024
+      ],
       "countries": {},
       "regions": [
         "KR"
       ],
       "geography_basis": "단일 국가 조사대상. 배포판 수록기간 별도 확인",
       "files": [],
-      "formats": [],
-      "languages": [],
+      "formats": [
+        "dta",
+        "sav",
+        "sas"
+      ],
+      "languages": [
+        "ko"
+      ],
       "encoding": null,
       "keys": [],
       "time_key": null,
@@ -2013,25 +2806,53 @@
       "mode": null,
       "access": "review",
       "authentication": null,
-      "access_note": "해당 배포판의 신청·로그인·약관을 배포처에서 확인한 뒤 파일을 등록한다.",
+      "access_note": "공개용 원자료 메뉴에서 기관의 이용 절차를 거쳐 가구·개인 파일을 받는다. 설문지와 코드북은 별도로 내려받을 수 있다.",
       "terms": null,
       "citation": null,
-      "documentation": [],
-      "evidence": [
-        "https://www.kli.re.kr/klips/"
+      "documentation": [
+        {
+          "title": "1–27차 자료 공지",
+          "url": "https://www.kli.re.kr/board.es?act=view&bid=0016&list_no=147529&mid=a40104000000",
+          "kind": "guide"
+        },
+        {
+          "title": "1–27차 통합설문지",
+          "url": "https://www.kli.re.kr/board.es?act=view&bid=0026&list_no=147526&mid=a40301000000",
+          "kind": "questionnaire"
+        },
+        {
+          "title": "1–27차 통합코드북",
+          "url": "https://www.kli.re.kr/board.es?act=view&bid=0018&list_no=147527&mid=a40302000000",
+          "kind": "codebook"
+        },
+        {
+          "kind": "guide",
+          "title": "한국노동연구원 공개용 원자료 메뉴",
+          "url": "https://www.kli.re.kr/menu.es?mid=a40402000000"
+        }
       ],
-      "verification": "release_unconfirmed",
-      "checked": "2026-11-18",
+      "evidence": [
+        "https://www.kli.re.kr/board.es?act=view&bid=0016&list_no=147529&mid=a40104000000",
+        "https://www.kli.re.kr/board.es?act=view&bid=0026&list_no=147526&mid=a40301000000",
+        "https://www.kli.re.kr/board.es?act=view&bid=0018&list_no=147527&mid=a40302000000",
+        "https://www.kli.re.kr/menu.es?mid=a40402000000"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
       "download_stage": 0,
-      "analysis_status": "not_run"
+      "analysis_status": "not_run",
+      "access_url": "https://www.kli.re.kr/menu.es?mid=a40402000000"
     },
     "wps-release": {
       "id": "wps-release",
       "dataset": "wps",
-      "version": null,
+      "version": "1–10차",
       "release_date": null,
-      "waves": null,
-      "years": null,
+      "waves": "1–10차, 2005–2023년 격년",
+      "years": [
+        2005,
+        2023
+      ],
       "countries": {},
       "regions": [
         "KR"
@@ -2039,7 +2860,9 @@
       "geography_basis": "단일 국가 조사대상. 배포판 수록기간 별도 확인",
       "files": [],
       "formats": [],
-      "languages": [],
+      "languages": [
+        "ko"
+      ],
       "encoding": null,
       "keys": [],
       "time_key": null,
@@ -2050,15 +2873,21 @@
       "mode": null,
       "access": "review",
       "authentication": null,
-      "access_note": "해당 배포판의 신청·로그인·약관을 배포처에서 확인한 뒤 파일을 등록한다.",
+      "access_note": "한국노동연구원 배포 공지에서 사업체 파일과 차수별 이용 지침을 확인한다. 개인 단위 분석에는 가구·개인 조사인 KLIPS가 별도로 있다.",
       "terms": null,
       "citation": null,
-      "documentation": [],
-      "evidence": [
-        "https://www.kli.re.kr/wps/"
+      "documentation": [
+        {
+          "title": "1–10차 사업체패널 자료 공지",
+          "url": "https://www.kli.re.kr/board.es?act=view&bid=0032&list_no=148136&mid=a60104000000",
+          "kind": "guide"
+        }
       ],
-      "verification": "release_unconfirmed",
-      "checked": "2026-11-18",
+      "evidence": [
+        "https://www.kli.re.kr/board.es?act=view&bid=0032&list_no=148136&mid=a60104000000"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
       "download_stage": 0,
       "analysis_status": "not_run"
     },
@@ -2067,7 +2896,7 @@
       "dataset": "lofin",
       "version": null,
       "release_date": null,
-      "waves": null,
+      "waves": "회계연도별 세출결산 · 단체·기능별 제공",
       "years": null,
       "countries": {},
       "regions": [
@@ -2076,7 +2905,9 @@
       "geography_basis": "단일 국가 조사대상. 배포판 수록기간 별도 확인",
       "files": [],
       "formats": [],
-      "languages": [],
+      "languages": [
+        "ko"
+      ],
       "encoding": null,
       "keys": [],
       "time_key": null,
@@ -2087,15 +2918,28 @@
       "mode": null,
       "access": "review",
       "authentication": null,
-      "access_note": "해당 배포판의 신청·로그인·약관을 배포처에서 확인한 뒤 파일을 등록한다.",
+      "access_note": "지방재정365 결산 공개표에서 연도와 지방자치단체를 선택한다. 공공데이터포털의 기능별 단체별 세출결산 API도 연결했다.",
       "terms": null,
       "citation": null,
-      "documentation": [],
-      "evidence": [
-        "https://www.lofin365.go.kr/"
+      "documentation": [
+        {
+          "kind": "guide",
+          "title": "지방재정365 항목별 결산 현황",
+          "url": "https://www.lofin365.go.kr/portal/LF2220000.do?byatcClsTy=LCTSSTL21&pfaIndcCd=A0"
+        },
+        {
+          "kind": "guide",
+          "title": "기능별 단체별 세출결산 API 및 이용 안내",
+          "url": "https://www.data.go.kr/data/15057340/openapi.do"
+        }
       ],
-      "verification": "release_unconfirmed",
-      "checked": "2026-11-18",
+      "evidence": [
+        "https://www.lofin365.go.kr/",
+        "https://www.lofin365.go.kr/portal/LF2220000.do?byatcClsTy=LCTSSTL21&pfaIndcCd=A0",
+        "https://www.data.go.kr/data/15057340/openapi.do"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
       "download_stage": 0,
       "analysis_status": "not_run"
     },
@@ -4940,6 +5784,2577 @@
       "download_stage": 5,
       "analysis_status": "not_run",
       "year_format": "YYYYMMDD"
+    },
+    "kipa-panel-2011-release": {
+      "id": "kipa-panel-2011-release",
+      "dataset": "kipa-panel-2011",
+      "version": "2011년 제1차",
+      "release_date": null,
+      "waves": "2011년 9월 1–30일 · 제1차",
+      "years": [
+        2011,
+        2011
+      ],
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [
+        "excel"
+      ],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": "비례할당표집 · 자기기입",
+      "access": "review",
+      "authentication": null,
+      "access_note": "한국행정연구원 도서관의 원문보기에서 원자료(Excel)와 설문지를 확인한다. KOSSDA에서 설문지와 코드북을 열 수 있다.",
+      "terms": "한국행정연구원 표기 공공누리 제2유형 · 출처표시, 상업적 이용금지",
+      "citation": null,
+      "documentation": [
+        {
+          "title": "제1차 설문지",
+          "url": "https://kossda.snu.ac.kr/bitstream/20.500.12236/15598/1/kor_que_20110198.pdf",
+          "kind": "questionnaire"
+        },
+        {
+          "title": "제1차 코드북",
+          "url": "https://kossda.snu.ac.kr/bitstream/20.500.12236/15598/2/kor_codebook_20110198.pdf",
+          "kind": "codebook"
+        },
+        {
+          "title": "원자료·조사개요",
+          "url": "https://sky.kipa.re.kr/library/10220/contents/7139629",
+          "kind": "guide"
+        },
+        {
+          "kind": "guide",
+          "title": "국가통계 품질진단 · 조사명과 표본 변경 연혁",
+          "url": "https://mods.go.kr/boardDownload.es?bid=67&list_no=442655&seq=1#page=11"
+        }
+      ],
+      "evidence": [
+        "https://sky.kipa.re.kr/library/10220/contents/7139629",
+        "https://kossda.snu.ac.kr/bitstream/20.500.12236/15598/1/kor_que_20110198.pdf",
+        "https://kossda.snu.ac.kr/bitstream/20.500.12236/15598/2/kor_codebook_20110198.pdf",
+        "https://mods.go.kr/boardDownload.es?bid=67&list_no=442655&seq=1#page=11"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run"
+    },
+    "iscl-release": {
+      "id": "iscl-release",
+      "dataset": "iscl",
+      "version": null,
+      "release_date": null,
+      "waves": "2025년 조사 결과 및 MDIS 제공 항목",
+      "years": null,
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "application",
+      "authentication": null,
+      "access_note": "MDIS에서 제공 차수와 파일 유형을 선택한다. 마이크로데이터 이용에는 MDIS 로그인과 이용 절차가 적용된다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "MDIS 원자료 제공 목록",
+          "url": "https://mdis.mods.go.kr/ofrData/selectOfrDataDetail.do?itmDiv=&survId=1003792",
+          "kind": "guide"
+        },
+        {
+          "title": "2025년 조사 결과·통계표",
+          "url": "https://mods.go.kr/board.es?act=view&bid=11109&list_no=442471&mid=a10301030400",
+          "kind": "guide"
+        },
+        {
+          "title": "법무부 조사 개요·대상",
+          "url": "https://www.moj.go.kr/bbs/immigration/214/488553/download.do#page=98",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://mdis.mods.go.kr/ofrData/selectOfrDataDetail.do?itmDiv=&survId=1003792",
+        "https://mods.go.kr/board.es?act=view&bid=11109&list_no=442471&mid=a10301030400",
+        "https://www.moj.go.kr/bbs/immigration/214/488553/download.do#page=98"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run"
+    },
+    "multicultural-families-release": {
+      "id": "multicultural-families-release",
+      "dataset": "multicultural-families",
+      "version": "2024년 조사",
+      "release_date": "2026-02-20",
+      "waves": "2012·2015·2018·2021·2024년 · 3년 주기 · 2024년 조사 원자료 제공 확인",
+      "years": [
+        2012,
+        2024
+      ],
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "application",
+      "authentication": null,
+      "access_note": "2024년 보고서를 열람하고, MDIS의 제공 안내에서 차수별 마이크로데이터 이용을 신청한다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "2024년 조사 결과보고서",
+          "url": "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=705039&mid=plc503",
+          "kind": "guide"
+        },
+        {
+          "kind": "guide",
+          "title": "MDIS 조사별 실제 제공 연도",
+          "url": "https://mdis.mods.go.kr/ofrData/selectOrgOfrData.do"
+        },
+        {
+          "title": "2024년 조사 원자료 제공일",
+          "kind": "guide",
+          "url": "https://mdis.mods.go.kr/schedul/ofrScheduleMainList.do"
+        }
+      ],
+      "evidence": [
+        "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=705039&mid=plc503",
+        "https://mdis.mods.go.kr/ofrData/selectOrgOfrData.do",
+        "https://mdis.mods.go.kr/schedul/ofrScheduleMainList.do"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run",
+      "access_url": "https://mdis.mods.go.kr/ofrData/selectOrgOfrData.do"
+    },
+    "multicultural-attitudes-release": {
+      "id": "multicultural-attitudes-release",
+      "dataset": "multicultural-attitudes",
+      "version": "2024년 조사",
+      "release_date": "2026-01-16",
+      "waves": "2012–2024년 · 2024년 성인·청소년 조사 · 2024년 조사 원자료 제공 확인",
+      "years": [
+        2012,
+        2024
+      ],
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "application",
+      "authentication": null,
+      "access_note": "공식 보고서에서 척도와 조사대상을 확인하고 MDIS에서 제공 차수별 원자료를 신청한다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "2024년 다문화수용성 조사보고서",
+          "url": "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=705033&mid=plc503",
+          "kind": "guide"
+        },
+        {
+          "kind": "guide",
+          "title": "MDIS 조사별 실제 제공 연도",
+          "url": "https://mdis.mods.go.kr/ofrData/selectOrgOfrData.do"
+        },
+        {
+          "title": "2024년 조사 원자료 제공일",
+          "kind": "guide",
+          "url": "https://mdis.mods.go.kr/schedul/ofrScheduleMainList.do"
+        }
+      ],
+      "evidence": [
+        "https://www.mogef.go.kr/mp/pcd/mp_pcd_s001d.do?bbtSn=705033&mid=plc503",
+        "https://mdis.mods.go.kr/ofrData/selectOrgOfrData.do",
+        "https://mdis.mods.go.kr/schedul/ofrScheduleMainList.do"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run",
+      "access_url": "https://mdis.mods.go.kr/ofrData/selectOrgOfrData.do"
+    },
+    "maps-release": {
+      "id": "maps-release",
+      "dataset": "maps",
+      "version": null,
+      "release_date": null,
+      "waves": "1기 1–10·12·14차(2011–2024), 2기 1–6차(2019–2024)",
+      "years": [
+        2011,
+        2024
+      ],
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "application",
+      "authentication": null,
+      "access_note": "자료 아카이브에서 기수별 원자료와 지침을 받는다. 2025년 조사분은 2026년 12월 31일 공개 예정으로 안내됐다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "기수별 공개 데이터·유저가이드",
+          "url": "https://www.nypi.re.kr/archive/board/view?linkId=1205&menuId=MENU00217",
+          "kind": "guide"
+        },
+        {
+          "title": "2025년 조사분 공개 예정 공지",
+          "url": "https://www.nypi.re.kr/archive/board/view?linkId=1206&menuId=MENU00217",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://www.nypi.re.kr/archive/board/view?linkId=1205&menuId=MENU00217",
+        "https://www.nypi.re.kr/archive/board/view?linkId=1206&menuId=MENU00217"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run"
+    },
+    "koweps-main-release": {
+      "id": "koweps-main-release",
+      "dataset": "koweps-main",
+      "version": null,
+      "release_date": null,
+      "waves": "2006년 시작 · 제20차(2025년) 조사 완료, 1–19차 자료 설명회 확인",
+      "years": [
+        2006,
+        2025
+      ],
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "review",
+      "authentication": null,
+      "access_note": "복지패널 홈페이지에서 차수별 조사표·코드북·원자료를 찾을 수 있다. 복지인식 부가조사는 별도 항목에서 제공한다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "복지패널 자료실",
+          "url": "https://www.koweps.re.kr/",
+          "kind": "guide"
+        },
+        {
+          "title": "1–19차 자료를 다룬 한국복지패널 데이터 설명회",
+          "url": "https://www.kihasa.re.kr/news/press/view?seq=68290",
+          "kind": "guide"
+        },
+        {
+          "kind": "questionnaire",
+          "title": "제20차 조사 결과와 2025년 조사표",
+          "url": "https://www.kihasa.re.kr/publish/report/research/view?page=2&seq=73762"
+        }
+      ],
+      "evidence": [
+        "https://www.koweps.re.kr/",
+        "https://www.kihasa.re.kr/news/press/view?seq=68290",
+        "https://www.kihasa.re.kr/publish/report/research/view?page=2&seq=73762"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run"
+    },
+    "klowf-release": {
+      "id": "klowf-release",
+      "dataset": "klowf",
+      "version": null,
+      "release_date": null,
+      "waves": "제10차까지 데이터·설문지·코드북 안내",
+      "years": null,
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "review",
+      "authentication": null,
+      "access_note": "자료 내려받기에서 차수별 데이터와 문서를 선택한다. 동일한 차수와 버전의 설문지·코드북을 사용한다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "차수별 자료 내려받기",
+          "url": "https://gsis.kwdi.re.kr/klowf/portal/dataSet/rdssFileListPage.do",
+          "kind": "guide"
+        },
+        {
+          "title": "조사 개요",
+          "url": "https://gsis.kwdi.re.kr/klowf/portal/introSurveyPage.do",
+          "kind": "guide"
+        },
+        {
+          "title": "제10차 자료와 문서 안내",
+          "url": "https://gsis.kwdi.re.kr/klowf/portal/klowfIntroPage.do",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://gsis.kwdi.re.kr/klowf/portal/klowfIntroPage.do",
+        "https://gsis.kwdi.re.kr/klowf/portal/dataSet/rdssFileListPage.do",
+        "https://gsis.kwdi.re.kr/klowf/portal/introSurveyPage.do"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run",
+      "access_url": "https://gsis.kwdi.re.kr/klowf/portal/dataSet/rdssFileListPage.do"
+    },
+    "klosa-release": {
+      "id": "klosa-release",
+      "dataset": "klosa",
+      "version": null,
+      "release_date": null,
+      "waves": "2006년 시작 · 격년 기본조사",
+      "years": null,
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "review",
+      "authentication": null,
+      "access_note": "고용조사분석시스템에서 차수별 자료와 이용 지침을 선택한다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "고령화연구패널 자료 다운로드",
+          "url": "https://survey.keis.or.kr/klosa/klosadown/List.jsp",
+          "kind": "guide"
+        },
+        {
+          "title": "고령화연구패널 유저가이드",
+          "url": "https://survey.keis.or.kr/klosa/klosaguide/index.jsp",
+          "kind": "guide"
+        },
+        {
+          "title": "한국고용정보원 조사 개요",
+          "url": "https://www.keis.or.kr/keis/ko/conts/132/web.do",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://www.keis.or.kr/keis/ko/conts/132/web.do",
+        "https://survey.keis.or.kr/klosa/klosadown/List.jsp",
+        "https://survey.keis.or.kr/klosa/klosaguide/index.jsp"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run",
+      "access_url": "https://survey.keis.or.kr/klosa/klosadown/List.jsp"
+    },
+    "yp2021-release": {
+      "id": "yp2021-release",
+      "dataset": "yp2021",
+      "version": null,
+      "release_date": null,
+      "waves": "2021년 시작 · 2024년 제4차 조사",
+      "years": [
+        2021,
+        2024
+      ],
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "review",
+      "authentication": null,
+      "access_note": "한국고용정보원 고용조사분석시스템에서 YP2021을 선택하고 조사차수와 지침을 확인한다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "YP2021 조사 설계",
+          "url": "https://statistics.keis.or.kr/keis/ko/conts/128/web.do",
+          "kind": "guide"
+        },
+        {
+          "title": "2024년 청년패널 기초분석보고서",
+          "url": "https://statistics.keis.or.kr/keis/ko/proj/113/pblc/detail.do?categoryIdx=131&pubIdx=11309",
+          "kind": "guide"
+        },
+        {
+          "title": "고용조사분석시스템 자료 메뉴",
+          "url": "https://survey.keis.or.kr/sitemap.jsp",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://statistics.keis.or.kr/keis/ko/conts/128/web.do",
+        "https://statistics.keis.or.kr/keis/ko/proj/113/pblc/detail.do?categoryIdx=131&pubIdx=11309",
+        "https://survey.keis.or.kr/sitemap.jsp"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run"
+    },
+    "keep2-release": {
+      "id": "keep2-release",
+      "dataset": "keep2",
+      "version": null,
+      "release_date": null,
+      "waves": "2016년 제1차, 2018년 제2차 · 제8차(2024년) 자료 공개",
+      "years": [
+        2016,
+        2024
+      ],
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [
+        "sav",
+        "sas",
+        "txt"
+      ],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "application",
+      "authentication": null,
+      "access_note": "자료실의 KEEPⅡ 탭에서 설문지·코드북·유저가이드를 연다. 원자료는 이용 동의와 신청 정보를 제출한 뒤 제공받는다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "KEEPⅡ 설문지·코드북·유저가이드·원자료",
+          "url": "https://www.krivet.re.kr/kor/sub.do?menuSn=20",
+          "kind": "guide"
+        },
+        {
+          "title": "표본·조사 연혁",
+          "url": "https://www.krivet.re.kr/kor/sub.do?menuSn=17",
+          "kind": "guide"
+        },
+        {
+          "kind": "guide",
+          "title": "제8차 데이터 공개 시점과 활용 예",
+          "url": "https://www.krivet.re.kr/kor/sub.do?menuSn=12&pstNo=PB0000000654"
+        }
+      ],
+      "evidence": [
+        "https://www.krivet.re.kr/kor/sub.do?menuSn=17",
+        "https://www.krivet.re.kr/kor/sub.do?menuSn=20",
+        "https://www.krivet.re.kr/kor/sub.do?menuSn=12&pstNo=PB0000000654"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run",
+      "access_url": "https://www.krivet.re.kr/kor/sub.do?menuSn=20"
+    },
+    "kcyps2018-release": {
+      "id": "kcyps2018-release",
+      "dataset": "kcyps2018",
+      "version": null,
+      "release_date": null,
+      "waves": "1–7차, 2018–2024년",
+      "years": [
+        2018,
+        2024
+      ],
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "application",
+      "authentication": null,
+      "access_note": "연구원 자료 아카이브에서 코호트별 데이터와 유저가이드를 받는다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "1–7차 데이터·유저가이드 공지",
+          "url": "https://www.nypi.re.kr/archive/board/view?linkId=1201&menuId=MENU00217",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://www.nypi.re.kr/archive/board/view?linkId=1201&menuId=MENU00217"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run"
+    },
+    "khp2-release": {
+      "id": "khp2-release",
+      "dataset": "khp2",
+      "version": null,
+      "release_date": null,
+      "waves": "제2기 · 2019년 시작",
+      "years": null,
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "application",
+      "authentication": null,
+      "access_note": "제공 안내에 따라 자료활용동의서를 제출해 원자료를 신청한다. 공개 연구보고서에서 패널 구조를 확인할 수 있다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "원자료 신청·자료활용동의 안내",
+          "url": "https://mods.go.kr/boardDownload.es?bid=12030&list_no=428824&seq=1#page=103",
+          "kind": "guide"
+        },
+        {
+          "title": "한국의료패널 구성과 조사 개편",
+          "url": "https://www.kihasa.re.kr/publish/regular/hsw/view?seq=40070&volume=40066",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://www.khp.re.kr:444/",
+        "https://mods.go.kr/boardDownload.es?bid=12030&list_no=428824&seq=1#page=103",
+        "https://www.kihasa.re.kr/publish/regular/hsw/view?seq=40070&volume=40066"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 0,
+      "analysis_status": "not_run"
+    },
+    "mois-foreign-residents-release": {
+      "id": "mois-foreign-residents-release",
+      "dataset": "mois-foreign-residents",
+      "version": "2025-11-01 수정본",
+      "release_date": "2026-10-28",
+      "waves": "2025년 11월 1일 기준 · 수정 통계표",
+      "years": [
+        2025,
+        2025
+      ],
+      "countries": {
+        "KR": [
+          2025,
+          2025
+        ]
+      },
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 시도 표의 전국과 17개 시도",
+      "files": [
+        "mois-foreign-residents-xlsx"
+      ],
+      "formats": [
+        "xlsx"
+      ],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [
+        "region"
+      ],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "direct",
+      "authentication": null,
+      "access_note": "행정안전부의 엑셀 원본 전체를 내려받는다. 연구 작업공간은 시도 표에서 전국·17개 시도와 남녀 합계 열을 추출해 UTF-8 CSV도 생성한다.",
+      "terms": "출처 표기 및 행정안전부 게시글의 공공저작물 이용조건 확인",
+      "citation": null,
+      "documentation": [
+        {
+          "title": "행정안전부 통계표 게시글",
+          "url": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+          "kind": "guide"
+        },
+        {
+          "title": "2025년 수정 통계표 원본",
+          "url": "https://www.mois.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_00150089LuQaKAY&fileSn=4",
+          "kind": "table"
+        }
+      ],
+      "evidence": [
+        "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+        "https://www.mois.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_00150089LuQaKAY&fileSn=4"
+      ],
+      "verification": "file_and_dictionary",
+      "checked": "2026-12-01",
+      "download_stage": 5,
+      "analysis_status": "not_run"
+    },
+    "resident-change-release": {
+      "id": "resident-change-release",
+      "dataset": "resident-change",
+      "version": null,
+      "release_date": null,
+      "waves": "2026년 10월 31일 기준 제공 파일",
+      "years": null,
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [
+        "csv"
+      ],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "review",
+      "authentication": null,
+      "access_note": "공공데이터포털의 파일데이터에서 기준일을 확인한 뒤 제공 파일을 받는다. 현재 제공되는 파일은 게시기관에서 갱신할 수 있다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "제공 파일과 기준일",
+          "url": "https://www.data.go.kr/data/3033254/fileData.do",
+          "kind": "guide"
+        },
+        {
+          "title": "공공데이터포털 파일 메타데이터",
+          "url": "https://www.data.go.kr/catalog/3033254/fileData.json",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://www.data.go.kr/data/3033254/fileData.do",
+        "https://www.data.go.kr/catalog/3033254/fileData.json"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 1,
+      "analysis_status": "not_run"
+    },
+    "registered-foreigners-release": {
+      "id": "registered-foreigners-release",
+      "dataset": "registered-foreigners",
+      "version": null,
+      "release_date": null,
+      "waves": "2026년 10월 31일 기준 제공 파일",
+      "years": null,
+      "countries": {},
+      "regions": [
+        "KR"
+      ],
+      "geography_basis": "공식 조사 개요의 조사대상·지역 기준",
+      "files": [],
+      "formats": [
+        "csv"
+      ],
+      "languages": [
+        "ko"
+      ],
+      "encoding": null,
+      "keys": [],
+      "time_key": null,
+      "country_key": null,
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "review",
+      "authentication": null,
+      "access_note": "공공데이터포털의 파일데이터에서 기준일을 확인한 뒤 제공 파일을 받는다. 현재 제공되는 파일은 게시기관에서 갱신할 수 있다.",
+      "terms": null,
+      "citation": null,
+      "documentation": [
+        {
+          "title": "제공 파일과 기준일",
+          "url": "https://www.data.go.kr/data/15100018/fileData.do",
+          "kind": "guide"
+        },
+        {
+          "title": "공공데이터포털 파일 메타데이터",
+          "url": "https://www.data.go.kr/catalog/15100018/fileData.json",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://www.data.go.kr/data/15100018/fileData.do",
+        "https://www.data.go.kr/catalog/15100018/fileData.json"
+      ],
+      "verification": "official_documentation",
+      "checked": "2026-12-01",
+      "download_stage": 1,
+      "analysis_status": "not_run"
+    },
+    "unhcr-asylum-applications-release": {
+      "id": "unhcr-asylum-applications-release",
+      "dataset": "unhcr-asylum-applications",
+      "version": "2026.6.1",
+      "release_date": null,
+      "waves": "2000년–2026년 상반기 · refugees 2026.6.1",
+      "years": [
+        2000,
+        2026
+      ],
+      "countries": {
+        "ABW": [
+          2012,
+          2018
+        ],
+        "AFG": [
+          2000,
+          2025
+        ],
+        "AGO": [
+          2000,
+          2021
+        ],
+        "ALB": [
+          2000,
+          2025
+        ],
+        "ARE": [
+          2000,
+          2024
+        ],
+        "ARG": [
+          2000,
+          2026
+        ],
+        "ARM": [
+          2001,
+          2026
+        ],
+        "ATG": [
+          2015,
+          2024
+        ],
+        "AUS": [
+          2000,
+          2026
+        ],
+        "AUT": [
+          2000,
+          2026
+        ],
+        "AZE": [
+          2000,
+          2025
+        ],
+        "BDI": [
+          2000,
+          2026
+        ],
+        "BEL": [
+          2000,
+          2026
+        ],
+        "BEN": [
+          2000,
+          2026
+        ],
+        "BFA": [
+          2000,
+          2026
+        ],
+        "BGD": [
+          2000,
+          2026
+        ],
+        "BGR": [
+          2000,
+          2026
+        ],
+        "BHR": [
+          2001,
+          2021
+        ],
+        "BHS": [
+          2000,
+          2024
+        ],
+        "BIH": [
+          2000,
+          2026
+        ],
+        "BLR": [
+          2000,
+          2026
+        ],
+        "BLZ": [
+          2000,
+          2026
+        ],
+        "BOL": [
+          2001,
+          2025
+        ],
+        "BRA": [
+          2000,
+          2026
+        ],
+        "BRB": [
+          2017,
+          2024
+        ],
+        "BWA": [
+          2000,
+          2026
+        ],
+        "CAF": [
+          2000,
+          2026
+        ],
+        "CAN": [
+          2000,
+          2026
+        ],
+        "CHE": [
+          2000,
+          2026
+        ],
+        "CHL": [
+          2000,
+          2026
+        ],
+        "CHN": [
+          2000,
+          2026
+        ],
+        "CIV": [
+          2000,
+          2026
+        ],
+        "CMR": [
+          2000,
+          2026
+        ],
+        "COD": [
+          2000,
+          2025
+        ],
+        "COG": [
+          2000,
+          2026
+        ],
+        "COL": [
+          2000,
+          2026
+        ],
+        "COM": [
+          2020,
+          2024
+        ],
+        "CRI": [
+          2000,
+          2026
+        ],
+        "CUB": [
+          2000,
+          2026
+        ],
+        "CUW": [
+          2010,
+          2020
+        ],
+        "CYM": [
+          2013,
+          2025
+        ],
+        "CYP": [
+          2000,
+          2026
+        ],
+        "CZE": [
+          2000,
+          2026
+        ],
+        "DEU": [
+          2000,
+          2026
+        ],
+        "DJI": [
+          2001,
+          2025
+        ],
+        "DMA": [
+          2024,
+          2024
+        ],
+        "DNK": [
+          2000,
+          2026
+        ],
+        "DOM": [
+          2000,
+          2025
+        ],
+        "DZA": [
+          2000,
+          2026
+        ],
+        "ECU": [
+          2000,
+          2026
+        ],
+        "EGY": [
+          2000,
+          2026
+        ],
+        "ERI": [
+          2000,
+          2016
+        ],
+        "ESP": [
+          2000,
+          2026
+        ],
+        "EST": [
+          2001,
+          2026
+        ],
+        "ETH": [
+          2000,
+          2026
+        ],
+        "FIN": [
+          2000,
+          2026
+        ],
+        "FJI": [
+          2008,
+          2025
+        ],
+        "FRA": [
+          2000,
+          2026
+        ],
+        "FSM": [
+          2015,
+          2015
+        ],
+        "GAB": [
+          2000,
+          2025
+        ],
+        "GBR": [
+          2000,
+          2026
+        ],
+        "GEO": [
+          2004,
+          2026
+        ],
+        "GHA": [
+          2000,
+          2026
+        ],
+        "GIN": [
+          2000,
+          2024
+        ],
+        "GMB": [
+          2000,
+          2026
+        ],
+        "GNB": [
+          2000,
+          2019
+        ],
+        "GNQ": [
+          2024,
+          2024
+        ],
+        "GRC": [
+          2000,
+          2026
+        ],
+        "GRD": [
+          2010,
+          2017
+        ],
+        "GTM": [
+          2000,
+          2026
+        ],
+        "GUY": [
+          2017,
+          2025
+        ],
+        "HKG": [
+          2000,
+          2019
+        ],
+        "HND": [
+          2000,
+          2026
+        ],
+        "HRV": [
+          2000,
+          2026
+        ],
+        "HTI": [
+          2009,
+          2023
+        ],
+        "HUN": [
+          2000,
+          2026
+        ],
+        "IDN": [
+          2000,
+          2025
+        ],
+        "IND": [
+          2000,
+          2025
+        ],
+        "IRL": [
+          2000,
+          2026
+        ],
+        "IRN": [
+          2000,
+          2016
+        ],
+        "IRQ": [
+          2000,
+          2026
+        ],
+        "ISL": [
+          2000,
+          2026
+        ],
+        "ISR": [
+          2000,
+          2025
+        ],
+        "ITA": [
+          2000,
+          2026
+        ],
+        "JAM": [
+          2000,
+          2019
+        ],
+        "JOR": [
+          2000,
+          2026
+        ],
+        "JPN": [
+          2000,
+          2025
+        ],
+        "KAZ": [
+          2000,
+          2026
+        ],
+        "KEN": [
+          2000,
+          2026
+        ],
+        "KGZ": [
+          2000,
+          2026
+        ],
+        "KHM": [
+          2000,
+          2019
+        ],
+        "KNA": [
+          2016,
+          2023
+        ],
+        "KOR": [
+          2000,
+          2026
+        ],
+        "KWT": [
+          2000,
+          2024
+        ],
+        "LAO": [
+          2019,
+          2019
+        ],
+        "LBN": [
+          2000,
+          2026
+        ],
+        "LBR": [
+          2002,
+          2025
+        ],
+        "LBY": [
+          2000,
+          2026
+        ],
+        "LCA": [
+          2009,
+          2023
+        ],
+        "LIE": [
+          2000,
+          2026
+        ],
+        "LKA": [
+          2000,
+          2025
+        ],
+        "LSO": [
+          2011,
+          2025
+        ],
+        "LTU": [
+          2000,
+          2026
+        ],
+        "LUX": [
+          2000,
+          2026
+        ],
+        "LVA": [
+          2001,
+          2026
+        ],
+        "MAC": [
+          2010,
+          2011
+        ],
+        "MAR": [
+          2001,
+          2026
+        ],
+        "MDA": [
+          2000,
+          2026
+        ],
+        "MDG": [
+          2013,
+          2026
+        ],
+        "MEX": [
+          2000,
+          2025
+        ],
+        "MKD": [
+          2001,
+          2026
+        ],
+        "MLI": [
+          2000,
+          2026
+        ],
+        "MLT": [
+          2000,
+          2026
+        ],
+        "MNE": [
+          2006,
+          2026
+        ],
+        "MNG": [
+          2006,
+          2024
+        ],
+        "MOZ": [
+          2000,
+          2026
+        ],
+        "MRT": [
+          2000,
+          2026
+        ],
+        "MUS": [
+          2016,
+          2026
+        ],
+        "MWI": [
+          2000,
+          2026
+        ],
+        "MYS": [
+          2000,
+          2026
+        ],
+        "NAM": [
+          2000,
+          2026
+        ],
+        "NER": [
+          2000,
+          2026
+        ],
+        "NGA": [
+          2000,
+          2026
+        ],
+        "NIC": [
+          2000,
+          2017
+        ],
+        "NLD": [
+          2000,
+          2026
+        ],
+        "NOR": [
+          2000,
+          2026
+        ],
+        "NPL": [
+          2000,
+          2026
+        ],
+        "NRU": [
+          2012,
+          2026
+        ],
+        "NZL": [
+          2000,
+          2026
+        ],
+        "OMN": [
+          2001,
+          2018
+        ],
+        "PAK": [
+          2000,
+          2026
+        ],
+        "PAN": [
+          2000,
+          2026
+        ],
+        "PER": [
+          2000,
+          2026
+        ],
+        "PHL": [
+          2000,
+          2025
+        ],
+        "PLW": [
+          2009,
+          2024
+        ],
+        "PNG": [
+          2002,
+          2024
+        ],
+        "POL": [
+          2000,
+          2026
+        ],
+        "PRT": [
+          2000,
+          2026
+        ],
+        "PRY": [
+          2000,
+          2026
+        ],
+        "QAT": [
+          2000,
+          2021
+        ],
+        "ROU": [
+          2000,
+          2026
+        ],
+        "RUS": [
+          2000,
+          2026
+        ],
+        "RWA": [
+          2000,
+          2026
+        ],
+        "SAU": [
+          2000,
+          2024
+        ],
+        "SDN": [
+          2000,
+          2026
+        ],
+        "SEN": [
+          2000,
+          2025
+        ],
+        "SGP": [
+          2000,
+          2023
+        ],
+        "SLB": [
+          2012,
+          2024
+        ],
+        "SLE": [
+          2000,
+          2026
+        ],
+        "SLV": [
+          2000,
+          2026
+        ],
+        "SOM": [
+          2000,
+          2026
+        ],
+        "SRB": [
+          2000,
+          2026
+        ],
+        "SSD": [
+          2011,
+          2026
+        ],
+        "STP": [
+          2024,
+          2024
+        ],
+        "SUR": [
+          2016,
+          2025
+        ],
+        "SVK": [
+          2000,
+          2026
+        ],
+        "SVN": [
+          2000,
+          2026
+        ],
+        "SWE": [
+          2000,
+          2026
+        ],
+        "SWZ": [
+          2001,
+          2026
+        ],
+        "SXM": [
+          2010,
+          2024
+        ],
+        "SYR": [
+          2000,
+          2026
+        ],
+        "TCA": [
+          2012,
+          2020
+        ],
+        "TCD": [
+          2000,
+          2026
+        ],
+        "TGO": [
+          2000,
+          2026
+        ],
+        "THA": [
+          2000,
+          2026
+        ],
+        "TJK": [
+          2000,
+          2026
+        ],
+        "TKM": [
+          2000,
+          2011
+        ],
+        "TLS": [
+          2001,
+          2008
+        ],
+        "TTO": [
+          2007,
+          2023
+        ],
+        "TUN": [
+          2000,
+          2025
+        ],
+        "TUR": [
+          2000,
+          2026
+        ],
+        "TZA": [
+          2000,
+          2026
+        ],
+        "UGA": [
+          2000,
+          2026
+        ],
+        "UKR": [
+          2000,
+          2026
+        ],
+        "URY": [
+          2000,
+          2026
+        ],
+        "USA": [
+          2000,
+          2026
+        ],
+        "UZB": [
+          2000,
+          2005
+        ],
+        "VEN": [
+          2000,
+          2023
+        ],
+        "VGB": [
+          2023,
+          2026
+        ],
+        "VNM": [
+          2019,
+          2023
+        ],
+        "VUT": [
+          2008,
+          2025
+        ],
+        "WSM": [
+          2015,
+          2015
+        ],
+        "YEM": [
+          2000,
+          2025
+        ],
+        "ZAF": [
+          2000,
+          2026
+        ],
+        "ZMB": [
+          2000,
+          2026
+        ],
+        "ZWE": [
+          2000,
+          2026
+        ]
+      },
+      "regions": [
+        "KR",
+        "JP",
+        "CN",
+        "EA",
+        "US",
+        "GB",
+        "WE",
+        "INT"
+      ],
+      "geography_basis": "실제 파일의 비호국·신청국 코드 coa_iso별 최초·최종 관측연도. 중간에 관측이 없는 해가 있을 수 있다.",
+      "files": [
+        "unhcr-asylum-applications-rda"
+      ],
+      "formats": [
+        "rda"
+      ],
+      "languages": [
+        "en"
+      ],
+      "encoding": null,
+      "keys": [
+        "year",
+        "coo",
+        "coa",
+        "procedure_type",
+        "app_type",
+        "dec_level",
+        "app_pc"
+      ],
+      "time_key": "year",
+      "country_key": "coa_iso",
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "direct",
+      "authentication": null,
+      "access_note": "UNHCR의 refugees R 패키지에서 원본 RData 하나를 내려받는다. 출처·버전·라이선스를 표시한다.",
+      "terms": "UNHCR, CC BY 4.0",
+      "citation": "UNHCR Refugee Population Statistics Database, refugees 2026.6.1, asylum_applications",
+      "documentation": [
+        {
+          "title": "원 제공처 변수 설명",
+          "url": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/asylum_applications.Rd",
+          "kind": "codebook"
+        },
+        {
+          "title": "UNHCR 집계 방법",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/",
+          "kind": "guide"
+        },
+        {
+          "title": "2026년 상반기 판본 설명",
+          "url": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/NEWS.md",
+          "kind": "guide"
+        },
+        {
+          "title": "저작권·CC BY 4.0",
+          "url": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/LICENSE.md",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://populationstatistics.github.io/refugees/reference/asylum_applications.html",
+        "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/asylum_applications.Rd",
+        "https://www.unhcr.org/refugee-statistics/methodology/",
+        "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/NEWS.md",
+        "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/LICENSE.md"
+      ],
+      "verification": "file_and_dictionary",
+      "checked": "2026-12-01",
+      "download_stage": 5,
+      "analysis_status": "not_run"
+    },
+    "unhcr-population-release": {
+      "id": "unhcr-population-release",
+      "dataset": "unhcr-population",
+      "version": "2026.6.1",
+      "release_date": null,
+      "waves": "1951년–2026년 상반기 · refugees 2026.6.1",
+      "years": [
+        1951,
+        2026
+      ],
+      "countries": {
+        "ABW": [
+          2011,
+          2026
+        ],
+        "AFG": [
+          1990,
+          2026
+        ],
+        "AGO": [
+          1976,
+          2026
+        ],
+        "AIA": [
+          2019,
+          2022
+        ],
+        "ALB": [
+          1992,
+          2026
+        ],
+        "ARE": [
+          1968,
+          2026
+        ],
+        "ARG": [
+          1969,
+          2026
+        ],
+        "ARM": [
+          1992,
+          2026
+        ],
+        "ATG": [
+          2007,
+          2024
+        ],
+        "AUS": [
+          1951,
+          2026
+        ],
+        "AUT": [
+          1951,
+          2026
+        ],
+        "AZE": [
+          1992,
+          2026
+        ],
+        "BDI": [
+          1961,
+          2026
+        ],
+        "BEL": [
+          1951,
+          2026
+        ],
+        "BEN": [
+          1969,
+          2026
+        ],
+        "BFA": [
+          1983,
+          2026
+        ],
+        "BGD": [
+          1974,
+          2026
+        ],
+        "BGR": [
+          1992,
+          2026
+        ],
+        "BHR": [
+          1974,
+          2026
+        ],
+        "BHS": [
+          1992,
+          2026
+        ],
+        "BIH": [
+          1993,
+          2026
+        ],
+        "BLR": [
+          1994,
+          2026
+        ],
+        "BLZ": [
+          1980,
+          2026
+        ],
+        "BOL": [
+          1972,
+          2026
+        ],
+        "BRA": [
+          1969,
+          2026
+        ],
+        "BRB": [
+          2018,
+          2026
+        ],
+        "BRN": [
+          2010,
+          2026
+        ],
+        "BTN": [
+          1966,
+          1966
+        ],
+        "BWA": [
+          1968,
+          2026
+        ],
+        "CAF": [
+          1964,
+          2026
+        ],
+        "CAN": [
+          1951,
+          2026
+        ],
+        "CHE": [
+          1951,
+          2026
+        ],
+        "CHL": [
+          1969,
+          2026
+        ],
+        "CHN": [
+          1966,
+          2026
+        ],
+        "CIV": [
+          1969,
+          2026
+        ],
+        "CMR": [
+          1970,
+          2026
+        ],
+        "COD": [
+          1960,
+          2026
+        ],
+        "COG": [
+          1969,
+          2026
+        ],
+        "COL": [
+          1970,
+          2026
+        ],
+        "COM": [
+          1990,
+          2026
+        ],
+        "CPV": [
+          1991,
+          2026
+        ],
+        "CRI": [
+          1972,
+          2026
+        ],
+        "CUB": [
+          1974,
+          2026
+        ],
+        "CUW": [
+          2010,
+          2026
+        ],
+        "CYM": [
+          2009,
+          2026
+        ],
+        "CYP": [
+          1968,
+          2026
+        ],
+        "CZE": [
+          1991,
+          2026
+        ],
+        "DEU": [
+          1951,
+          2026
+        ],
+        "DJI": [
+          1977,
+          2026
+        ],
+        "DMA": [
+          2024,
+          2026
+        ],
+        "DNK": [
+          1951,
+          2026
+        ],
+        "DOM": [
+          1970,
+          2026
+        ],
+        "DZA": [
+          1970,
+          2026
+        ],
+        "ECU": [
+          1972,
+          2026
+        ],
+        "EGY": [
+          1964,
+          2026
+        ],
+        "ERI": [
+          1993,
+          2026
+        ],
+        "ESP": [
+          1951,
+          2026
+        ],
+        "EST": [
+          2000,
+          2026
+        ],
+        "ETH": [
+          1968,
+          2026
+        ],
+        "FIN": [
+          1984,
+          2026
+        ],
+        "FJI": [
+          1995,
+          2026
+        ],
+        "FRA": [
+          1951,
+          2026
+        ],
+        "FSM": [
+          2015,
+          2016
+        ],
+        "GAB": [
+          1969,
+          2026
+        ],
+        "GBR": [
+          1951,
+          2026
+        ],
+        "GEO": [
+          1993,
+          2026
+        ],
+        "GHA": [
+          1969,
+          2026
+        ],
+        "GIN": [
+          1990,
+          2026
+        ],
+        "GMB": [
+          1975,
+          2026
+        ],
+        "GNB": [
+          1981,
+          2026
+        ],
+        "GNQ": [
+          1968,
+          2024
+        ],
+        "GRC": [
+          1951,
+          2026
+        ],
+        "GRD": [
+          2010,
+          2022
+        ],
+        "GTM": [
+          1972,
+          2026
+        ],
+        "GUF": [
+          1989,
+          1994
+        ],
+        "GUY": [
+          1972,
+          2026
+        ],
+        "HKG": [
+          1951,
+          2026
+        ],
+        "HND": [
+          1972,
+          2026
+        ],
+        "HRV": [
+          1992,
+          2026
+        ],
+        "HTI": [
+          2000,
+          2026
+        ],
+        "HUN": [
+          1989,
+          2026
+        ],
+        "IDN": [
+          1978,
+          2026
+        ],
+        "IND": [
+          1964,
+          2026
+        ],
+        "IRL": [
+          1984,
+          2026
+        ],
+        "IRN": [
+          1962,
+          2026
+        ],
+        "IRQ": [
+          1979,
+          2026
+        ],
+        "ISL": [
+          1990,
+          2026
+        ],
+        "ISR": [
+          1998,
+          2026
+        ],
+        "ITA": [
+          1951,
+          2026
+        ],
+        "JAM": [
+          1991,
+          2022
+        ],
+        "JOR": [
+          1971,
+          2026
+        ],
+        "JPN": [
+          1977,
+          2026
+        ],
+        "KAZ": [
+          1993,
+          2026
+        ],
+        "KEN": [
+          1970,
+          2026
+        ],
+        "KGZ": [
+          1993,
+          2026
+        ],
+        "KHM": [
+          1964,
+          2026
+        ],
+        "KNA": [
+          2017,
+          2026
+        ],
+        "KOR": [
+          1978,
+          2026
+        ],
+        "KWT": [
+          1979,
+          2026
+        ],
+        "LAO": [
+          1972,
+          1987
+        ],
+        "LBN": [
+          1964,
+          2026
+        ],
+        "LBR": [
+          1969,
+          2026
+        ],
+        "LBY": [
+          1993,
+          2026
+        ],
+        "LCA": [
+          1997,
+          2026
+        ],
+        "LIE": [
+          2000,
+          2026
+        ],
+        "LKA": [
+          1991,
+          2026
+        ],
+        "LSO": [
+          1970,
+          2026
+        ],
+        "LTU": [
+          1997,
+          2026
+        ],
+        "LUX": [
+          1951,
+          2026
+        ],
+        "LVA": [
+          1999,
+          2026
+        ],
+        "MAC": [
+          1964,
+          2017
+        ],
+        "MAR": [
+          1951,
+          2026
+        ],
+        "MCO": [
+          2011,
+          2026
+        ],
+        "MDA": [
+          1997,
+          2026
+        ],
+        "MDG": [
+          1994,
+          2026
+        ],
+        "MEX": [
+          1970,
+          2026
+        ],
+        "MKD": [
+          1992,
+          2026
+        ],
+        "MLI": [
+          1971,
+          2026
+        ],
+        "MLT": [
+          1993,
+          2026
+        ],
+        "MMR": [
+          2005,
+          2026
+        ],
+        "MNE": [
+          2006,
+          2026
+        ],
+        "MNG": [
+          2005,
+          2026
+        ],
+        "MOZ": [
+          1975,
+          2026
+        ],
+        "MRT": [
+          1987,
+          2026
+        ],
+        "MSR": [
+          2010,
+          2012
+        ],
+        "MUS": [
+          1999,
+          2026
+        ],
+        "MWI": [
+          1986,
+          2026
+        ],
+        "MYS": [
+          1977,
+          2026
+        ],
+        "NAM": [
+          1991,
+          2026
+        ],
+        "NER": [
+          1977,
+          2026
+        ],
+        "NGA": [
+          1976,
+          2026
+        ],
+        "NIC": [
+          1972,
+          2023
+        ],
+        "NLD": [
+          1951,
+          2026
+        ],
+        "NOR": [
+          1951,
+          2026
+        ],
+        "NPL": [
+          1964,
+          2026
+        ],
+        "NRU": [
+          2012,
+          2026
+        ],
+        "NZL": [
+          1967,
+          2026
+        ],
+        "OMN": [
+          2001,
+          2026
+        ],
+        "PAK": [
+          1979,
+          2026
+        ],
+        "PAN": [
+          1972,
+          2026
+        ],
+        "PER": [
+          1970,
+          2026
+        ],
+        "PHL": [
+          1975,
+          2026
+        ],
+        "PLW": [
+          2009,
+          2024
+        ],
+        "PNG": [
+          1978,
+          2026
+        ],
+        "POL": [
+          1991,
+          2026
+        ],
+        "PRK": [
+          2015,
+          2015
+        ],
+        "PRT": [
+          1975,
+          2026
+        ],
+        "PRY": [
+          1969,
+          2026
+        ],
+        "QAT": [
+          1980,
+          2026
+        ],
+        "ROU": [
+          1977,
+          2026
+        ],
+        "RUS": [
+          1993,
+          2026
+        ],
+        "RWA": [
+          1965,
+          2026
+        ],
+        "SAU": [
+          1974,
+          2026
+        ],
+        "SDN": [
+          1967,
+          2026
+        ],
+        "SEN": [
+          1963,
+          2026
+        ],
+        "SGP": [
+          1978,
+          2026
+        ],
+        "SLB": [
+          1995,
+          2024
+        ],
+        "SLE": [
+          1969,
+          2026
+        ],
+        "SLV": [
+          1972,
+          2026
+        ],
+        "SOM": [
+          1977,
+          2026
+        ],
+        "SRB": [
+          1965,
+          2026
+        ],
+        "SSD": [
+          2011,
+          2026
+        ],
+        "SUR": [
+          1992,
+          2026
+        ],
+        "SVK": [
+          1993,
+          2026
+        ],
+        "SVN": [
+          1992,
+          2026
+        ],
+        "SWE": [
+          1951,
+          2026
+        ],
+        "SWZ": [
+          1970,
+          2026
+        ],
+        "SXM": [
+          2010,
+          2026
+        ],
+        "SYR": [
+          1978,
+          2026
+        ],
+        "TCA": [
+          2012,
+          2026
+        ],
+        "TCD": [
+          1992,
+          2026
+        ],
+        "TGO": [
+          1961,
+          2026
+        ],
+        "THA": [
+          1975,
+          2026
+        ],
+        "TJK": [
+          1992,
+          2026
+        ],
+        "TKM": [
+          1993,
+          2026
+        ],
+        "TLS": [
+          2000,
+          2015
+        ],
+        "TTO": [
+          2007,
+          2026
+        ],
+        "TUN": [
+          1951,
+          2026
+        ],
+        "TUR": [
+          1951,
+          2026
+        ],
+        "TZA": [
+          1961,
+          2026
+        ],
+        "UGA": [
+          1961,
+          2026
+        ],
+        "UKR": [
+          1994,
+          2026
+        ],
+        "UNK": [
+          1951,
+          2026
+        ],
+        "URY": [
+          1970,
+          2026
+        ],
+        "USA": [
+          1951,
+          2026
+        ],
+        "UZB": [
+          1993,
+          2026
+        ],
+        "VCT": [
+          2019,
+          2022
+        ],
+        "VEN": [
+          1969,
+          2026
+        ],
+        "VGB": [
+          2024,
+          2026
+        ],
+        "VNM": [
+          1971,
+          2026
+        ],
+        "VUT": [
+          2008,
+          2026
+        ],
+        "WSM": [
+          2015,
+          2018
+        ],
+        "YEM": [
+          1977,
+          2026
+        ],
+        "ZAF": [
+          1993,
+          2026
+        ],
+        "ZMB": [
+          1965,
+          2026
+        ],
+        "ZWE": [
+          1980,
+          2026
+        ]
+      },
+      "regions": [
+        "KR",
+        "JP",
+        "CN",
+        "EA",
+        "US",
+        "GB",
+        "WE",
+        "INT"
+      ],
+      "geography_basis": "실제 파일의 비호국·신청국 코드 coa_iso별 최초·최종 관측연도. 중간에 관측이 없는 해가 있을 수 있다.",
+      "files": [
+        "unhcr-population-rda"
+      ],
+      "formats": [
+        "rda"
+      ],
+      "languages": [
+        "en"
+      ],
+      "encoding": null,
+      "keys": [
+        "year",
+        "coo",
+        "coa"
+      ],
+      "time_key": "year",
+      "country_key": "coa_iso",
+      "weight": null,
+      "strata": null,
+      "cluster": null,
+      "mode": null,
+      "access": "direct",
+      "authentication": null,
+      "access_note": "UNHCR의 refugees R 패키지에서 원본 RData 하나를 내려받는다. 출처·버전·라이선스를 표시한다.",
+      "terms": "UNHCR, CC BY 4.0",
+      "citation": "UNHCR Refugee Population Statistics Database, refugees 2026.6.1, population",
+      "documentation": [
+        {
+          "title": "원 제공처 변수 설명",
+          "url": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/population.Rd",
+          "kind": "codebook"
+        },
+        {
+          "title": "UNHCR 집계 방법",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/",
+          "kind": "guide"
+        },
+        {
+          "title": "2026년 상반기 판본 설명",
+          "url": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/NEWS.md",
+          "kind": "guide"
+        },
+        {
+          "title": "저작권·CC BY 4.0",
+          "url": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/LICENSE.md",
+          "kind": "guide"
+        }
+      ],
+      "evidence": [
+        "https://populationstatistics.github.io/refugees/reference/population.html",
+        "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/population.Rd",
+        "https://www.unhcr.org/refugee-statistics/methodology/",
+        "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/NEWS.md",
+        "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/LICENSE.md"
+      ],
+      "verification": "file_and_dictionary",
+      "checked": "2026-12-01",
+      "download_stage": 5,
+      "analysis_status": "not_run"
     }
   },
   "files": {
@@ -5363,6 +8778,124 @@
       ],
       "download_stage": 5,
       "checked": "2026-11-30",
+      "missing_tokens": [
+        ""
+      ]
+    },
+    "mois-foreign-residents-xlsx": {
+      "id": "mois-foreign-residents-xlsx",
+      "release": "mois-foreign-residents-release",
+      "name": "mois-foreign-residents-2025.xlsx",
+      "url": "https://www.mois.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_00150089LuQaKAY&fileSn=4",
+      "format": "xlsx",
+      "encoding": "UTF-8",
+      "delimiter": ",",
+      "sha256": "e3c47486d49e2ca7e622fa85eed9a62fa3e12c2bb865aa707de588afb8a0a15f",
+      "bytes": 4590602,
+      "rows": 18,
+      "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "header": [
+        "region",
+        "total_population",
+        "foreign_residents_pct",
+        "foreign_residents",
+        "without_korean_citizenship",
+        "foreign_workers",
+        "marriage_migrants",
+        "international_students",
+        "foreign_national_koreans",
+        "other_foreigners"
+      ],
+      "worksheet": {
+        "title": "1-1. 유형 및 지역별(시.도)",
+        "rows": [
+          8,
+          25
+        ],
+        "columns": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          10,
+          13,
+          16,
+          19,
+          22
+        ]
+      },
+      "download_stage": 5,
+      "checked": "2026-12-01",
+      "missing_tokens": [
+        "",
+        "*"
+      ]
+    },
+    "unhcr-asylum-applications-rda": {
+      "id": "unhcr-asylum-applications-rda",
+      "release": "unhcr-asylum-applications-release",
+      "name": "asylum_applications.rda",
+      "format": "rda",
+      "object": "asylum_applications",
+      "url": "https://raw.githubusercontent.com/PopulationStatistics/refugees/ea38ac38425b70d61b1462b110bcf4b1b7196932/data/asylum_applications.rda",
+      "bytes": 318140,
+      "sha256": "42de2696695ee26e0527a6abe68e797c205519cb986167a3b13a5a701fe67ff8",
+      "header": [
+        "year",
+        "coo_name",
+        "coo",
+        "coo_iso",
+        "coa_name",
+        "coa",
+        "coa_iso",
+        "procedure_type",
+        "app_type",
+        "dec_level",
+        "app_pc",
+        "applied"
+      ],
+      "rows": 125071,
+      "encoding": null,
+      "delimiter": null,
+      "download_stage": 5,
+      "checked": "2026-12-01",
+      "missing_tokens": [
+        ""
+      ]
+    },
+    "unhcr-population-rda": {
+      "id": "unhcr-population-rda",
+      "release": "unhcr-population-release",
+      "name": "population.rda",
+      "format": "rda",
+      "object": "population",
+      "url": "https://raw.githubusercontent.com/PopulationStatistics/refugees/ea38ac38425b70d61b1462b110bcf4b1b7196932/data/population.rda",
+      "bytes": 501723,
+      "sha256": "acc6b8211accce08b79e676074adb93478f161dc9bab2e6af3353d3c3aa0f8dc",
+      "header": [
+        "year",
+        "coo_name",
+        "coo",
+        "coo_iso",
+        "coa_name",
+        "coa",
+        "coa_iso",
+        "refugees",
+        "asylum_seekers",
+        "returned_refugees",
+        "idps",
+        "returned_idps",
+        "stateless",
+        "ooc",
+        "oip",
+        "hst"
+      ],
+      "rows": 145098,
+      "encoding": null,
+      "delimiter": null,
+      "download_stage": 5,
+      "checked": "2026-12-01",
       "missing_tokens": [
         ""
       ]
@@ -6074,6 +9607,326 @@
       "derivation": null,
       "evidence": "https://github.com/OxCGRT/covid-policy-dataset/blob/e7f66ee39654293b5c068efd2f195bd591dc27f6/documentation_and_codebook.md",
       "location": "OxCGRT 기술 문서·정책 지표 코드북"
+    },
+    {
+      "dataset": "mois-foreign-residents",
+      "release": "mois-foreign-residents-release",
+      "name": "region",
+      "concept": "전국 또는 시도 이름",
+      "type": "string",
+      "original_question": null,
+      "categories": null,
+      "population": "2025년 11월 1일 기준 전국과 각 지방자치단체의 외국인주민",
+      "wave": "2025-11-01 수정본",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+      "location": "시도 표 5–7행의 표두와 유형별 계 열"
+    },
+    {
+      "dataset": "mois-foreign-residents",
+      "release": "mois-foreign-residents-release",
+      "name": "total_population",
+      "concept": "총인구(명)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "2025년 11월 1일 기준 전국과 각 지방자치단체의 외국인주민",
+      "wave": "2025-11-01 수정본",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+      "location": "시도 표 5–7행의 표두와 유형별 계 열"
+    },
+    {
+      "dataset": "mois-foreign-residents",
+      "release": "mois-foreign-residents-release",
+      "name": "foreign_residents_pct",
+      "concept": "총인구 대비 외국인주민 비율(%, 원표 값)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "2025년 11월 1일 기준 전국과 각 지방자치단체의 외국인주민",
+      "wave": "2025-11-01 수정본",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+      "location": "시도 표 5–7행의 표두와 유형별 계 열"
+    },
+    {
+      "dataset": "mois-foreign-residents",
+      "release": "mois-foreign-residents-release",
+      "name": "foreign_residents",
+      "concept": "외국인주민 합계(명)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "2025년 11월 1일 기준 전국과 각 지방자치단체의 외국인주민",
+      "wave": "2025-11-01 수정본",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+      "location": "시도 표 5–7행의 표두와 유형별 계 열"
+    },
+    {
+      "dataset": "mois-foreign-residents",
+      "release": "mois-foreign-residents-release",
+      "name": "without_korean_citizenship",
+      "concept": "한국 국적이 없는 주민 소계(명)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "2025년 11월 1일 기준 전국과 각 지방자치단체의 외국인주민",
+      "wave": "2025-11-01 수정본",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+      "location": "시도 표 5–7행의 표두와 유형별 계 열"
+    },
+    {
+      "dataset": "mois-foreign-residents",
+      "release": "mois-foreign-residents-release",
+      "name": "foreign_workers",
+      "concept": "외국인근로자(명)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "2025년 11월 1일 기준 전국과 각 지방자치단체의 외국인주민",
+      "wave": "2025-11-01 수정본",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+      "location": "시도 표 5–7행의 표두와 유형별 계 열"
+    },
+    {
+      "dataset": "mois-foreign-residents",
+      "release": "mois-foreign-residents-release",
+      "name": "marriage_migrants",
+      "concept": "결혼이민자(명)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "2025년 11월 1일 기준 전국과 각 지방자치단체의 외국인주민",
+      "wave": "2025-11-01 수정본",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+      "location": "시도 표 5–7행의 표두와 유형별 계 열"
+    },
+    {
+      "dataset": "mois-foreign-residents",
+      "release": "mois-foreign-residents-release",
+      "name": "international_students",
+      "concept": "유학생(명)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "2025년 11월 1일 기준 전국과 각 지방자치단체의 외국인주민",
+      "wave": "2025-11-01 수정본",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+      "location": "시도 표 5–7행의 표두와 유형별 계 열"
+    },
+    {
+      "dataset": "mois-foreign-residents",
+      "release": "mois-foreign-residents-release",
+      "name": "foreign_national_koreans",
+      "concept": "외국국적동포(명)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "2025년 11월 1일 기준 전국과 각 지방자치단체의 외국인주민",
+      "wave": "2025-11-01 수정본",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+      "location": "시도 표 5–7행의 표두와 유형별 계 열"
+    },
+    {
+      "dataset": "mois-foreign-residents",
+      "release": "mois-foreign-residents-release",
+      "name": "other_foreigners",
+      "concept": "기타외국인(명)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "2025년 11월 1일 기준 전국과 각 지방자치단체의 외국인주민",
+      "wave": "2025-11-01 수정본",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568",
+      "location": "시도 표 5–7행의 표두와 유형별 계 열"
+    },
+    {
+      "dataset": "unhcr-asylum-applications",
+      "release": "unhcr-asylum-applications-release",
+      "name": "year",
+      "concept": "집계연도(2026년은 상반기)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "wave": "2026.6.1",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/asylum_applications.Rd",
+      "location": "UNHCR refugees 배포판 변수사전"
+    },
+    {
+      "dataset": "unhcr-asylum-applications",
+      "release": "unhcr-asylum-applications-release",
+      "name": "coo_iso",
+      "concept": "출신국 ISO 코드",
+      "type": "string",
+      "original_question": null,
+      "categories": null,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "wave": "2026.6.1",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/asylum_applications.Rd",
+      "location": "UNHCR refugees 배포판 변수사전"
+    },
+    {
+      "dataset": "unhcr-asylum-applications",
+      "release": "unhcr-asylum-applications-release",
+      "name": "coa_iso",
+      "concept": "비호국 또는 신청국 ISO 코드",
+      "type": "string",
+      "original_question": null,
+      "categories": null,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "wave": "2026.6.1",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/asylum_applications.Rd",
+      "location": "UNHCR refugees 배포판 변수사전"
+    },
+    {
+      "dataset": "unhcr-asylum-applications",
+      "release": "unhcr-asylum-applications-release",
+      "name": "applied",
+      "concept": "해당 절차로 접수된 신청 수",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "wave": "2026.6.1",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/asylum_applications.Rd",
+      "location": "UNHCR refugees 배포판 변수사전"
+    },
+    {
+      "dataset": "unhcr-asylum-applications",
+      "release": "unhcr-asylum-applications-release",
+      "name": "app_pc",
+      "concept": "정부의 집계 단위(사건 또는 사람)",
+      "type": "string",
+      "original_question": null,
+      "categories": null,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "wave": "2026.6.1",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/asylum_applications.Rd",
+      "location": "UNHCR refugees 배포판 변수사전"
+    },
+    {
+      "dataset": "unhcr-population",
+      "release": "unhcr-population-release",
+      "name": "year",
+      "concept": "집계연도(2026년은 상반기)",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "wave": "2026.6.1",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/population.Rd",
+      "location": "UNHCR refugees 배포판 변수사전"
+    },
+    {
+      "dataset": "unhcr-population",
+      "release": "unhcr-population-release",
+      "name": "coo_iso",
+      "concept": "출신국 ISO 코드",
+      "type": "string",
+      "original_question": null,
+      "categories": null,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "wave": "2026.6.1",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/population.Rd",
+      "location": "UNHCR refugees 배포판 변수사전"
+    },
+    {
+      "dataset": "unhcr-population",
+      "release": "unhcr-population-release",
+      "name": "coa_iso",
+      "concept": "비호국 또는 신청국 ISO 코드",
+      "type": "string",
+      "original_question": null,
+      "categories": null,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "wave": "2026.6.1",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/population.Rd",
+      "location": "UNHCR refugees 배포판 변수사전"
+    },
+    {
+      "dataset": "unhcr-population",
+      "release": "unhcr-population-release",
+      "name": "refugees",
+      "concept": "난민 수",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "wave": "2026.6.1",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/population.Rd",
+      "location": "UNHCR refugees 배포판 변수사전"
+    },
+    {
+      "dataset": "unhcr-population",
+      "release": "unhcr-population-release",
+      "name": "asylum_seekers",
+      "concept": "비호신청자 수",
+      "type": "numeric",
+      "original_question": null,
+      "categories": null,
+      "population": "UNHCR의 각국 집계에 수록된 난민·비호 관련 인구 또는 신청",
+      "wave": "2026.6.1",
+      "missing": null,
+      "reverse": false,
+      "derivation": null,
+      "evidence": "https://github.com/PopulationStatistics/refugees/blob/ea38ac38425b70d61b1462b110bcf4b1b7196932/man/population.Rd",
+      "location": "UNHCR refugees 배포판 변수사전"
     }
   ],
   "portals": [
@@ -6132,10 +9985,10 @@
       "url": "https://www.kli.re.kr/wps/"
     },
     {
-      "name": "KEEP·KEEPⅡ",
+      "name": "KEEPⅠ",
       "status": "연구별 배경자료",
-      "reason": "교육·고용정책의 처치와 결과가 정해질 때 선별. 기본·유료 부가자료 조건 미확인.",
-      "url": "https://da.krivet.re.kr/"
+      "reason": "KEEPⅡ는 별도 배포판으로 수록했다. Ⅰ 코호트의 자료와 차수는 따로 확인한다.",
+      "url": "https://www.krivet.re.kr/kor/sub.do?menuSn=17"
     },
     {
       "name": "HCCP·HCCPⅡ",
@@ -6150,9 +10003,9 @@
       "url": "https://syps.si.re.kr/"
     },
     {
-      "name": "여성·청소년 패널",
-      "status": "정치학 관련성 미확인",
-      "reason": "차별·시민참여 문항의 변수명과 코드북이 확인되면 개별 부가조사만 선별.",
+      "name": "여성·청소년 패널의 정치참여 문항",
+      "status": "개별 문항 확인 대기",
+      "reason": "여성가족패널, 다문화청소년패널과 한국아동·청소년패널은 수록했다. 정치참여·차별 문항은 차수별 설문지를 확인한 뒤 선택한다.",
       "url": "https://www.kwdi.re.kr/"
     },
     {
@@ -6244,5 +10097,20 @@
     "전체 파일 수신",
     "데이터 읽기 확인",
     "변수·관측 범위 확인"
+  ],
+  "korea_fields": {
+    "labor": "노동·고용",
+    "tax": "조세·재정",
+    "government": "행정·공직",
+    "migration": "이민·다문화·난민",
+    "family": "가족·복지·보건",
+    "education": "교육·청년",
+    "population": "인구·지역"
+  },
+  "korea_featured": [
+    "klips",
+    "nastab",
+    "kipa-panel-2011",
+    "iscl"
   ]
 }

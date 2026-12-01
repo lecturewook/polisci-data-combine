@@ -14,6 +14,13 @@ run = state["runs"][-1]
 counts = Counter(j["status"] for j in state["coverage"].values())
 directory = json.loads((CATALOG / "collections.json").read_text())
 records = directory["records"]
+catalog = json.loads((CATALOG / "catalog.json").read_text())
+korea_studies = [d for d in catalog["datasets"].values() if d.get("research_fields")]
+file_count = sum(bool(catalog["releases"][d["default_release"]]["files"]) for d in korea_studies)
+print(
+    f"한국 조사·통계 {len(korea_studies)}종 · 연구 분야 {len(catalog['korea_fields'])}개 · "
+    f"크기와 해시를 확인한 원파일 {file_count}개 · 카탈로그 기준일 {catalog['as_of']}.\n"
+)
 print(
     f"PoliSciData 자료원 {len(records):,}개 · 대표 주소 {len({r['url'] for r in records}):,}개 · "
     f"원문 대조 {directory['checked']}. 원문 제목과 한국어 설명을 검색하고 CSV·JSON으로 내보낼 수 있습니다.\n"

@@ -250,6 +250,7 @@ def search(query):
                 [
                     d["summary"],
                     *d["topics"],
+                    *[CAT["korea_fields"][key] for key in d.get("research_fields", [])],
                     CAT["categories"][d["category"]],
                     *[CAT["regions"][v] for v in release(d)["regions"]],
                 ]
