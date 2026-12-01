@@ -33,7 +33,7 @@ function koreaCard(d) {
     <p>${esc(d.summary)}</p>
     <dl class="korea-facts"><dt>조사 설계</dt><dd>${esc(C.designs[d.design])} · ${esc(d.unit)}</dd>
     <dt>대상</dt><dd>${esc(d.population)}</dd>
-    <dt>시기·차수</dt><dd>${esc(r.waves || "차수별 제공 목록에서 확인")}</dd></dl>
+    <dt>시기·차수</dt><dd>${esc(seriesPeriod(d.id, r.waves || "차수별 제공 목록에서 확인"))}</dd></dl>
     <div class="korea-actions">${collectionUrl(r.access === "application" ? "제공처·신청 안내" : r.access_url ? "원자료 제공처" : "공식 제공처", r.access_url || d.source_url)}
     ${r.files.length ? actionLink(d) : ""}</div>
     <details><summary>원자료 이용·조사 문서</summary><p>${esc(r.access_note)}</p>

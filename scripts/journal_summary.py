@@ -18,6 +18,12 @@ catalog = json.loads((CATALOG / "catalog.json").read_text())
 korea_studies = [d for d in catalog["datasets"].values() if d.get("research_fields")]
 file_count = sum(bool(catalog["releases"][d["default_release"]]["files"]) for d in korea_studies)
 print(
+    "[최신 HTML 다운로드](https://github.com/lecturewook/polisci-data-combine/releases/latest/download/PoliHub.html)"
+    " · [R·Stata 실행 도구 ZIP](https://github.com/lecturewook/polisci-data-combine/releases/latest/download/PoliHub-source.zip)\n"
+    "\n연구 작업공간에서 자료를 선택해 **일괄 수집·ZIP 받기**를 누르세요. "
+    "연구 지표 메뉴에서 지표의 단위·분모와 원 제공처를 확인할 수 있습니다.\n"
+)
+print(
     f"한국 조사·통계 {len(korea_studies)}종 · 연구 분야 {len(catalog['korea_fields'])}개 · "
     f"크기와 해시를 확인한 원파일 {file_count}개 · 카탈로그 기준일 {catalog['as_of']}.\n"
 )

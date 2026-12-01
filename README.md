@@ -1,25 +1,57 @@
 # PoliHub · 정치학 비교연구 데이터 허브
 
-**[PoliHub-v9.html 다운로드](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v9-46556280217-1/PoliHub-v9.html)** · [v9 Release](https://github.com/lecturewook/polisci-data-combine/releases/tag/polihub-v9-46556280217-1) · [이전 v8](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v8-46383446989-1/PoliHub-v8.html) · [이전 v7](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v7-44642268512-1/PoliHub-v7.html) · [이전 v6](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v6-44513527044-1/PoliHub-v6.html) · [이전 v5](https://github.com/lecturewook/polisci-data-combine/releases/download/polihub-v5-44434383132-1/PoliHub-v5.html) · [배포 기록](https://github.com/lecturewook/polisci-data-combine/releases)
+**[최신 PoliHub HTML 다운로드](https://github.com/lecturewook/polisci-data-combine/releases/latest/download/PoliHub.html)** · [R·Stata 실행 도구 ZIP](https://github.com/lecturewook/polisci-data-combine/releases/latest/download/PoliHub-source.zip) · [최신 Release](https://github.com/lecturewook/polisci-data-combine/releases/latest) · [이전 버전 전체](https://github.com/lecturewook/polisci-data-combine/releases)
 
 한국과 동아시아를 중심으로 선거, 정치태도, 의회, 행정, 정책, 민주주의 자료를 찾고 연구별로 수집하는 도구다. 화면과 Python CLI가 같은 카탈로그를 읽는다. 원자료 카탈로그는 2026년 12월 1일, PoliSciData 자료원 목록은 2026년 11월 30일에 확인했다. 69개 저널의 논문·방법론 색인에는 별도로 수집 기간과 갱신일을 표시한다.
 
-## 시작하기
+## 처음 사용하기
 
-**PoliHub-v9.html**을 브라우저에서 열면 한국 조사·통계에서 자료명·분야·조사 설계를 검색할 수 있다. 상단 메뉴에서 69개 저널의 논문·방법론, 원자료 탐색, 비교표, 연구명세 내보내기를 이용할 수 있다. 브라우저의 외부 파일 접근이 허용된 경우 제작자 배포처에서 파일을 받아 해시도 대조한다. 연구 폴더에 원자료를 수집하고 R·Stata를 실행하려면 소스 묶음을 풀고 아래 명령을 실행한다.
+1. 위의 **최신 PoliHub HTML**을 받아 브라우저로 연다. **연구 작업공간 → 한국 총선 후보자 자료로 시작**을 누른다. 다른 자료는 자료 탐색이나 한국 조사·통계에서 **선택**을 누르면 함께 모을 수 있다.
+2. **일괄 수집·ZIP 받기**를 누른다. 연구질문은 비워도 된다. 제공처에서 받은 공개 파일의 크기와 SHA-256을 대조한 뒤 한 ZIP에 담는다. 창에서 CSV·TSV의 첫 행과 열을 미리 볼 수 있다.
+3. 다운로드한 `PoliHub-study.zip`의 압축을 풀면 `inputs/자료ID/source.csv` 같은 원자료가 보인다. `study.json`은 선택한 자료와 연구 설정이고, `browser_files.json`에는 성공·대기, 버전·출처·파일 지문이 있다.
+4. 등록·신청 자료는 제공기관에서 받은 뒤 작업공간의 **내 파일 가져오기**를 펼친다. 자료명과 실제 차수·파일을 선택해 **파일 등록 → 일괄 수집·ZIP 받기**를 누른다. 브라우저가 외부 파일 읽기를 제한하면 수집 결과에 표시된 **공식 원파일**을 받아 같은 방법으로 등록하면 된다. 입력한 파일은 해당 탭에서 처리하며 탭을 닫기 전에 ZIP을 저장한다.
 
-```bash
-# Python 3.11–3.13. 검증 환경은 Python 3.12 / Linux x86_64
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m polihub doctor --context local
-python -m polihub serve
+### R 또는 Stata로 가져오기
+
+실행 도구 ZIP을 풀면 `run_study.py`가 들어 있는 `PoliHub` 폴더가 생긴다. 그 안에 `studies/my`를 만들고 **연구 ZIP의 내용 전체**를 푼다. 파일 배치는 다음과 같다.
+
+```text
+PoliHub/
+  run_study.py
+  studies/my/
+    study.json
+    browser_files.json
+    inputs/
 ```
 
-브라우저에서 실행기가 표시한 주소의 8000번 포트를 연다. Windows PowerShell의 활성화 명령은 `.venv\Scripts\Activate.ps1`이다. 화면에서 자료명을 누르면 조사대상·배포 버전·배포처·변수 근거가 열린다. 자료를 선택하고 **연구 작업공간 → 일괄 수집·가져오기**를 누르면 연구 폴더가 생긴다. 원격에서 정적 화면만 여는 경우 연구명세를 내려받아 Codex에 제공할 수 있다. 로컬 API의 쓰기 작업과 연구 결과 조회는 루프백에서 이용한다.
+Python 3.11–3.13과 선택한 통계 프로그램을 설치한다. R을 처음 설치했다면 R 콘솔에서 `install.packages(c("readr", "haven"))`을 한 번 실행한다. Stata는 사용권이 있는 설치본을 사용한다. [Python 다운로드](https://www.python.org/downloads/) · [R 다운로드](https://cran.r-project.org/)
 
-관리형 Debian/Linux x86_64에서는 `bash scripts/setup-cloud.sh`가 Python 가상환경과 R 4.5.3, readr, haven을 준비한다. 검증한 micromamba 바이너리와 SHA-256으로 고정한 conda 패키지 목록을 사용한다. 다른 운영체제에서는 해당 플랫폼의 R을 설치하고 R에서 `install.packages(c("readr","haven"))`을 실행한다. 설치 위치를 직접 지정할 때는 `POLIHUB_RSCRIPT`와 `POLIHUB_STATA`에 해당 실행파일 경로를 설정한다.
+`PoliHub` 폴더에서 터미널을 연다. Windows 탐색기는 폴더 주소창에 `powershell`을 입력하고 Enter를 누른다. macOS Finder에서는 폴더의 서비스 메뉴에서 ‘폴더에서 새로운 터미널 열기’를 선택한다. **아래에서 자신의 운영체제에 해당하는 한 줄**을 실행한다.
+
+| 환경 | 입력할 명령 |
+| --- | --- |
+| Windows, Python 3.12 | `py -3.12 run_study.py` |
+| macOS·Linux | `python3 run_study.py` |
+
+첫 실행은 이 폴더 전용 Python 환경과 패키지를 준비한다. 프로그램은 ZIP 속 원파일의 해시를 다시 대조한 뒤 엔진으로 읽고 `studies/my/outputs/report_ko.md`에 자료별 결과를 남긴다. 연구질문이나 실행할 분석계획이 비어 있으면 수집·점검·가져오기까지 진행한다. 다른 연구 폴더는 `--spec 폴더/study.json`으로 지정한다. 로컬 웹 작업공간은 같은 명령 뒤에 `--serve`를 붙여 실행하고 브라우저에서 `http://127.0.0.1:8765/#work`를 연다. R이나 Stata를 별도 위치에 설치했다면 `POLIHUB_RSCRIPT` 또는 `POLIHUB_STATA`로 실행파일을 지정할 수 있다.
+
+### Codex CLI로 부탁하기
+
+Codex CLI는 터미널에 자연어로 작업을 부탁하는 도구다. 공식 설치 안내에서 운영체제를 선택해 설치하고, 위와 같은 `PoliHub` 폴더에서 `codex`를 입력한다. 첫 실행의 로그인 절차를 마친 뒤 아래 문장을 Codex 입력창에 붙여넣는다. 화면의 **Codex CLI에 말로 부탁하기 → 요청문 복사**를 누르면 선택한 통계 프로그램에 맞는 문장을 복사할 수 있다. [Codex CLI 공식 설치·첫 실행](https://developers.openai.com/codex/cli/)
+
+> studies/my/study.json과 함께 받은 inputs 폴더를 사용해 주세요. R 설치 상태를 확인하고 python run_study.py로 수집·가져오기를 실행하세요. 성공한 자료와 신청 대기 자료를 구분하고, 한국어 보고서가 어디에 있는지 알려 주세요.
+
+### 매달 최신판 받기
+
+저널 누적 수집 예약은 서울 시간 매월 1일 09:20이다. 2026년 12월 예약 작업의 수집 러너는 12월 2일 01:05에 시작했다. 69개 저널에서 발행 기록 256건을 추가하고 2,345건을 보완해 누적 29,704건이 됐다. 예약 실행의 실제 지연 원인은 GitHub 로그에서 특정할 수 없다. [12월 예약 실행](https://github.com/lecturewook/polisci-data-combine/actions/runs/46687013367)
+
+컴퓨터에 저장한 HTML과 실행별 Release 링크는 당시 판본을 보존한다. 맨 위의 **최신 HTML 다운로드** 주소는 버전 번호와 무관하게 가장 최근 배포 파일을 가리킨다. HTML 상단의 저널 수집일을 누르면 최근 예약 실행, 신규·보완 건수, 다음 예약 시각을 볼 수 있다. **이 파일의 최신 여부 확인**은 인터넷에 연결해 저장소 기록과 비교한다.
+
+행정동별 주민등록 인구증감과 월별 등록외국인 현황도 월간 작업에서 제공처의 판본명·기준일·수정일을 대조한다. 새로 확인한 판본은 누적하고, 조회 실패 시 이전 확인판과 실패 상태를 함께 표시한다. 패널조사의 원파일·코드북은 기관의 공개 일정에 따라 검토한 배포판을 안내한다. [자동 수집 이력](catalog/update-status.json)
+
+### 연구 지표
+
+**연구 지표** 메뉴는 인구·이민, 선거·대표성, 고용·복지·정책의 지표 12개를 단위·분모·원 제공처와 함께 소개한다. 지역 외국인주민 비율과 유권자 투표율, 의회 대표성과 행정부 권력 접근처럼 서로 다른 모집단·개념을 구분할 수 있다. 정책평가에 함께 쓸 시행일·경계 변경·조사 가중치도 설명한다. [지표 원문과 출처](catalog/indicators.json)
 
 ## 자료를 찾고 연구로 가져오기
 

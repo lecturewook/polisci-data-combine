@@ -1193,3 +1193,28 @@ footer a {
 .korea-card details { margin-top: .7rem; border-top: 1px solid var(--line); padding-top: .6rem; }
 .korea-card summary { cursor: pointer; }
 .korea-card .cardtop { align-items: start; }
+
+.update-strip { display: flex; gap: 1rem; align-items: baseline; justify-content: space-between; padding-top: .55rem; padding-bottom: .55rem; font-size: .88rem; color: var(--muted); }
+.update-strip > a { white-space: nowrap; }
+.updates summary, .runner-guide summary, .browser-results summary { cursor: pointer; color: var(--green); }
+.updates p { max-width: 65rem; line-height: 1.6; }
+.runner-guide { min-width: 0; }
+.runner-guide ol { padding-left: 1.3rem; }
+.runner-guide li, .browser-results li { margin-bottom: .55rem; }
+.runner-guide details { margin: .9rem 0; }
+.runner-guide .question-box { width: 100%; min-height: 7.5rem; margin: .5rem 0; }
+.browser-results ul { padding-left: 1.2rem; }
+.browser-results li { overflow-wrap: anywhere; }
+.indicator-page .control { max-width: 25rem; margin: 1rem 0; }
+.indicator-page .korea-facts { grid-template-columns: max-content minmax(0,1fr); }
+.indicator-page .surface { margin-top: 1rem; }
+.bar nav a { white-space: nowrap; }
+@media (min-width: 761px) and (max-width: 1150px) {
+  .bar { flex-wrap: wrap; height: auto; }
+  .bar nav { width: 100%; order: 3; justify-content: space-between; height: auto; gap: .5rem; }
+  .bar nav a { padding: .45rem 0; }
+}
+@media(max-width:535px) {
+  .update-strip { flex-wrap: wrap; gap: .2rem; }
+  .work-grid { grid-template-columns: minmax(0,1fr); }
+}

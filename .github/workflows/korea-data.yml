@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['catalog/catalog.json', 'polihub/acquisition.py', 'polihub/formats.py', 'requirements.txt', 'tests/test_korea.py', 'scripts/check_korea_workbook.py', '.github/workflows/korea-data.yml']
+    paths: ['catalog/catalog.json', 'polihub/acquisition.py', 'polihub/formats.py', 'requirements.txt', 'tests/test_korea.py', 'tests/test_browser_study.py', 'catalog/indicators.json', 'scripts/monthly_status.py', 'scripts/check_korea_workbook.py', '.github/workflows/korea-data.yml']
 permissions:
   contents: read
 jobs:
@@ -19,6 +19,8 @@ jobs:
           python-version: '3.11'
       - run: python -m pip install --disable-pip-version-check -r requirements.txt
       - name: 자료 설계·원자료 보존·문서 연결 검사
-        run: python -m unittest discover -s tests -p test_korea.py -v
+        run: |
+          python -m unittest discover -s tests -p test_korea.py -v
+          python -m unittest discover -s tests -p test_browser_study.py -v
       - name: 행정안전부 원표 수집과 전국·17개 시도 집계 대조
         run: python -m scripts.check_korea_workbook

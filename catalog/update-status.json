@@ -1,0 +1,56 @@
+{
+  "latest_collection": {
+    "date": "2026-12-02",
+    "added": 256,
+    "updated": 2345,
+    "total": 29704,
+    "coverage": {
+      "success": 69
+    },
+    "event": "schedule",
+    "run_url": "https://github.com/lecturewook/polisci-data-combine/actions/runs/46687013367",
+    "started_at": "2026-12-01T16:05:48Z"
+  },
+  "latest_schedule": {
+    "date": "2026-12-02",
+    "added": 256,
+    "updated": 2345,
+    "total": 29704,
+    "coverage": {
+      "success": 69
+    },
+    "event": "schedule",
+    "run_url": "https://github.com/lecturewook/polisci-data-combine/actions/runs/46687013367",
+    "started_at": "2026-12-01T16:05:48Z"
+  },
+  "series": {
+    "resident-change": {
+      "source": "https://www.data.go.kr/catalog/3033254/fileData.json",
+      "checked": "2026-12-02",
+      "last_success": "2026-12-02",
+      "status": "확인",
+      "error": null,
+      "versions": [
+        {
+          "reference_date": "2026-10-31",
+          "modified": "2026-11-02",
+          "name": "행정안전부_지역별(행정동) 성별 주민등록 인구증감_20261031"
+        }
+      ]
+    },
+    "registered-foreigners": {
+      "source": "https://www.data.go.kr/catalog/15100018/fileData.json",
+      "checked": "2026-12-02",
+      "last_success": "2026-12-02",
+      "status": "확인",
+      "error": null,
+      "versions": [
+        {
+          "reference_date": "2026-10-31",
+          "modified": "2026-11-24",
+          "name": "법무부_26(장기체류외국인_등록) 월별 등록외국인 현황_20261031"
+        }
+      ]
+    }
+  }
+}

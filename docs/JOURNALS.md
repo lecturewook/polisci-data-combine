@@ -58,3 +58,5 @@ Crossref는 출판사가 기탁한 메타데이터를 제공한다. 초록 기�
 `python -m polihub.journals`는 로컬과 Actions에서 같은 명령이다. 서울 매월 1일 09:20(UTC 00:20)에 예약되며 GitHub Actions의 수동 실행도 같은 고정 구간을 재조회한다. 버전 번호 또는 직접 검토한 논문·식별자 연결표가 기본 브랜치에 반영될 때에도 배포한다. 원한다면 저장소 변수 `CROSSREF_MAILTO`와 비밀 값 `OPENALEX_API_KEY`에 공식 API의 연락처·키를 설정할 수 있다. 제공자 인증 요구나 거절은 출처별 오류로 기록한다.
 
 실행 잠금 안에서 기존 색인을 검증하고, 새 스냅샷을 같은 디렉터리에서 원자적으로 교체한다. 실패한 출처의 이전 자료와 직접 확인 근거는 보존된다. 종료 코드 2는 Crossref 일부 또는 전체 미완료다. 워크플로는 실행 요약·부분 결과를 보존한다. 저장소 반영은 fast-forward 푸시를 사용한다. 기본 브랜치가 거절하면 실행별 브랜치와 PR로 보낸다. GitHub가 봇 PR 발행을 막은 경우 실행 로그의 브랜치를 확인할 수 있다. 기본 브랜치 반영 후에는 실행별 Release에 버전 이름을 가진 HTML을 첨부하고 다시 내려받아 원본과 대조한다.
+
+최신 HTML은 버전 공통 첨부명 `PoliHub.html`로도 제공한다. 저장한 파일 상단에서 수집 결과·실제 예약 실행·다음 서울 예약 시각을 확인하고 최신 배포판을 받을 수 있다. [최신 HTML](https://github.com/lecturewook/polisci-data-combine/releases/latest/download/PoliHub.html) · [월간 기록](../catalog/update-status.json)

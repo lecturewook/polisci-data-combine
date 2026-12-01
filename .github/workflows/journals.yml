@@ -10,7 +10,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ['catalog/site-version', 'catalog/collections.json', 'catalog/catalog.json', 'catalog/sources.json', 'catalog/journals.json', 'catalog/methods.json', 'catalog/journal-sources.json', 'catalog/reviewed-papers.json', 'catalog/journal-identities.json', 'polihub/journal*.py', 'web/**', 'index.html', 'scripts/package.py', '.github/workflows/journals.yml']
+    paths: ['catalog/site-version', 'catalog/collections.json', 'catalog/indicators.json', 'scripts/monthly_status.py', 'run_study.py', 'requirements.txt', 'requirements-journals.txt', 'polihub/**', 'scripts/check_workspace_browser.py', 'catalog/catalog.json', 'catalog/sources.json', 'catalog/journals.json', 'catalog/methods.json', 'catalog/journal-sources.json', 'catalog/reviewed-papers.json', 'catalog/journal-identities.json', 'web/**', 'index.html', 'scripts/package.py', '.github/workflows/journals.yml']
 permissions: {}
 concurrency:
   group: polihub-journal-publication
@@ -33,6 +33,7 @@ jobs:
           persist-credentials: false
       - id: base
         run: |
+          echo "started=$(date -u +%FT%TZ)" >> "$GITHUB_OUTPUT"
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo "asset=PoliHub-v$(cat catalog/site-version).html" >> "$GITHUB_OUTPUT"
       - id: scope
@@ -68,15 +69,25 @@ jobs:
           if [[ "$RECHECK_ABSTRACTS" == "true" ]]; then args+=(--recheck-abstracts); fi
           python -m polihub.journals "${args[@]}" || rc=$?
           if [[ "$rc" != 0 && "$rc" != 2 ]]; then exit "$rc"; fi
+      - name: 저널 실행 시작 시각·수집 결과 기록
+        if: steps.scope.outputs.refresh == 'true'
+        env:
+          STARTED: ${{ steps.base.outputs.started }}
+        run: python -m scripts.monthly_status --event "$GITHUB_EVENT_NAME" --run-url "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --started-at "$STARTED"
+      - name: 월간 공공통계 공식 판본 대조
+        run: python -m scripts.monthly_status --check-series
       - name: 배포본의 자료원과 저널 수집일 기록
         run: python scripts/journal_summary.py >> "$GITHUB_STEP_SUMMARY"
       - name: 단일 파일 빌드
-        run: python scripts/package.py --out . --versioned-only
+        run: python scripts/package.py --out .
       - uses: actions/upload-artifact@v4
         with:
           name: journal-publication
           path: |
             catalog/journal-index.json.gz
+            catalog/update-status.json
+            PoliHub.html
+            PoliHub-source.zip
             ${{ steps.base.outputs.asset }}
           if-no-files-found: error
 
@@ -105,7 +116,7 @@ jobs:
           test -s "$asset"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- catalog/journal-index.json.gz "$asset"
+          git add -- catalog/journal-index.json.gz catalog/update-status.json "$asset"
           if ! git diff --cached --quiet; then git commit -m '저널 누적 색인과 독립 HTML 갱신'; fi
           if ! git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"; then
             branch="polihub/journals-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
@@ -122,9 +133,11 @@ jobs:
           tag="polihub-v${version}-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
           asset="PoliHub-v${version}.html"
           python scripts/journal_summary.py > "$RUNNER_TEMP/release-notes.md"
-          gh release create "$tag" "$asset" --target "$(git rev-parse HEAD)" --title "PoliHub v$version · $(TZ=Asia/Seoul date +%F)" --notes-file "$RUNNER_TEMP/release-notes.md"
-          gh release download "$tag" --pattern "$asset" --dir "$RUNNER_TEMP/verified"
+          gh release create "$tag" "$asset" PoliHub.html PoliHub-source.zip --latest --target "$(git rev-parse HEAD)" --title "PoliHub v$version · $(TZ=Asia/Seoul date +%F)" --notes-file "$RUNNER_TEMP/release-notes.md"
+          gh release download "$tag" --dir "$RUNNER_TEMP/verified"
           cmp "$asset" "$RUNNER_TEMP/verified/$asset"
+          cmp "$asset" "$RUNNER_TEMP/verified/PoliHub.html"
+          cmp PoliHub-source.zip "$RUNNER_TEMP/verified/PoliHub-source.zip"
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
           echo "[HTML 다운로드]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$tag/$asset)" >> "$GITHUB_STEP_SUMMARY"
 
@@ -150,6 +163,7 @@ jobs:
           python -m venv "$RUNNER_TEMP/check-browser"
           "$RUNNER_TEMP/check-browser/bin/pip" install --disable-pip-version-check playwright==1.56.0
           "$RUNNER_TEMP/check-browser/bin/python" scripts/check_journal_browser.py "$RUNNER_TEMP/download/$asset"
+          "$RUNNER_TEMP/check-browser/bin/python" scripts/check_workspace_browser.py "$RUNNER_TEMP/download/$asset" --public-file
 
   pull-request:
     needs: publish

@@ -99,6 +99,7 @@ function announce(text) {
   announce.timer = setTimeout(() => ($("#toast").textContent = ""), 4200);
 }
 function choose(i) {
+  if (busy) return;
   if (selected.has(i)) selected.delete(i);
   else selected.add(i);
   save("selection", [...selected]);
@@ -296,7 +297,7 @@ function details(i) {
  <dl class="facts">${dt("제작·배포", esc(d.producer) + (d.original_source ? " · 원출처 " + esc(d.original_source) : ""))}
  ${dt("자료설계", esc(C.designs[d.design] + " · " + d.unit))}${dt("조사대상", esc(d.population))}${dt("프로젝트 지역", esc(d.project_regions.map((k) => C.regions[k]).join(" · ")))}
  ${dt("배포판·공개일", esc((r.version?.length === 40 ? r.version.slice(0, 12) : r.version) || "배포판 확인 필요") + " · " + esc(r.release_date || "공개일 확인 필요"))}
- ${dt("시기·차수", esc([r.years?.join("–"), r.waves].filter(Boolean).join(" · ") || "확인 필요"))}${dt("형식·언어", esc([...r.formats.map((x) => x.toUpperCase()), ...r.languages, r.encoding].filter(Boolean).join(" · ") || "배포파일 확인 필요"))}
+ ${dt("시기·차수", esc(seriesPeriod(d.id, [r.years?.join("–"), r.waves].filter(Boolean).join(" · ") || "확인 필요")))}${dt("형식·언어", esc([...r.formats.map((x) => x.toUpperCase()), ...r.languages, r.encoding].filter(Boolean).join(" · ") || "배포파일 확인 필요"))}
  ${dt("주요 주제", esc(d.topics.join(" · ")))}${dt("표본·가중치", esc([r.mode, r.weight, r.strata, r.cluster].filter(Boolean).join(" · ") || "배포판 설계 지침 확인 필요"))}
  ${dt("접근·이용조건", esc(r.access_note) + " " + esc(r.terms || "인용·재배포 조건은 배포처에서 확인."))}${dt("확인 단계", esc(r.verification === "official_documentation" && !f ? "기관 조사·배포 안내 대조 · 원파일 미수신" : C.stage_labels[r.download_stage]) + " · " + esc(r.checked))}
  ${dt("현재 연구 상태", esc(curr ? [curr.acquisition, curr.import, curr.validation].map(label).join(" / ") : "이 작업공간에서 미실행"))}</dl>
@@ -404,19 +405,20 @@ function artifact(key) {
   return `<a target="_blank" rel="noopener" href="/api/studies/${active.id}/file?name=${encodeURIComponent(key)}">${esc(key)}</a>`;
 }
 function work() {
-  const a = current(),
+  const a = live ? current() : null,
     status = a?.status,
     rows = status?.collected || {},
-    doctorTool = btn("doctor", "환경 확인");
+    uploadId = [...selected][0];
   return `<div class="page-intro"><h2 class="page-title">연구 작업공간</h2><p>선택한 배포판을 한 작업으로 수집하고, 자료별 검증과 분석 상태를 확인하세요.</p></div>
  <div class="work-grid"><section class="surface"><div class="work-head spread"><h3>선택한 자료 · ${selected.size}</h3>${btn("compare", icon("compare") + " 자료 비교", "secondary", selected.size >= 2 && selected.size <= 4 ? "" : "disabled")}</div>
- <ul class="work-list">${[...selected].map((i) => `<li><div>${btn("detail", esc(ds(i).name), "text-btn", 'data-id="' + i + '"')}<br><small>${esc(regionText(ds(i)) + " · " + accessText[release(ds(i)).access])}</small></div>${btn("pick", "제거", "text-btn", 'data-id="' + i + '" aria-label="' + esc(ds(i).name) + ' 제거"')}</li>`).join("") || "<li>자료 탐색에서 연구에 사용할 자료를 선택하세요.</li>"}</ul>
+ <ul class="work-list">${[...selected].map((i) => `<li><div>${btn("detail", esc(ds(i).name), "text-btn", 'data-id="' + i + '"')}<br><small>${esc(regionText(ds(i)) + " · " + accessText[release(ds(i)).access])}</small></div>${btn("pick", "제거", "text-btn", 'data-id="' + i + '" aria-label="' + esc(ds(i).name) + ' 제거"')}</li>`).join("") || '<li>자료를 선택하면 수집할 수 있습니다. ' + btn("sample-study","한국 총선 후보자 자료로 시작","secondary") + '</li>'}</ul>
  <label class="control">연구질문<textarea class="question-box" id="work-question" placeholder="수집·가져오기만 하려면 비워 두세요.">${esc(question)}</textarea></label><label class="control">통계 엔진<select id="engine"><option value="r">R</option><option value="stata" ${engine === "stata" ? "selected" : ""}>Stata</option></select></label>
- <div class="actions">${btn("pipeline", busy ? "처리 중…" : "일괄 수집·가져오기", "primary", !selected.size || !live || busy ? "disabled" : "")}${btn("spec", "연구명세 내려받기", "secondary", selected.size ? "" : "disabled")}${btn("compare", icon("compare") + " 비교표", "text-btn", selected.size >= 2 && selected.size <= 4 ? "" : "disabled")}</div>
- ${busy ? '<p class="busy" role="status">파일과 엔진 로그를 확인하고 있습니다.</p>' : ""}
- ${!live ? '<p class="notice">이 화면에서는 카탈로그를 탐색하고 연구명세를 내려받을 수 있습니다. 로컬 실행기를 시작하면 일괄 수집·파일 등록·엔진 실행이 활성화됩니다.</p>' : ""}
- </section><aside class="surface"><h3>Codex·CLI로 실행</h3><p>내려받은 <code>study.json</code>을 연구별 폴더에 저장한 뒤, 허브 폴더에서 실행하세요.</p><pre>python -m polihub pipeline \\\n  --spec studies/my/study.json \\\n  --engine ${engine}</pre><p>연구질문과 분석계획이 준비되면 같은 명세로 결과표와 검증표를 생성합니다.</p>${doctorTool}</aside></div>
- <section class="surface"><h3>실행 결과</h3>${
+ <div class="actions">${btn("pipeline", busy ? "처리 중…" : live ? "일괄 수집·가져오기" : "일괄 수집·ZIP 받기", "primary", !selected.size || busy ? "disabled" : "")}${btn("spec", "연구명세 내려받기", "secondary", selected.size ? "" : "disabled")}${btn("compare", icon("compare") + " 비교표", "text-btn", selected.size >= 2 && selected.size <= 4 ? "" : "disabled")}</div>
+ ${busy ? '<p class="busy" role="status">' + esc(batchProgress || "파일과 엔진 로그를 확인하고 있습니다.") + "</p>" : ""}
+ ${!live ? '<p class="notice">공개 원자료는 이 버튼 한 번으로 ZIP에 담깁니다. 기관에서 직접 받은 파일은 아래 ‘내 파일 가져오기’에 넣으세요. CSV는 여기에서 미리 볼 수 있습니다.</p>' : btn("doctor","환경 확인","text-btn")}
+ </section>${localGuide(engine)}</div>
+ ${!live ? browserResults() : ""}
+ <section class="surface" ${!live ? "hidden" : ""}><h3>로컬 실행 결과</h3>${
    status
      ? `<div class="table-wrap work-output"><table class="data-table"><thead><tr><th>자료</th><th>수집</th><th>가져오기</th><th>검증</th></tr></thead><tbody>${Object.entries(
          rows,
@@ -445,11 +447,11 @@ function work() {
  }</section>
  ${
    selected.size
-     ? `<section class="surface"><details id="upload-details"><summary>내 파일 가져오기</summary><p>정식 절차로 받은 배포 파일을 원본 상태로 등록하세요. ZIP에 표가 여러 개 있으면 대상 파일의 경로를 입력하세요.</p><div class="filtergrid"><label>자료<select id="upload-id">${[...selected].map((i) => '<option value="' + i + '">' + esc(ds(i).name) + "</option>").join("")}</select></label><label>실제 배포 버전<input id="upload-version" class="form-input" placeholder="배포처의 버전"></label><label>ZIP 내부 파일 (선택)<input id="upload-member" class="form-input"></label><label>CSV 인코딩<select id="upload-encoding"><option>utf-8-sig</option><option>cp949</option><option>euc-kr</option><option>latin1</option></select></label></div><input id="upload" type="file" accept=".csv,.tsv,.sav,.dta,.zip,.rdata,.rda,.rds,.xlsx"> ${btn("upload", "파일 등록", "secondary", !live || busy ? "disabled" : "")}</details>
- <details><summary>연구명세·분석계획 편집</summary><p>변수사전 근거와 표본 규칙을 지정하세요. 원문값·표본 수·허용오차는 실행 전에 기록합니다.</p><textarea id="plan-edit" aria-label="연구명세 JSON">${esc(JSON.stringify(a?.spec || makeSpec(), null, 2))}</textarea><div class="actions">${btn("save-plan", "연구명세 저장", "secondary", !live || busy ? "disabled" : "")}${btn("run", "저장한 계획 실행", "primary", !a || !live || busy ? "disabled" : "")}</div></details></section>`
+     ? `<section class="surface"><details id="upload-details"><summary>내 파일 가져오기</summary><p>CSV·TSV·DTA·SAV·RData·RDS 또는 표를 담은 ZIP을 등록할 수 있습니다. XLSX는 지정된 행정안전부 통계표를 지원합니다. ZIP에 표가 여러 개면 내부 파일 경로를 입력하세요.</p><div class="filtergrid"><label>자료<select id="upload-id">${[...selected].map((i) => '<option value="' + i + '">' + esc(ds(i).name) + "</option>").join("")}</select></label><label>실제 배포 버전<input id="upload-version" class="form-input" value="${esc(uploadId && release(ds(uploadId)).version || "")}" placeholder="배포처의 버전"></label><label>ZIP 내부 파일 (선택)<input id="upload-member" class="form-input"></label><label>CSV 인코딩<select id="upload-encoding"><option>utf-8-sig</option><option>cp949</option><option>euc-kr</option><option>latin1</option></select></label><label>텍스트 구분자<select id="upload-separator"><option value="">확장자에 맞춤</option><option value=",">쉼표</option><option value=";">세미콜론</option><option value="tab">탭</option></select></label></div><input id="upload" type="file" accept=".csv,.tsv,.sav,.dta,.zip,.rdata,.rda,.rds,.xlsx"> ${btn("upload", "파일 등록", "secondary", busy ? "disabled" : "")}</details>
+ <details ${live ? "" : "hidden"}><summary>연구명세·분석계획 편집</summary><p>변수사전 근거와 표본 규칙을 지정하세요. 원문값·표본 수·허용오차는 실행 전에 기록합니다.</p><textarea id="plan-edit" aria-label="연구명세 JSON">${esc(JSON.stringify(a?.spec || makeSpec(), null, 2))}</textarea><div class="actions">${btn("save-plan", "연구명세 저장", "secondary", !live || busy ? "disabled" : "")}${btn("run", "저장한 계획 실행", "primary", !a || !live || busy ? "disabled" : "")}</div></details></section>`
      : ""
  }
- ${history.length ? '<details class="surface"><summary>최근 연구 프로젝트</summary>' + history.map((p) => "<p>" + btn("restore", esc(p.title), "text-btn", 'data-project="' + esc(p.id) + '"') + "</p>").join("") + "</details>" : ""}`;
+ ${live && history.length ? '<details class="surface"><summary>최근 연구 프로젝트</summary>' + history.map((p) => "<p>" + btn("restore", esc(p.title), "text-btn", 'data-project="' + esc(p.id) + '"') + "</p>").join("") + "</details>" : ""}`;
 }
 function guide() {
   const outcomes = {};
@@ -472,6 +474,7 @@ function repaint() {
     journalPage();
     return;
   }
+  if (view === "indicators") return indicatorPage();
   if (view === "korea") {
     koreaPage();
     return;
@@ -485,7 +488,7 @@ function repaint() {
 }
 function navigate() {
   const route = location.hash.slice(1).split("?")[0] || document.body.dataset.start;
-  view = ["work", "guide", "journals", "collections", "korea"].includes(route)
+  view = ["work", "guide", "journals", "collections", "korea", "indicators"].includes(route)
     ? route
     : "explore";
   repaint();
@@ -579,19 +582,7 @@ async function handle(el) {
       const f = C.files[release(ds(i)).files[0]];
       const url = live ? "/api/download/" + encodeURIComponent(f.id) : f.url;
       try {
-        const resp = await fetch(url);
-        if (!resp.ok) throw Error("HTTP " + resp.status);
-        const buf = await resp.arrayBuffer();
-        if (buf.byteLength !== f.bytes) throw Error("파일 크기 불일치");
-        const hash = [
-          ...new Uint8Array(await crypto.subtle.digest("SHA-256", buf)),
-        ]
-          .map((n) => n.toString(16).padStart(2, "0"))
-          .join("");
-        if (hash !== f.sha256) throw Error("배포판 해시 불일치");
-        const blob = URL.createObjectURL(
-          new Blob([buf], { type: "application/octet-stream" }),
-        );
+        const blob = URL.createObjectURL(await fetchPinned(f, url));
         const a = document.createElement("a");
         a.href = blob;
         a.download = f.name;
@@ -658,10 +649,25 @@ async function handle(el) {
     case "spec":
       downloadJSON(
         "study.json",
-        current() ? { ...active.spec, question, engine } : makeSpec(),
+        viewStateSpec(),
       );
       break;
+    case "sample-study":
+      if (!selected.size) choose("pop-candidates");
+      break;
+    case "check-latest":
+      await checkLatest();
+      break;
+    case "copy-prompt": {
+      const field = $(".runner-guide textarea");
+      try { await navigator.clipboard.writeText(field.value); announce("Codex 요청문을 복사했습니다."); }
+      catch { field.focus(); field.select(); announce("선택한 문장을 복사하세요."); }
+      break;
+    }
     case "pipeline":
+      if (!live) { await collectInBrowser(); break; }
+      await task(a);
+      break;
     case "run":
       await task(a);
       break;
@@ -676,6 +682,7 @@ async function handle(el) {
         if ($("#upload-details")) {
           $("#upload-details").open = true;
           $("#upload-id").value = i;
+          $("#upload-version").value = release(ds(i)).version || "";
           $("#upload-details").scrollIntoView();
         }
       }, 25);
@@ -684,12 +691,24 @@ async function handle(el) {
       const file = $("#upload").files[0],
         version = $("#upload-version").value.trim();
       if (!file || !version) throw Error("파일과 실제 배포 버전을 입력하세요.");
+      const id = $("#upload-id").value;
+      const sep = $("#upload-separator").value;
+      const delimiter = sep === "tab" ? "\t" : sep;
+      if (!live) {
+        if (busy) return;
+        const encoding = $("#upload-encoding").value, member = $("#upload-member").value.trim();
+        busy = true;
+        try { await stageLocal(id, file, version, member, encoding, delimiter); }
+        finally { busy = false; }
+        repaint(); announce("파일을 등록했습니다. 일괄 수집·ZIP 받기를 누르면 저장됩니다."); break;
+      }
       const params = new URLSearchParams({
-        id: $("#upload-id").value,
+        id,
         version,
         ext: file.name.split(".").pop(),
         encoding: $("#upload-encoding").value,
       });
+      if (delimiter) params.set("delimiter", delimiter);
       if ($("#upload-member").value)
         params.set("member", $("#upload-member").value);
       await task("register", { params, file });
@@ -715,7 +734,7 @@ async function handle(el) {
       if (!live) {
         openDialog(
           "환경 확인",
-          "<p>현재 화면은 정적 탐색 모드입니다. 연구를 실행할 환경의 터미널에서 진단하세요.</p><pre>python -m polihub doctor</pre>",
+          "<p>이 HTML에서는 브라우저로 파일을 수집합니다. 내 컴퓨터의 R·Stata 설치 상태는 실행 도구 ZIP을 푼 뒤 로컬 실행기에서 확인하세요.</p><pre>python -m polihub doctor</pre>",
         );
         break;
       }
@@ -754,9 +773,11 @@ document.addEventListener("change", (e) => {
     filters[k] = e.target.value;
     filterChange();
   }
+  if (e.target.id === "upload-id") $("#upload-version").value = release(ds(e.target.value)).version || "";
   if (e.target.id === "engine") {
     engine = e.target.value;
     save("engine", engine);
+    repaint();
   }
 });
 document.addEventListener("submit", (e) => {
@@ -817,6 +838,8 @@ window.addEventListener("hashchange", () => {
         live = false;
       }
     }
+    [updates, indicators] = await Promise.all([jsonResource("update-status"), jsonResource("indicators")]);
+    $("#update-panel").innerHTML = updatePanel();
     selected = new Set([...selected].filter((i) => ds(i)));
     navigate();
   } catch (e) {

@@ -23,13 +23,15 @@ STATIC = {
     "/index.html": ROOT / "index.html",
     **{
         "/web/" + f: ROOT / "web" / f
-        for f in ("app.js", "journals.js", "collections.js", "korea.js", "style.css", "east-asia.png")
+        for f in ("app.js", "journals.js", "collections.js", "korea.js", "workspace.js", "vendor/fflate-0.8.2.js", "style.css", "east-asia.png")
     },
     **{
         "/catalog/" + f: ROOT / "catalog" / f
         for f in (
             "journals.json",
             "collections.json",
+            "indicators.json",
+            "update-status.json",
             "methods.json",
             "journal-sources.json",
             "journal-index.json.gz",
@@ -74,7 +76,7 @@ class Hub(BaseHTTPRequestHandler):
         self.send_header("Referrer-Policy", "no-referrer")
         self.send_header(
             "Content-Security-Policy",
-            "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'self'",
+            "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; frame-ancestors 'self'",
         )
         self.end_headers()
         self.wfile.write(body)
@@ -211,6 +213,7 @@ class Hub(BaseHTTPRequestHandler):
                         q["version"][0],
                         q.get("member", [None])[0],
                         q.get("encoding", ["utf-8-sig"])[0],
+                        q.get("delimiter", [None])[0],
                     )
             elif action == "plan":
                 updated = self.body()

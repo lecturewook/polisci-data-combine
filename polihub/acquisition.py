@@ -223,10 +223,26 @@ def acquire_one(root, item, old, tmp, progress, local=None):
     }
 
 
+def browser_input(root, item, entry):
+    """브라우저 ZIP의 등록 정보는 연구명세·파일 경로·해시를 다시 대조한다."""
+    r = release(item)
+    if entry["release"] != r["id"] or not entry["version"] or entry["version"] != item.get("version"):
+        raise ValueError("브라우저 원파일의 배포판과 연구명세가 다릅니다.")
+    rel = entry["path"]
+    ext = Path(rel).suffix.lower()
+    if rel != f"inputs/{item['id']}/source{ext}" or ext not in FORMATS | {".zip", ".xlsx"}:
+        raise ValueError("연구 ZIP의 원자료 경로 또는 확장자를 확인하세요.")
+    file = project_path(root, rel)
+    if not file.is_file() or file.stat().st_size != entry["bytes"] or digest(file) != entry["sha256"]:
+        raise ValueError("연구 ZIP 원파일의 크기 또는 SHA-256이 일치하지 않습니다.")
+    return file, entry["version"], entry.get("member"), entry.get("encoding"), entry.get("delimiter")
+
+
 def acquire(root, s, register=None):
     init_dirs(root)
     path = root / "acquisition_manifest.json"
     m = read(path, {"schema_version": 1, "items": {}, "history": []})
+    browser = {} if register else read(root / "browser_files.json", {}).get("items", {})
     for item in s["datasets"]:
         i = item["id"]
         if register and i != register[0]:
@@ -235,14 +251,22 @@ def acquire(root, s, register=None):
         progress = {"stage": 0, "source": dataset(i)["source_url"]}
         with tempfile.TemporaryDirectory(dir=root) as tmp:
             try:
-                rec = acquire_one(
-                    root,
-                    item,
-                    old,
-                    Path(tmp),
-                    progress,
-                    register[1:] if register else None,
-                )
+                local = register[1:] if register else None
+                entry = browser.get(i)
+                if (entry is not None and old.get("source") == "user_file" and not old.get("from_browser")
+                        and old.get("version") == item.get("version") and valid_local(root, old)):
+                    entry = None
+                if entry is not None:
+                    local = browser_input(root, item, entry)
+                    if old.get("sha256") == entry["sha256"] and old.get("version") == entry["version"] and valid_local(root, old):
+                        local = None
+                rec = acquire_one(root, item, old, Path(tmp), progress, local)
+                if entry is not None and local:
+                    rec["from_browser"] = True
+                    pin_ids = release(item)["files"]
+                    if pin_ids and entry.get("origin") == "provider":
+                        rec["source"] = CAT["files"][pin_ids[0]]["url"]
+                    rec["via"] = "browser_zip"
             except Exception as e:
                 # Never log an authenticated request, its body, or a server response.
                 reason = (
@@ -260,7 +284,7 @@ def acquire(root, s, register=None):
                 }
         event = {"dataset": i, **rec}
         m["history"].append(event)
-        if register and rec["status"] == "failed" and valid_local(root, old):
+        if (register or i in browser) and rec["status"] == "failed" and valid_local(root, old):
             m["items"][i] = {**old, "last_registration_error": rec["reason"]}
         else:
             m["items"][i] = rec

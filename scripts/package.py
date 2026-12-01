@@ -19,7 +19,7 @@ def build(out, versioned_only=False):
     css = css.replace("east-asia.png", "data:image/png;base64," + png)
     resources = {
         k: json.loads((ROOT / "catalog" / (k + ".json")).read_text(encoding="utf-8"))
-        for k in ("catalog", "sources", "collections", "journals", "methods", "journal-sources")
+        for k in ("catalog", "sources", "collections", "journals", "methods", "journal-sources", "update-status", "indicators")
     }
     resources["version"] = version
     embedded = json.dumps(resources, ensure_ascii=False, separators=(",", ":")).replace(
@@ -34,12 +34,14 @@ def build(out, versioned_only=False):
         html,
     )
     html = re.sub(
-        r'(?m)^[ \t]*<script\b[^>]*src="web/(?:app|journals|collections|korea)\.js"[^>]*>\s*</script>\n?', "", html
+        r'(?m)^[ \t]*<script\b[^>]*src="web/(?:app|journals|collections|korea|workspace|vendor/fflate-0\.8\.2)\.js"[^>]*>\s*</script>\n?', "", html
     )
     js = "\n".join(
         (ROOT / "web" / f).read_text(encoding="utf-8")
-        for f in ("journals.js", "collections.js", "korea.js", "app.js")
+        for f in ("journals.js", "collections.js", "korea.js", "vendor/fflate-0.8.2.js", "workspace.js", "app.js")
     )
+    license_text = (ROOT / "web/vendor/fflate-LICENSE.txt").read_text(encoding="utf-8")
+    js = "/* fflate 0.8.2\n" + license_text + "\n*/\n" + js
     js = js.replace("</script", "<\\/script")
     html = html.replace(
         "</body>",
@@ -51,9 +53,8 @@ def build(out, versioned_only=False):
         + js
         + "</script></body>",
     )
-    (out / f"PoliHub-v{version}.html").write_text(
-        html.replace("<body>", '<body data-start="korea">'), encoding="utf-8"
-    )
+    html = html.replace("<body>", '<body data-start="korea">')
+    (out / f"PoliHub-v{version}.html").write_text(html, encoding="utf-8")
     if versioned_only:
         return out
     (out / "PoliHub.html").write_text(html, encoding="utf-8")
@@ -64,6 +65,7 @@ def build(out, versioned_only=False):
             ROOT / n
             for n in (
                 "README.md",
+                "run_study.py",
                 "AGENTS.md",
                 ".gitignore",
                 "requirements.txt",
